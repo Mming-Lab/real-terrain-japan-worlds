@@ -14,10 +14,11 @@
 | ワールド | 都道府県｜市町村 | 縮尺・範囲 | ダウンロード | クレジット |
 |---|---|---|---|---|
 | 大島 1/4 | 東京都｜大島町 | 1/4・14.5×20.5 km | [oshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oshima-20261205/oshima.mcworld)（101MB） | [credits/oshima.md](credits/oshima.md) |
+| 利島 1/2 | 東京都｜利島村 | 1/2・7.6×7.6 km | [toshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/toshima-20261205/toshima.mcworld)（46MB） | [credits/toshima.md](credits/toshima.md) |
 
 ## もっと詳しく
 
-- [ABOUT.md](ABOUT.md) … 何がデータどおりで何が遊び・模式か、座標の読み方、データの限界（防災・登山・航海の判断には使えません）
+- [ABOUT.md](ABOUT.md) … 何がデータどおりで何が遊び・模式か、座標の読み方
 - [CREDITS.md](CREDITS.md) … データの出典（国土地理院、内閣府、環境省、産総研）。ワールドごとの出典は一覧の「クレジット」
 
 ## ライセンス
