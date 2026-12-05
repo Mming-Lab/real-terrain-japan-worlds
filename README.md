@@ -15,6 +15,7 @@
 |---|---|---|---|---|
 | 大島 1/4 | 東京都｜大島町 | 1/4・14.5×20.5 km | [oshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oshima-20261205/oshima.mcworld)（101MB） | [credits/oshima.md](credits/oshima.md) |
 | 利島 1/2 | 東京都｜利島村 | 1/2・7.6×7.6 km | [toshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/toshima-20261205/toshima.mcworld)（46MB） | [credits/toshima.md](credits/toshima.md) |
+| 新島 1/2 | 東京都｜新島村 | 1/2・9.0×16.5 km | [niijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/niijima-20261205/niijima.mcworld)（220MB） | [credits/niijima.md](credits/niijima.md) |
 
 ## もっと詳しく
 

@@ -24,5 +24,18 @@
     "sha256": "cc82c012f2570ac42a2ee7469359f0023f373227c44b332dce75da2c883531b4"
    }
   ]
+ },
+ "niijima": {
+  "tag": "niijima-20261205",
+  "date": "2026-12-05",
+  "title": "新島 1/2",
+  "scale_range": "1/2・9.0×16.5 km",
+  "assets": [
+   {
+    "name": "niijima.mcworld",
+    "size": 219987656,
+    "sha256": "90d3e0002729c54637b8434fefdc06d0a758ea3c5f107240a0120d1cb6043eaf"
+   }
+  ]
  }
 }
