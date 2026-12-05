@@ -63,5 +63,18 @@
     "sha256": "99980a0b2f6ec5b1f7ad68106ac462a1597ad8a532f70dc3f7b0e6d746ca9c19"
    }
   ]
+ },
+ "miyakejima": {
+  "tag": "miyakejima-20261205",
+  "date": "2026-12-05",
+  "title": "三宅島 1/4",
+  "scale_range": "1/4・13.4×13.4 km",
+  "assets": [
+   {
+    "name": "miyakejima.mcworld",
+    "size": 69078583,
+    "sha256": "e151c3a5ff447ec396ad7707695875f48dbf0c3ffcd5cb085a6d231e73737611"
+   }
+  ]
  }
 }
