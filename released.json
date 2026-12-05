@@ -281,5 +281,18 @@
     "sha256": "76eb09e98b6a7076bb7edf69e5637e52215a5e9f2edda31ddced3968949ee279"
    }
   ]
+ },
+ "akusekijima": {
+  "tag": "akusekijima-20261205",
+  "date": "2026-12-05",
+  "title": "悪石島 1/2",
+  "scale_range": "1/2・8.4×8.8 km",
+  "assets": [
+   {
+    "name": "akusekijima.mcworld",
+    "size": 45575137,
+    "sha256": "2bb297266e0fa8588717ad6570420e7b40dcc4e32b1a7d0c053849f93bfac84c"
+   }
+  ]
  }
 }
