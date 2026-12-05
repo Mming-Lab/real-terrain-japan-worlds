@@ -242,5 +242,18 @@
     "sha256": "ca1058d6091d27220e53a342b9498757cc6c83c9888d1f720a995c72ea4d4e14"
    }
   ]
+ },
+ "nakanoshima": {
+  "tag": "nakanoshima-20261205",
+  "date": "2026-12-05",
+  "title": "中之島 1/4",
+  "scale_range": "1/4・11.0×14.5 km",
+  "assets": [
+   {
+    "name": "nakanoshima.mcworld",
+    "size": 48860119,
+    "sha256": "a54312f501700358625c3892fc1057e124abbdaaf9d11753c12a2404293f41d7"
+   }
+  ]
  }
 }

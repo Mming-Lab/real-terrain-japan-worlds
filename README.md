@@ -48,6 +48,7 @@
 | 硫黄島（三島村） 1/4 | 鹿児島県｜三島村 | 1/4・11.3×8.8 km | [satsumaiojima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/satsumaiojima-20261205/satsumaiojima.mcworld)（34MB） | [credits/satsumaiojima.md](credits/satsumaiojima.md) |
 | 黒島 1/2 | 鹿児島県｜三島村 | 1/2・11.2×9.8 km | [kuroshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuroshima-20261205/kuroshima.mcworld)（62MB） | [credits/kuroshima.md](credits/kuroshima.md) |
 | 口之島 1/2 | 鹿児島県｜十島村 | 1/2・9.5×11.2 km | [kuchinoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuchinoshima-20261205/kuchinoshima.mcworld)（52MB） | [credits/kuchinoshima.md](credits/kuchinoshima.md) |
+| 中之島 1/4 | 鹿児島県｜十島村 | 1/4・11.0×14.5 km | [nakanoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nakanoshima-20261205/nakanoshima.mcworld)（49MB） | [credits/nakanoshima.md](credits/nakanoshima.md) |
 
 ## もっと詳しく
 
