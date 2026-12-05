@@ -1,6 +1,6 @@
 # コンテンツ制作ポリシー
 
-このリポジトリのワールド（`.mcworld`）の制作者である mming -ミング-（https://mming-lab.github.io）は、[LICENSE.md](LICENSE.md)（CC BY-NC 4.0）の定めに加えて、以下の追加許諾をすべての方に無償で付与します。
+このリポジトリのワールド（`.mcworld`）の制作者である mming -ミング-（[mming-lab.github.io](https://mming-lab.github.io)）は、[LICENSE.md](LICENSE.md)（CC BY-NC 4.0）の定めに加えて、以下の追加許諾をすべての方に無償で付与します。
 
 ## 許可されること
 

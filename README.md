@@ -3,7 +3,7 @@
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 （マインクラフト公式の製品ではありません。Mojang・Microsoft の承認や関係はありません。）
 
-制作: **mming -ミング-**（https://mming-lab.github.io）
+制作: **mming -ミング-**（[mming-lab.github.io](https://mming-lab.github.io)）
 
 日本の実在の地形（火山・島など）を、国の公開データから、水平と垂直を同じ縮尺でワールドにしたものです。ファイル名をクリックしてダウンロードし、ダブルクリックするとゲームに読み込まれます。`_dry` が付くものは海の水を抜いた版です。
 

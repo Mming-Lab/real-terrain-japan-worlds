@@ -1,6 +1,6 @@
 # ライセンス
 
-Copyright (c) 2026 mming -ミング-（https://mming-lab.github.io）
+Copyright (c) 2026 mming -ミング-（[mming-lab.github.io](https://mming-lab.github.io)）
 
 このリポジトリのワールド（`.mcworld`）、README、credits は、クリエイティブ・コモンズ 表示 - 非営利 4.0 国際（CC BY-NC 4.0）のもとで提供します。
 https://creativecommons.org/licenses/by-nc/4.0/deed.ja
