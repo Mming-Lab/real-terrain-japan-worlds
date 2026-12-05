@@ -21,6 +21,7 @@
 | 三宅島 1/4 | 東京都｜三宅村 | 1/4・13.4×13.4 km | [miyakejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/miyakejima-20261205/miyakejima.mcworld)（69MB） | [credits/miyakejima.md](credits/miyakejima.md) |
 | 御蔵島 1/4 | 東京都｜御蔵島村 | 1/4・10.2×10.6 km | [mikurajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/mikurajima-20261205/mikurajima.mcworld)（33MB） | [credits/mikurajima.md](credits/mikurajima.md) |
 | 八丈島 1/4 | 東京都｜八丈町 | 1/4・18.0×18.0 km | [hachijojima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hachijojima-20261205/hachijojima.mcworld)（108MB） | [credits/hachijojima.md](credits/hachijojima.md) |
+| 青ヶ島 1/2 | 東京都｜青ヶ島村 | 1/2・6.0×6.0 km | [aogashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aogashima-20261205/aogashima.mcworld)（40MB） | [credits/aogashima.md](credits/aogashima.md) |
 
 ## もっと詳しく
 

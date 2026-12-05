@@ -102,5 +102,18 @@
     "sha256": "d1ba2da3d835d93fe3b662d9839cafe616e51682334f29c25ea9711fed0c6e18"
    }
   ]
+ },
+ "aogashima": {
+  "tag": "aogashima-20261205",
+  "date": "2026-12-05",
+  "title": "青ヶ島 1/2",
+  "scale_range": "1/2・6.0×6.0 km",
+  "assets": [
+   {
+    "name": "aogashima.mcworld",
+    "size": 39688442,
+    "sha256": "41fdc397e6bcaaee2642caf93203d1d9be9bc46f29f0ff37b1e4f125e72d9c7f"
+   }
+  ]
  }
 }
