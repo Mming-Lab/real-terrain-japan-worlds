@@ -1,6 +1,6 @@
 # コンテンツ制作ポリシー
 
-このリポジトリのワールド（`.mcworld`）の制作者である Mming-Lab（https://github.com/Mming-Lab）は、[LICENSE.md](LICENSE.md)（CC BY-NC 4.0）の定めに加えて、以下の追加許諾をすべての方に無償で付与します。
+このリポジトリのワールド（`.mcworld`）の制作者である mming -ミング-（https://mming-lab.github.io）は、[LICENSE.md](LICENSE.md)（CC BY-NC 4.0）の定めに加えて、以下の追加許諾をすべての方に無償で付与します。
 
 ## 許可されること
 
@@ -13,7 +13,7 @@
 
 コンテンツの概要欄・記事の末尾など、見る人が確認できる場所に、次のように書いてください。ワールドの元になったデータの利用条件でも、出典の表記が求められています。
 
-> ワールド制作: Mming-Lab（https://github.com/Mming-Lab/real-terrain-japan-worlds ）
+> ワールド制作: mming（https://github.com/Mming-Lab/real-terrain-japan-worlds ）
 > 地形・植生などのデータ: 国土地理院、内閣府 南海トラフの巨大地震モデル検討会、環境省生物多様性センター、産総研地質調査総合センター（ワールドに合わせて。詳しくは各ワールドの credits を参照）
 
 ## この許諾に含まれないこと
@@ -22,7 +22,7 @@
 
 - ワールド自体の販売、または商用目的での再配布
 - ワールドを使った有償サービスの提供（有料教室・企業研修・受託開発など）
-- コンテンツが Mming-Lab の公式・公認であるかのような表示、または国・研究機関・Mojang・Microsoft が作った・認めたかのような表示
+- コンテンツが mming の公式・公認であるかのような表示、または国・研究機関・Mojang・Microsoft が作った・認めたかのような表示
 
 ## その他
 

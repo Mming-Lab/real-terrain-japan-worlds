@@ -3,7 +3,7 @@
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 （マインクラフト公式の製品ではありません。Mojang・Microsoft の承認や関係はありません。）
 
-制作: **Mming-Lab**（https://github.com/Mming-Lab）
+制作: **mming -ミング-**（https://mming-lab.github.io）
 
 日本の実在の地形（火山・島など）を、国の公開データから、水平と垂直を同じ縮尺でワールドにしたものです。ファイル名をクリックしてダウンロードし、ダブルクリックするとゲームに読み込まれます。`_dry` が付くものは海の水を抜いた版です。
 
@@ -62,6 +62,6 @@
 
 ## ライセンス
 
-[CC BY-NC 4.0](LICENSE.md)（非営利なら改変・再配布可。「ワールド制作: Mming-Lab」と出典の表記が必要）。動画・配信・記事は収益化を含めて許可しています（[CONTENT-POLICY.ja.md](CONTENT-POLICY.ja.md)）。
+[CC BY-NC 4.0](LICENSE.md)（非営利なら改変・再配布可。「ワールド制作: mming」と出典の表記が必要）。動画・配信・記事は収益化を含めて許可しています（[CONTENT-POLICY.ja.md](CONTENT-POLICY.ja.md)）。
 
 連絡は [Issues](https://github.com/Mming-Lab/real-terrain-japan-worlds/issues) へ。
