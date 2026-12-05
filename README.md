@@ -39,6 +39,12 @@
 |---|---|---|---|---|
 | 姶良カルデラと桜島 1/4 | 鹿児島県｜鹿児島市・霧島市・姶良市・垂水市・鹿屋市・曽於市 | 1/4・32.0×28.0 km | [aira.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira.mcworld)（393MB）<br>[aira_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira_dry.mcworld)（390MB、水なし） | [credits/aira.md](credits/aira.md) |
 
+### 南西諸島（鹿児島県）
+
+| ワールド | 都道府県｜市町村 | 縮尺・範囲 | ダウンロード | クレジット |
+|---|---|---|---|---|
+| 鬼界カルデラ 1/4 | 鹿児島県｜三島村 | 1/4・29.3×27.3 km | [kikai.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261205/kikai.mcworld)（206MB）<br>[kikai_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261205/kikai_dry.mcworld)（193MB、水なし） | [credits/kikai.md](credits/kikai.md) |
+
 ## もっと詳しく
 
 - [ABOUT.md](ABOUT.md) … 何がデータどおりで何が遊び・模式か、座標の読み方
