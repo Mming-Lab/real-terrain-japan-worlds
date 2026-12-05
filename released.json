@@ -268,5 +268,18 @@
     "sha256": "7cc22247dd555d47fa54f506c5f2cc60b85767b642e5d8b5556a7d228bc1d2c9"
    }
   ]
+ },
+ "tairajima": {
+  "tag": "tairajima-20261205",
+  "date": "2026-12-05",
+  "title": "平島 1/2",
+  "scale_range": "1/2・7.4×7.8 km",
+  "assets": [
+   {
+    "name": "tairajima.mcworld",
+    "size": 45613256,
+    "sha256": "76eb09e98b6a7076bb7edf69e5637e52215a5e9f2edda31ddced3968949ee279"
+   }
+  ]
  }
 }

@@ -50,6 +50,7 @@
 | 口之島 1/2 | 鹿児島県｜十島村 | 1/2・9.5×11.2 km | [kuchinoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuchinoshima-20261205/kuchinoshima.mcworld)（52MB） | [credits/kuchinoshima.md](credits/kuchinoshima.md) |
 | 中之島 1/4 | 鹿児島県｜十島村 | 1/4・11.0×14.5 km | [nakanoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nakanoshima-20261205/nakanoshima.mcworld)（49MB） | [credits/nakanoshima.md](credits/nakanoshima.md) |
 | 諏訪之瀬島 1/4 | 鹿児島県｜十島村 | 1/4・11.0×13.4 km | [suwanosejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/suwanosejima-20261205/suwanosejima.mcworld)（47MB） | [credits/suwanosejima.md](credits/suwanosejima.md) |
+| 平島 1/2 | 鹿児島県｜十島村 | 1/2・7.4×7.8 km | [tairajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tairajima-20261205/tairajima.mcworld)（46MB） | [credits/tairajima.md](credits/tairajima.md) |
 
 ## もっと詳しく
 
