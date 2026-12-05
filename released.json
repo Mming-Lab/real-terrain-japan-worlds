@@ -128,5 +128,18 @@
     "sha256": "3702fef34d99bd7a6f0113675a4465b088e31133517a7afcb7b0cbe3f24eba2c"
    }
   ]
+ },
+ "hahajima": {
+  "tag": "hahajima-20261205",
+  "date": "2026-12-05",
+  "title": "母島 1/2",
+  "scale_range": "1/2・9.5×18.5 km",
+  "assets": [
+   {
+    "name": "hahajima.mcworld",
+    "size": 213811489,
+    "sha256": "45bc97dd9a9c3ca68674d851cc5b206bb2b1cad969cc95b23f1bcf94c86bfcf6"
+   }
+  ]
  }
 }

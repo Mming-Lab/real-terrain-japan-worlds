@@ -28,6 +28,7 @@
 | ワールド | 都道府県｜市町村 | 縮尺・範囲 | ダウンロード | クレジット |
 |---|---|---|---|---|
 | 父島 1/2 | 東京都｜小笠原村 | 1/2・10.5×13.5 km | [chichijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chichijima-20261205/chichijima.mcworld)（214MB） | [credits/chichijima.md](credits/chichijima.md) |
+| 母島 1/2 | 東京都｜小笠原村 | 1/2・9.5×18.5 km | [hahajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261205/hahajima.mcworld)（214MB） | [credits/hahajima.md](credits/hahajima.md) |
 
 ## もっと詳しく
 
