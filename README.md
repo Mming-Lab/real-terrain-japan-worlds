@@ -23,6 +23,12 @@
 | 八丈島 1/4 | 東京都｜八丈町 | 1/4・18.0×18.0 km | [hachijojima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hachijojima-20261205/hachijojima.mcworld)（108MB） | [credits/hachijojima.md](credits/hachijojima.md) |
 | 青ヶ島 1/2 | 東京都｜青ヶ島村 | 1/2・6.0×6.0 km | [aogashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aogashima-20261205/aogashima.mcworld)（40MB） | [credits/aogashima.md](credits/aogashima.md) |
 
+### 小笠原諸島（東京都）
+
+| ワールド | 都道府県｜市町村 | 縮尺・範囲 | ダウンロード | クレジット |
+|---|---|---|---|---|
+| 父島 1/2 | 東京都｜小笠原村 | 1/2・10.5×13.5 km | [chichijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chichijima-20261205/chichijima.mcworld)（214MB） | [credits/chichijima.md](credits/chichijima.md) |
+
 ## もっと詳しく
 
 - [ABOUT.md](ABOUT.md) … 何がデータどおりで何が遊び・模式か、座標の読み方

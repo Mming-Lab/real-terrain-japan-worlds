@@ -115,5 +115,18 @@
     "sha256": "41fdc397e6bcaaee2642caf93203d1d9be9bc46f29f0ff37b1e4f125e72d9c7f"
    }
   ]
+ },
+ "chichijima": {
+  "tag": "chichijima-20261205",
+  "date": "2026-12-05",
+  "title": "父島 1/2",
+  "scale_range": "1/2・10.5×13.5 km",
+  "assets": [
+   {
+    "name": "chichijima.mcworld",
+    "size": 214257058,
+    "sha256": "3702fef34d99bd7a6f0113675a4465b088e31133517a7afcb7b0cbe3f24eba2c"
+   }
+  ]
  }
 }
