@@ -31,6 +31,14 @@
 | 母島 1/2 | 東京都｜小笠原村 | 1/2・9.5×18.5 km | [hahajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261205/hahajima.mcworld)（214MB） | [credits/hahajima.md](credits/hahajima.md) |
 | 硫黄島（小笠原） 1/2 | 東京都｜小笠原村 | 1/2・13.5×12.0 km | [iwoto.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261205/iwoto.mcworld)（174MB） | [credits/iwoto.md](credits/iwoto.md) |
 
+## 九州沖縄
+
+### 九州本土（鹿児島県）
+
+| ワールド | 都道府県｜市町村 | 縮尺・範囲 | ダウンロード | クレジット |
+|---|---|---|---|---|
+| 姶良カルデラと桜島 1/4 | 鹿児島県｜鹿児島市・霧島市・姶良市・垂水市・鹿屋市・曽於市 | 1/4・32.0×28.0 km | [aira.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira.mcworld)（393MB）<br>[aira_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira_dry.mcworld)（390MB、水なし） | [credits/aira.md](credits/aira.md) |
+
 ## もっと詳しく
 
 - [ABOUT.md](ABOUT.md) … 何がデータどおりで何が遊び・模式か、座標の読み方
