@@ -294,5 +294,18 @@
     "sha256": "2bb297266e0fa8588717ad6570420e7b40dcc4e32b1a7d0c053849f93bfac84c"
    }
   ]
+ },
+ "kodakarajima": {
+  "tag": "kodakarajima-20261205",
+  "date": "2026-12-05",
+  "title": "小宝島 1/2",
+  "scale_range": "1/2・6.6×6.6 km",
+  "assets": [
+   {
+    "name": "kodakarajima.mcworld",
+    "size": 47294755,
+    "sha256": "d3e1650ce5743be3af3630e174bc9232775b6fa933d28ce96edb3d3b36ad69f0"
+   }
+  ]
  }
 }
