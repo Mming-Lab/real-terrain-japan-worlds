@@ -37,5 +37,18 @@
     "sha256": "90d3e0002729c54637b8434fefdc06d0a758ea3c5f107240a0120d1cb6043eaf"
    }
   ]
+ },
+ "shikinejima": {
+  "tag": "shikinejima-20261205",
+  "date": "2026-12-05",
+  "title": "式根島 1/2",
+  "scale_range": "1/2・5.6×5.0 km",
+  "assets": [
+   {
+    "name": "shikinejima.mcworld",
+    "size": 40430266,
+    "sha256": "e4598f6384fd0c6c5a111a3187885b0183179423880d58b294500dfe979eb493"
+   }
+  ]
  }
 }
