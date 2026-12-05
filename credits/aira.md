@@ -2,7 +2,7 @@
 
 鹿児島県｜鹿児島市・霧島市・姶良市・垂水市
 
-制作: **mming -ミング-**（https://mming-lab.github.io）
+制作: **mming -ミング-**（[mming-lab.github.io](https://mming-lab.github.io)）
 
 | ファイル | 大きさ |
 |---|---|
