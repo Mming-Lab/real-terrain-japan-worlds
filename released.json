@@ -307,5 +307,18 @@
     "sha256": "d3e1650ce5743be3af3630e174bc9232775b6fa933d28ce96edb3d3b36ad69f0"
    }
   ]
+ },
+ "takarajima": {
+  "tag": "takarajima-20261205",
+  "date": "2026-12-05",
+  "title": "宝島 1/2",
+  "scale_range": "1/2・9.5×8.8 km",
+  "assets": [
+   {
+    "name": "takarajima.mcworld",
+    "size": 91750610,
+    "sha256": "389e2bf9aa0c19fcee1d4863f8af3bba385cfe800c406431bc361a27182d7206"
+   }
+  ]
  }
 }

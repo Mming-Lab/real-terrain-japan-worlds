@@ -53,6 +53,7 @@
 | 平島 1/2 | 鹿児島県｜十島村 | 1/2・7.4×7.8 km | [tairajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tairajima-20261205/tairajima.mcworld)（46MB） | [credits/tairajima.md](credits/tairajima.md) |
 | 悪石島 1/2 | 鹿児島県｜十島村 | 1/2・8.4×8.8 km | [akusekijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/akusekijima-20261205/akusekijima.mcworld)（46MB） | [credits/akusekijima.md](credits/akusekijima.md) |
 | 小宝島 1/2 | 鹿児島県｜十島村 | 1/2・6.6×6.6 km | [kodakarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kodakarajima-20261205/kodakarajima.mcworld)（47MB） | [credits/kodakarajima.md](credits/kodakarajima.md) |
+| 宝島 1/2 | 鹿児島県｜十島村 | 1/2・9.5×8.8 km | [takarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takarajima-20261205/takarajima.mcworld)（92MB） | [credits/takarajima.md](credits/takarajima.md) |
 
 ## もっと詳しく
 
