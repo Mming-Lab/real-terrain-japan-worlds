@@ -46,6 +46,7 @@
 | 鬼界カルデラ 1/4 | 鹿児島県｜三島村 | 1/4・29.3×27.3 km | [kikai.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261205/kikai.mcworld)（206MB）<br>[kikai_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261205/kikai_dry.mcworld)（193MB、水なし） | [credits/kikai.md](credits/kikai.md) |
 | 竹島（三島村） 1/2 | 鹿児島県｜三島村 | 1/2・10.0×7.0 km | [takeshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takeshima-20261205/takeshima.mcworld)（58MB） | [credits/takeshima.md](credits/takeshima.md) |
 | 硫黄島（三島村） 1/4 | 鹿児島県｜三島村 | 1/4・11.3×8.8 km | [satsumaiojima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/satsumaiojima-20261205/satsumaiojima.mcworld)（34MB） | [credits/satsumaiojima.md](credits/satsumaiojima.md) |
+| 黒島 1/2 | 鹿児島県｜三島村 | 1/2・11.2×9.8 km | [kuroshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuroshima-20261205/kuroshima.mcworld)（62MB） | [credits/kuroshima.md](credits/kuroshima.md) |
 
 ## もっと詳しく
 

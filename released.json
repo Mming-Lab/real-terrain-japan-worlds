@@ -216,5 +216,18 @@
     "sha256": "a07e07ed3ef8a8f4b87c107bf0e70b8793460e8ed2f0e07680ae3cfac26123f8"
    }
   ]
+ },
+ "kuroshima": {
+  "tag": "kuroshima-20261205",
+  "date": "2026-12-05",
+  "title": "黒島 1/2",
+  "scale_range": "1/2・11.2×9.8 km",
+  "assets": [
+   {
+    "name": "kuroshima.mcworld",
+    "size": 61786603,
+    "sha256": "b690a29ca507d827e8edca81e0cbb48260193251c2fe338131b216a19032163f"
+   }
+  ]
  }
 }
