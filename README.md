@@ -11,49 +11,49 @@
 
 ### 伊豆諸島（東京都）
 
-| ワールド | 市町村 | 縮尺・範囲 | ダウンロード | クレジット |
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | クレジット |
 |---|---|---|---|---|
-| 大島 1/4 | 大島町 | 1/4・14.5×20.5 km | [oshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oshima-20261205/oshima.mcworld) | [oshima.md](credits/oshima.md) |
-| 利島 1/2 | 利島村 | 1/2・7.6×7.6 km | [toshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/toshima-20261205/toshima.mcworld) | [toshima.md](credits/toshima.md) |
-| 新島 1/2 | 新島村 | 1/2・9.0×16.5 km | [niijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/niijima-20261205/niijima.mcworld) | [niijima.md](credits/niijima.md) |
-| 式根島 1/2 | 新島村 | 1/2・5.6×5.0 km | [shikinejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shikinejima-20261205/shikinejima.mcworld) | [shikinejima.md](credits/shikinejima.md) |
-| 神津島 1/2 | 神津島村 | 1/2・9.5×11.5 km | [kozushima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kozushima-20261205/kozushima.mcworld) | [kozushima.md](credits/kozushima.md) |
-| 三宅島 1/4 | 三宅村 | 1/4・13.4×13.4 km | [miyakejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/miyakejima-20261205/miyakejima.mcworld) | [miyakejima.md](credits/miyakejima.md) |
-| 御蔵島 1/4 | 御蔵島村 | 1/4・10.2×10.6 km | [mikurajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/mikurajima-20261205/mikurajima.mcworld) | [mikurajima.md](credits/mikurajima.md) |
-| 八丈島 1/4 | 八丈町 | 1/4・18.0×18.0 km | [hachijojima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hachijojima-20261205/hachijojima.mcworld) | [hachijojima.md](credits/hachijojima.md) |
-| 青ヶ島 1/2 | 青ヶ島村 | 1/2・6.0×6.0 km | [aogashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aogashima-20261205/aogashima.mcworld) | [aogashima.md](credits/aogashima.md) |
+| 大島 1/4 | 大島町 | 1/4・14.5×20.5 | [oshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oshima-20261205/oshima.mcworld) | [oshima.md](credits/oshima.md) |
+| 利島 1/2 | 利島村 | 1/2・7.6×7.6 | [toshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/toshima-20261205/toshima.mcworld) | [toshima.md](credits/toshima.md) |
+| 新島 1/2 | 新島村 | 1/2・9.0×16.5 | [niijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/niijima-20261205/niijima.mcworld) | [niijima.md](credits/niijima.md) |
+| 式根島 1/2 | 新島村 | 1/2・5.6×5.0 | [shikinejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shikinejima-20261205/shikinejima.mcworld) | [shikinejima.md](credits/shikinejima.md) |
+| 神津島 1/2 | 神津島村 | 1/2・9.5×11.5 | [kozushima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kozushima-20261205/kozushima.mcworld) | [kozushima.md](credits/kozushima.md) |
+| 三宅島 1/4 | 三宅村 | 1/4・13.4×13.4 | [miyakejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/miyakejima-20261205/miyakejima.mcworld) | [miyakejima.md](credits/miyakejima.md) |
+| 御蔵島 1/4 | 御蔵島村 | 1/4・10.2×10.6 | [mikurajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/mikurajima-20261205/mikurajima.mcworld) | [mikurajima.md](credits/mikurajima.md) |
+| 八丈島 1/4 | 八丈町 | 1/4・18.0×18.0 | [hachijojima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hachijojima-20261205/hachijojima.mcworld) | [hachijojima.md](credits/hachijojima.md) |
+| 青ヶ島 1/2 | 青ヶ島村 | 1/2・6.0×6.0 | [aogashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aogashima-20261205/aogashima.mcworld) | [aogashima.md](credits/aogashima.md) |
 
 ### 小笠原諸島（東京都）
 
-| ワールド | 市町村 | 縮尺・範囲 | ダウンロード | クレジット |
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | クレジット |
 |---|---|---|---|---|
-| 父島 1/2 | 小笠原村 | 1/2・10.5×13.5 km | [chichijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chichijima-20261205/chichijima.mcworld) | [chichijima.md](credits/chichijima.md) |
-| 母島 1/2 | 小笠原村 | 1/2・9.5×18.5 km | [hahajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261205/hahajima.mcworld) | [hahajima.md](credits/hahajima.md) |
-| 硫黄島 1/2 | 小笠原村 | 1/2・13.5×12.0 km | [iwoto.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261205/iwoto.mcworld) | [iwoto.md](credits/iwoto.md) |
+| 父島 1/2 | 小笠原村 | 1/2・10.5×13.5 | [chichijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chichijima-20261205/chichijima.mcworld) | [chichijima.md](credits/chichijima.md) |
+| 母島 1/2 | 小笠原村 | 1/2・9.5×18.5 | [hahajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261205/hahajima.mcworld) | [hahajima.md](credits/hahajima.md) |
+| 硫黄島 1/2 | 小笠原村 | 1/2・13.5×12.0 | [iwoto.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261205/iwoto.mcworld) | [iwoto.md](credits/iwoto.md) |
 
 ## 九州沖縄
 
 ### 九州本土（鹿児島県）
 
-| ワールド | 市町村 | 縮尺・範囲 | ダウンロード | クレジット |
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | クレジット |
 |---|---|---|---|---|
-| 姶良カルデラと桜島 1/4 | 鹿児島市・霧島市・姶良市・垂水市 | 1/4・32.0×28.0 km | [aira.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira.mcworld)<br>[aira_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira_dry.mcworld)（水なし） | [aira.md](credits/aira.md) |
+| 姶良カルデラと桜島 1/4 | 鹿児島市・霧島市・姶良市・垂水市 | 1/4・32.0×28.0 | [aira.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira.mcworld)<br>[aira_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira_dry.mcworld)（水なし） | [aira.md](credits/aira.md) |
 
 ### 南西諸島（鹿児島県）
 
-| ワールド | 市町村 | 縮尺・範囲 | ダウンロード | クレジット |
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | クレジット |
 |---|---|---|---|---|
-| 鬼界カルデラと竹島と硫黄島 1/4 | 三島村 | 1/4・29.3×27.3 km | [kikai.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261205/kikai.mcworld)<br>[kikai_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261205/kikai_dry.mcworld)（水なし） | [kikai.md](credits/kikai.md) |
-| 竹島 1/2 | 三島村 | 1/2・10.0×7.0 km | [takeshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takeshima-20261205/takeshima.mcworld) | [takeshima.md](credits/takeshima.md) |
-| 硫黄島 1/4 | 三島村 | 1/4・11.3×8.8 km | [satsumaiojima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/satsumaiojima-20261205/satsumaiojima.mcworld) | [satsumaiojima.md](credits/satsumaiojima.md) |
-| 黒島 1/2 | 三島村 | 1/2・11.2×9.8 km | [kuroshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuroshima-20261205/kuroshima.mcworld) | [kuroshima.md](credits/kuroshima.md) |
-| 口之島 1/2 | 十島村 | 1/2・9.5×11.2 km | [kuchinoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuchinoshima-20261205/kuchinoshima.mcworld) | [kuchinoshima.md](credits/kuchinoshima.md) |
-| 中之島 1/4 | 十島村 | 1/4・11.0×14.5 km | [nakanoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nakanoshima-20261205/nakanoshima.mcworld) | [nakanoshima.md](credits/nakanoshima.md) |
-| 諏訪之瀬島 1/4 | 十島村 | 1/4・11.0×13.4 km | [suwanosejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/suwanosejima-20261205/suwanosejima.mcworld) | [suwanosejima.md](credits/suwanosejima.md) |
-| 平島 1/2 | 十島村 | 1/2・7.4×7.8 km | [tairajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tairajima-20261205/tairajima.mcworld) | [tairajima.md](credits/tairajima.md) |
-| 悪石島 1/2 | 十島村 | 1/2・8.4×8.8 km | [akusekijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/akusekijima-20261205/akusekijima.mcworld) | [akusekijima.md](credits/akusekijima.md) |
-| 小宝島 1/2 | 十島村 | 1/2・6.6×6.6 km | [kodakarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kodakarajima-20261205/kodakarajima.mcworld) | [kodakarajima.md](credits/kodakarajima.md) |
-| 宝島 1/2 | 十島村 | 1/2・9.5×8.8 km | [takarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takarajima-20261205/takarajima.mcworld) | [takarajima.md](credits/takarajima.md) |
+| 鬼界カルデラと竹島と硫黄島 1/4 | 三島村 | 1/4・29.3×27.3 | [kikai.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261205/kikai.mcworld)<br>[kikai_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261205/kikai_dry.mcworld)（水なし） | [kikai.md](credits/kikai.md) |
+| 竹島 1/2 | 三島村 | 1/2・10.0×7.0 | [takeshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takeshima-20261205/takeshima.mcworld) | [takeshima.md](credits/takeshima.md) |
+| 硫黄島 1/4 | 三島村 | 1/4・11.3×8.8 | [satsumaiojima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/satsumaiojima-20261205/satsumaiojima.mcworld) | [satsumaiojima.md](credits/satsumaiojima.md) |
+| 黒島 1/2 | 三島村 | 1/2・11.2×9.8 | [kuroshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuroshima-20261205/kuroshima.mcworld) | [kuroshima.md](credits/kuroshima.md) |
+| 口之島 1/2 | 十島村 | 1/2・9.5×11.2 | [kuchinoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuchinoshima-20261205/kuchinoshima.mcworld) | [kuchinoshima.md](credits/kuchinoshima.md) |
+| 中之島 1/4 | 十島村 | 1/4・11.0×14.5 | [nakanoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nakanoshima-20261205/nakanoshima.mcworld) | [nakanoshima.md](credits/nakanoshima.md) |
+| 諏訪之瀬島 1/4 | 十島村 | 1/4・11.0×13.4 | [suwanosejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/suwanosejima-20261205/suwanosejima.mcworld) | [suwanosejima.md](credits/suwanosejima.md) |
+| 平島 1/2 | 十島村 | 1/2・7.4×7.8 | [tairajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tairajima-20261205/tairajima.mcworld) | [tairajima.md](credits/tairajima.md) |
+| 悪石島 1/2 | 十島村 | 1/2・8.4×8.8 | [akusekijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/akusekijima-20261205/akusekijima.mcworld) | [akusekijima.md](credits/akusekijima.md) |
+| 小宝島 1/2 | 十島村 | 1/2・6.6×6.6 | [kodakarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kodakarajima-20261205/kodakarajima.mcworld) | [kodakarajima.md](credits/kodakarajima.md) |
+| 宝島 1/2 | 十島村 | 1/2・9.5×8.8 | [takarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takarajima-20261205/takarajima.mcworld) | [takarajima.md](credits/takarajima.md) |
 
 ## もっと詳しく
 
