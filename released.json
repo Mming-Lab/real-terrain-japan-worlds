@@ -50,5 +50,18 @@
     "sha256": "e4598f6384fd0c6c5a111a3187885b0183179423880d58b294500dfe979eb493"
    }
   ]
+ },
+ "kozushima": {
+  "tag": "kozushima-20261205",
+  "date": "2026-12-05",
+  "title": "神津島 1/2",
+  "scale_range": "1/2・9.5×11.5 km",
+  "assets": [
+   {
+    "name": "kozushima.mcworld",
+    "size": 117073576,
+    "sha256": "99980a0b2f6ec5b1f7ad68106ac462a1597ad8a532f70dc3f7b0e6d746ca9c19"
+   }
+  ]
  }
 }
