@@ -29,6 +29,7 @@
 |---|---|---|---|---|
 | 父島 1/2 | 東京都｜小笠原村 | 1/2・10.5×13.5 km | [chichijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chichijima-20261205/chichijima.mcworld)（214MB） | [credits/chichijima.md](credits/chichijima.md) |
 | 母島 1/2 | 東京都｜小笠原村 | 1/2・9.5×18.5 km | [hahajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261205/hahajima.mcworld)（214MB） | [credits/hahajima.md](credits/hahajima.md) |
+| 硫黄島（小笠原） 1/2 | 東京都｜小笠原村 | 1/2・13.5×12.0 km | [iwoto.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261205/iwoto.mcworld)（174MB） | [credits/iwoto.md](credits/iwoto.md) |
 
 ## もっと詳しく
 

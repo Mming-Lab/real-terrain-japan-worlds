@@ -141,5 +141,18 @@
     "sha256": "45bc97dd9a9c3ca68674d851cc5b206bb2b1cad969cc95b23f1bcf94c86bfcf6"
    }
   ]
+ },
+ "iwoto": {
+  "tag": "iwoto-20261205",
+  "date": "2026-12-05",
+  "title": "硫黄島（小笠原） 1/2",
+  "scale_range": "1/2・13.5×12.0 km",
+  "assets": [
+   {
+    "name": "iwoto.mcworld",
+    "size": 174072803,
+    "sha256": "b425ac1c0b0ff7bfa317a0446bc87fd436c31d418ac8524c65908ac3e984ba29"
+   }
+  ]
  }
 }
