@@ -37,7 +37,7 @@
 
 | ワールド | 市町村 | 縮尺・範囲 | ダウンロード | クレジット |
 |---|---|---|---|---|
-| 姶良カルデラと桜島 1/4 | 鹿児島市・霧島市・姶良市・垂水市・鹿屋市・曽於市 | 1/4・32.0×28.0 km | [aira.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira.mcworld)<br>[aira_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira_dry.mcworld)（水なし） | [aira.md](credits/aira.md) |
+| 姶良カルデラと桜島 1/4 | 鹿児島市・霧島市・姶良市・垂水市 | 1/4・32.0×28.0 km | [aira.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira.mcworld)<br>[aira_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira_dry.mcworld)（水なし） | [aira.md](credits/aira.md) |
 
 ### 南西諸島（鹿児島県）
 
