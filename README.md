@@ -19,6 +19,7 @@
 | 式根島 1/2 | 東京都｜新島村 | 1/2・5.6×5.0 km | [shikinejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shikinejima-20261205/shikinejima.mcworld)（40MB） | [credits/shikinejima.md](credits/shikinejima.md) |
 | 神津島 1/2 | 東京都｜神津島村 | 1/2・9.5×11.5 km | [kozushima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kozushima-20261205/kozushima.mcworld)（117MB） | [credits/kozushima.md](credits/kozushima.md) |
 | 三宅島 1/4 | 東京都｜三宅村 | 1/4・13.4×13.4 km | [miyakejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/miyakejima-20261205/miyakejima.mcworld)（69MB） | [credits/miyakejima.md](credits/miyakejima.md) |
+| 御蔵島 1/4 | 東京都｜御蔵島村 | 1/4・10.2×10.6 km | [mikurajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/mikurajima-20261205/mikurajima.mcworld)（33MB） | [credits/mikurajima.md](credits/mikurajima.md) |
 
 ## もっと詳しく
 
