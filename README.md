@@ -43,7 +43,7 @@
 
 | ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | クレジット |
 |---|---|---|---|---|
-| 鬼界カルデラと竹島と硫黄島 1/4 | 三島村 | 1/4・29.3×27.3 | [kikai.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261205/kikai.mcworld)<br>[kikai_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261205/kikai_dry.mcworld)（水なし） | [kikai.md](credits/kikai.md) |
+| 鬼界カルデラと竹島と硫黄島 1/4 | 三島村 | 1/4・29.3×27.3 | [kikai.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261206/kikai.mcworld)<br>[kikai_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261206/kikai_dry.mcworld)（水なし） | [kikai.md](credits/kikai.md) |
 | 竹島 1/2 | 三島村 | 1/2・10.0×7.0 | [takeshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takeshima-20261205/takeshima.mcworld) | [takeshima.md](credits/takeshima.md) |
 | 硫黄島 1/4 | 三島村 | 1/4・11.3×8.8 | [satsumaiojima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/satsumaiojima-20261205/satsumaiojima.mcworld) | [satsumaiojima.md](credits/satsumaiojima.md) |
 | 黒島 1/2 | 三島村 | 1/2・11.2×9.8 | [kuroshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuroshima-20261205/kuroshima.mcworld) | [kuroshima.md](credits/kuroshima.md) |
