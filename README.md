@@ -60,6 +60,7 @@
 | 口永良部島 1/4 | 屋久島町 | 1/4・15.9×11.5 | [kuchinoerabu.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuchinoerabu-20261207/kuchinoerabu.mcworld) | [kuchinoerabu.md](credits/kuchinoerabu.md) |
 | 奄美大島と加計呂麻島・請島・与路島 1/8 | 奄美市・大和村・宇検村・瀬戸内町・龍郷町 | 1/8・62.0×62.5 | [amami.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/amami-20261207/amami.mcworld) | [amami.md](credits/amami.md) |
 | 喜界島 1/2 | 喜界町 | 1/2・15.9×15.6 | [kikaijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikaijima-20261207/kikaijima.mcworld) | [kikaijima.md](credits/kikaijima.md) |
+| 徳之島 1/4 | 徳之島町・天城町・伊仙町 | 1/4・19.6×29.8 | [tokunoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tokunoshima-20261207/tokunoshima.mcworld) | [tokunoshima.md](credits/tokunoshima.md) |
 
 ### 甑島列島（鹿児島県）
 
