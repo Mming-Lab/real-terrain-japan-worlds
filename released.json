@@ -437,5 +437,18 @@
     "sha256": "2a645f2958365b05c259c0b24c84347a9ba472c0a2bab9c77f7a40c03cdbbc08"
    }
   ]
+ },
+ "yoron": {
+  "tag": "yoron-20261207",
+  "date": "2026-12-07",
+  "title": "与論島 1/2",
+  "scale_range": "1/2・10.2×9.4 km",
+  "assets": [
+   {
+    "name": "yoron.mcworld",
+    "size": 114561369,
+    "sha256": "fddd6dd608f099d579d451dd261fc185b2d7dab55733f0e32d0739bcf55642cc"
+   }
+  ]
  }
 }

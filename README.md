@@ -62,6 +62,7 @@
 | 喜界島 1/2 | 喜界町 | 1/2・15.9×15.6 | [kikaijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikaijima-20261207/kikaijima.mcworld) | [kikaijima.md](credits/kikaijima.md) |
 | 徳之島 1/4 | 徳之島町・天城町・伊仙町 | 1/4・19.6×29.8 | [tokunoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tokunoshima-20261207/tokunoshima.mcworld) | [tokunoshima.md](credits/tokunoshima.md) |
 | 沖永良部島 1/4 | 和泊町・知名町 | 1/4・23.0×16.5 | [okinoerabu.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/okinoerabu-20261207/okinoerabu.mcworld) | [okinoerabu.md](credits/okinoerabu.md) |
+| 与論島 1/2 | 与論町 | 1/2・10.2×9.4 | [yoron.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yoron-20261207/yoron.mcworld) | [yoron.md](credits/yoron.md) |
 
 ### 甑島列島（鹿児島県）
 
