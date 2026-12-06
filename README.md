@@ -11,7 +11,7 @@
 
 ### 伊豆諸島（東京都）
 
-| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | クレジット |
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|
 | 大島 1/4 | 大島町 | 1/4・14.5×20.5 | [oshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oshima-20261205/oshima.mcworld) | [oshima.md](credits/oshima.md) |
 | 利島 1/2 | 利島村 | 1/2・7.6×7.6 | [toshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/toshima-20261205/toshima.mcworld) | [toshima.md](credits/toshima.md) |
@@ -25,7 +25,7 @@
 
 ### 小笠原諸島（東京都）
 
-| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | クレジット |
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|
 | 父島 1/2 | 小笠原村 | 1/2・10.5×13.5 | [chichijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chichijima-20261205/chichijima.mcworld) | [chichijima.md](credits/chichijima.md) |
 | 母島 1/2 | 小笠原村 | 1/2・9.5×18.5 | [hahajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261205/hahajima.mcworld) | [hahajima.md](credits/hahajima.md) |
@@ -35,13 +35,13 @@
 
 ### 九州本土（鹿児島県）
 
-| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | クレジット |
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|
 | 姶良カルデラと桜島 1/4 | 鹿児島市・霧島市・姶良市・垂水市 | 1/4・32.0×28.0 | [aira.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira.mcworld)<br>[aira_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira_dry.mcworld)（水なし） | [aira.md](credits/aira.md) |
 
 ### 南西諸島（鹿児島県）
 
-| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | クレジット |
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|
 | 鬼界カルデラと竹島と硫黄島 1/4 | 三島村 | 1/4・29.3×27.3 | [kikai.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261206/kikai.mcworld)<br>[kikai_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261206/kikai_dry.mcworld)（水なし） | [kikai.md](credits/kikai.md) |
 | 竹島 1/2 | 三島村 | 1/2・10.0×7.0 | [takeshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takeshima-20261205/takeshima.mcworld) | [takeshima.md](credits/takeshima.md) |
@@ -58,7 +58,7 @@
 ## もっと詳しく
 
 - [ABOUT.md](ABOUT.md) … 何がデータどおりで何が遊び・模式か、座標の読み方
-- [CREDITS.md](CREDITS.md) … データの出典（国土地理院、内閣府、環境省、産総研）。ワールドごとの出典は一覧の「クレジット」
+- [CREDITS.md](CREDITS.md) … データの出典（国土地理院、内閣府、環境省、産総研）。ワールドごとの出典は一覧の「詳細」
 
 ## ライセンス
 
