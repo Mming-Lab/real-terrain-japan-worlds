@@ -372,5 +372,18 @@
     "sha256": "201af7cecda7f5cdb923c4cc0aed86001802b4a0c0f785aef18fe063189f35e2"
    }
   ]
+ },
+ "kuchinoerabu": {
+  "tag": "kuchinoerabu-20261207",
+  "date": "2026-12-07",
+  "title": "口永良部島 1/4",
+  "scale_range": "1/4・15.9×11.5 km",
+  "assets": [
+   {
+    "name": "kuchinoerabu.mcworld",
+    "size": 48876106,
+    "sha256": "0b902e1a3249e6d1e7c5b08c6bb59de24c4ca4a711d7e9eae96f22e9d508e1eb"
+   }
+  ]
  }
 }
