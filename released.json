@@ -398,5 +398,18 @@
     "sha256": "da3800b0c614bd34ef8cb9ce4e9ef449519535f0e8d914067a589d4b1c87779a"
    }
   ]
+ },
+ "kikaijima": {
+  "tag": "kikaijima-20261207",
+  "date": "2026-12-07",
+  "title": "喜界島 1/2",
+  "scale_range": "1/2・15.9×15.6 km",
+  "assets": [
+   {
+    "name": "kikaijima.mcworld",
+    "size": 303785440,
+    "sha256": "d5609e0f58081d75825437325128ba092442de53c2081953a29542c82cc198d9"
+   }
+  ]
  }
 }
