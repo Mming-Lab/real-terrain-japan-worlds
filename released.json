@@ -385,5 +385,18 @@
     "sha256": "0b902e1a3249e6d1e7c5b08c6bb59de24c4ca4a711d7e9eae96f22e9d508e1eb"
    }
   ]
+ },
+ "amami": {
+  "tag": "amami-20261207",
+  "date": "2026-12-07",
+  "title": "奄美大島と加計呂麻島・請島・与路島 1/8",
+  "scale_range": "1/8・62.0×62.5 km",
+  "assets": [
+   {
+    "name": "amami.mcworld",
+    "size": 311555813,
+    "sha256": "da3800b0c614bd34ef8cb9ce4e9ef449519535f0e8d914067a589d4b1c87779a"
+   }
+  ]
  }
 }

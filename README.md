@@ -58,6 +58,7 @@
 | 種子島と馬毛島 1/4 | 西之表市・中種子町・南種子町 | 1/4・27.6×59.0 | [tanegashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tanegashima-20261207/tanegashima.mcworld) | [tanegashima.md](credits/tanegashima.md) |
 | 屋久島 1/4 | 屋久島町 | 1/4・32.5×31.1 | [yakushima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yakushima-20261207/yakushima.mcworld) | [yakushima.md](credits/yakushima.md) |
 | 口永良部島 1/4 | 屋久島町 | 1/4・15.9×11.5 | [kuchinoerabu.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuchinoerabu-20261207/kuchinoerabu.mcworld) | [kuchinoerabu.md](credits/kuchinoerabu.md) |
+| 奄美大島と加計呂麻島・請島・与路島 1/8 | 奄美市・大和村・宇検村・瀬戸内町・龍郷町 | 1/8・62.0×62.5 | [amami.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/amami-20261207/amami.mcworld) | [amami.md](credits/amami.md) |
 
 ### 甑島列島（鹿児島県）
 
