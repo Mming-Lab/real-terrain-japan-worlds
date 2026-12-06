@@ -38,6 +38,7 @@
 | ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|
 | 姶良カルデラと桜島 1/4 | 鹿児島市・霧島市・姶良市・垂水市 | 1/4・32.0×28.0 | [aira.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira.mcworld)<br>[aira_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira_dry.mcworld)（水なし） | [aira.md](credits/aira.md) |
+| 長島周辺 1/4 | 長島町・出水市 | 1/4・19.8×27.6 | [nagashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nagashima-20261207/nagashima.mcworld) | [nagashima.md](credits/nagashima.md) |
 
 ### 南西諸島（鹿児島県）
 

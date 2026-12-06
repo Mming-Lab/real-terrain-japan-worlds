@@ -320,5 +320,18 @@
     "sha256": "389e2bf9aa0c19fcee1d4863f8af3bba385cfe800c406431bc361a27182d7206"
    }
   ]
+ },
+ "nagashima": {
+  "tag": "nagashima-20261207",
+  "date": "2026-12-07",
+  "title": "長島周辺 1/4",
+  "scale_range": "1/4・19.8×27.6 km",
+  "assets": [
+   {
+    "name": "nagashima.mcworld",
+    "size": 246220019,
+    "sha256": "c6288373041e1905e45af1de346f49e273174472695a1e77ba2df25731ecf500"
+   }
+  ]
  }
 }
