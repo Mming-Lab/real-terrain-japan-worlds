@@ -56,6 +56,12 @@
 | 小宝島 1/2 | 十島村 | 1/2・6.6×6.6 | [kodakarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kodakarajima-20261205/kodakarajima.mcworld) | [kodakarajima.md](credits/kodakarajima.md) |
 | 宝島 1/2 | 十島村 | 1/2・9.5×8.8 | [takarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takarajima-20261205/takarajima.mcworld) | [takarajima.md](credits/takarajima.md) |
 
+### 甑島列島（鹿児島県）
+
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|
+| 甑島列島 1/4 | 薩摩川内市 | 1/4・30.0×33.2 | [koshiki.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/koshiki-20261207/koshiki.mcworld) | [koshiki.md](credits/koshiki.md) |
+
 ## もっと詳しく
 
 - [ABOUT.md](ABOUT.md) … 何がデータどおりで何が遊び・模式か、座標の読み方
