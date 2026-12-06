@@ -55,6 +55,7 @@
 | 悪石島 1/2 | 十島村 | 1/2・8.4×8.8 | [akusekijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/akusekijima-20261205/akusekijima.mcworld) | [akusekijima.md](credits/akusekijima.md) |
 | 小宝島 1/2 | 十島村 | 1/2・6.6×6.6 | [kodakarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kodakarajima-20261205/kodakarajima.mcworld) | [kodakarajima.md](credits/kodakarajima.md) |
 | 宝島 1/2 | 十島村 | 1/2・9.5×8.8 | [takarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takarajima-20261205/takarajima.mcworld) | [takarajima.md](credits/takarajima.md) |
+| 種子島と馬毛島 1/4 | 西之表市・中種子町・南種子町 | 1/4・27.6×59.0 | [tanegashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tanegashima-20261207/tanegashima.mcworld) | [tanegashima.md](credits/tanegashima.md) |
 
 ### 甑島列島（鹿児島県）
 

@@ -346,5 +346,18 @@
     "sha256": "105e897da9dfa4ff4efac8e7b3c34025f472861919923dccc5b65b699347470e"
    }
   ]
+ },
+ "tanegashima": {
+  "tag": "tanegashima-20261207",
+  "date": "2026-12-07",
+  "title": "種子島と馬毛島 1/4",
+  "scale_range": "1/4・27.6×59.0 km",
+  "assets": [
+   {
+    "name": "tanegashima.mcworld",
+    "size": 662419596,
+    "sha256": "9ddd13eff8e073fba6da966bd5305dd797d16ef240cdcc226a0eedd47f9272d2"
+   }
+  ]
  }
 }
