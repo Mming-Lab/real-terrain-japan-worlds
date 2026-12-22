@@ -52,6 +52,7 @@
 
 | ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|
+| 蓋井島 1/2 | 下関市 | 1/2・4.3×4.6 | [futaoijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261222/futaoijima.mcworld)<br>[futaoijima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261222/futaoijima_dry.mcworld)（水なし） | [futaoijima.md](credits/futaoijima.md) |
 | 彦島・竹ノ子島・六連島 1/2 | 下関市 | 1/2・8.4×9.7 | [hikoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima.mcworld)<br>[hikoshima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima_dry.mcworld)（水なし） | [hikoshima.md](credits/hikoshima.md) |
 
 ## 九州沖縄
