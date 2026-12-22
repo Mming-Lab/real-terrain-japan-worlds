@@ -76,6 +76,12 @@
 
 ## 九州沖縄
 
+### 佐賀県
+
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|
+| 加唐島・松島・小川島・加部島 1/2 | 唐津市 | 1/2・8.3×10.3 | [kakarashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261222/kakarashima.mcworld)<br>[kakarashima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261222/kakarashima_dry.mcworld)（水なし） | [kakarashima.md](credits/kakarashima.md) |
+
 ### 熊本県
 
 | ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |

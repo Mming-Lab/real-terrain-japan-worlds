@@ -684,5 +684,23 @@
     "sha256": "5088db42f6b221e9a58047c4811e4956d5c574a3629b7226c0a9849930f6613b"
    }
   ]
+ },
+ "kakarashima": {
+  "tag": "kakarashima-20261222",
+  "date": "2026-12-22",
+  "title": "加唐島・松島・小川島・加部島 1/2",
+  "scale_range": "1/2・8.3×10.3 km",
+  "assets": [
+   {
+    "name": "kakarashima.mcworld",
+    "size": 127789412,
+    "sha256": "58656998b4c9a5a3a2331a32e9e318e719ea40e8d932fb52ee36d0dc8856cc86"
+   },
+   {
+    "name": "kakarashima_dry.mcworld",
+    "size": 124895145,
+    "sha256": "46491b81a9ad5a19a7e828bfe7ee8db5046e4589f0dc3de3108f506b94d04645"
+   }
+  ]
  }
 }
