@@ -37,6 +37,14 @@
 | 母島 1/2 | 小笠原村 | 1/2・9.5×18.5 | [hahajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261205/hahajima.mcworld) | [hahajima.md](credits/hahajima.md) |
 | 硫黄島 1/2 | 小笠原村 | 1/2・13.5×12.0 | [iwoto.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261205/iwoto.mcworld) | [iwoto.md](credits/iwoto.md) |
 
+## 近畿
+
+### 和歌山県
+
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|
+| 中の島 1/2 | 那智勝浦町 | 1/2・2.8×2.8 | [nachinakanoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nachinakanoshima-20261222/nachinakanoshima.mcworld)<br>[nachinakanoshima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nachinakanoshima-20261222/nachinakanoshima_dry.mcworld)（水なし） | [nachinakanoshima.md](credits/nachinakanoshima.md) |
+
 ## 九州沖縄
 
 ### 九州本土（鹿児島県）
