@@ -594,5 +594,23 @@
     "sha256": "3e5260ea1dcb0eae9e23db317adbd101fb29d83494936f14bea101e4f36f4ff5"
    }
   ]
+ },
+ "ishima": {
+  "tag": "ishima-20261222",
+  "date": "2026-12-22",
+  "title": "伊島 1/2",
+  "scale_range": "1/2・4.7×4.0 km",
+  "assets": [
+   {
+    "name": "ishima.mcworld",
+    "size": 26475467,
+    "sha256": "8716458ec7e63603fe7466320175b5a0f96f8969d4f11197e3903d605576468a"
+   },
+   {
+    "name": "ishima_dry.mcworld",
+    "size": 25799664,
+    "sha256": "de514fad010738b9e964e3c7930f82b4b5893c45a56a3b2fd297ba49adfeb727"
+   }
+  ]
  }
 }

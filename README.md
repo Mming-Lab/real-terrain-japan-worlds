@@ -64,6 +64,7 @@
 | ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|
 | 大毛島・島田島 1/2 | 鳴門市 | 1/2・7.3×9.3 | [naruto.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/naruto-20261222/naruto.mcworld)<br>[naruto_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/naruto-20261222/naruto_dry.mcworld)（水なし） | [naruto.md](credits/naruto.md) |
+| 伊島 1/2 | 阿南市 | 1/2・4.7×4.0 | [ishima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ishima-20261222/ishima.mcworld)<br>[ishima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ishima-20261222/ishima_dry.mcworld)（水なし） | [ishima.md](credits/ishima.md) |
 
 ## 九州沖縄
 
