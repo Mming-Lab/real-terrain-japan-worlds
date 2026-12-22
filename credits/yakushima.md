@@ -4,7 +4,9 @@
 
 制作: **mming -ミング-**（[mming-lab.github.io](https://mming-lab.github.io)）
 
-ファイル: `yakushima.mcworld`
+ファイル: `yakushima.mcworld`、`yakushima_dry.mcworld`（水なし）
+
+**アドオン入り**: このワールドには、ワールドの高さを広げるアドオン（ビヘイビアーパック）が入っています。山の高い所が標準の高さの上限（y=320）を超えるためです。アドオンは外さないでください。
 
 ![範囲の地図](../previews/yakushima.png)
 

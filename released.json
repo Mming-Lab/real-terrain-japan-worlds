@@ -361,8 +361,8 @@
   ]
  },
  "yakushima": {
-  "tag": "yakushima-20261207",
-  "date": "2026-12-07",
+  "tag": "yakushima-20261222",
+  "date": "2026-12-22",
   "title": "屋久島 1/4",
   "scale_range": "1/4・32.5×31.1 km",
   "assets": [
@@ -370,6 +370,11 @@
     "name": "yakushima.mcworld",
     "size": 516214607,
     "sha256": "201af7cecda7f5cdb923c4cc0aed86001802b4a0c0f785aef18fe063189f35e2"
+   },
+   {
+    "name": "yakushima_dry.mcworld",
+    "size": 510016117,
+    "sha256": "3d2f71f2c433b09a9135b511ff7c519c75153e67160f6fc22eee4649d72d5f33"
    }
   ]
  },
