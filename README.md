@@ -76,6 +76,12 @@
 
 ## 九州沖縄
 
+### 熊本県
+
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|
+| 戸馳島 1/2 | 宇城市 | 1/2・5.6×5.8 | [tobasejima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobasejima-20261222/tobasejima.mcworld)<br>[tobasejima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobasejima-20261222/tobasejima_dry.mcworld)（水なし） | [tobasejima.md](credits/tobasejima.md) |
+
 ### 九州本土（鹿児島県）
 
 | ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
