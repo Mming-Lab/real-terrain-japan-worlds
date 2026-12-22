@@ -1,5 +1,7 @@
 # 実在の日本の地形でつくるワールド（統合版・教育版マインクラフト用）
 
+![鬼界カルデラ 1/4（水なし）の硫黄岳](banner.jpg)
+
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 （マインクラフト公式の製品ではありません。Mojang・Microsoft の承認や関係はありません。）
 
