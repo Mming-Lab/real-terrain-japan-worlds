@@ -4,7 +4,7 @@
 
 制作: **mming -ミング-**（[mming-lab.github.io](https://mming-lab.github.io)）
 
-ファイル: `nakanoshima.mcworld`
+ファイル: `nakanoshima.mcworld`、`nakanoshima_dry.mcworld`（水なし）
 
 ![範囲の地図](../previews/nakanoshima.png)
 

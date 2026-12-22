@@ -324,8 +324,8 @@
   ]
  },
  "nakanoshima": {
-  "tag": "nakanoshima-20261205",
-  "date": "2026-12-05",
+  "tag": "nakanoshima-20261222",
+  "date": "2026-12-22",
   "title": "中之島 1/4",
   "scale_range": "1/4・11.0×14.5 km",
   "assets": [
@@ -333,6 +333,11 @@
     "name": "nakanoshima.mcworld",
     "size": 48860119,
     "sha256": "a54312f501700358625c3892fc1057e124abbdaaf9d11753c12a2404293f41d7"
+   },
+   {
+    "name": "nakanoshima_dry.mcworld",
+    "size": 46627059,
+    "sha256": "299fc378a67cb448731edb204ffaa4e764f32d53412a14bbab5ec5ee9c62829d"
    }
   ]
  },
