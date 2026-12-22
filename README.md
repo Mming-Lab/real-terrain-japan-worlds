@@ -89,7 +89,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 長島周辺 1/4 | － | 長島町・出水市 | 1/4・19.8×27.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nagashima-20261207/nagashima.mcworld) | [詳細](credits/nagashima.md) |
+| 長島周辺 1/4 | － | 長島町・出水市 | 1/4・19.8×27.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nagashima-20261222/nagashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nagashima-20261222/nagashima_dry.mcworld) | [詳細](credits/nagashima.md) |
 | 甑島列島 1/4 | － | 薩摩川内市 | 1/4・30.0×33.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/koshiki-20261207/koshiki.mcworld) | [詳細](credits/koshiki.md) |
 | 姶良カルデラと桜島 1/4 | － | 鹿児島市・霧島市・姶良市・垂水市 | 1/4・32.0×28.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira_dry.mcworld) | [詳細](credits/aira.md) |
 | 種子島と馬毛島 1/4 | － | 西之表市・中種子町・南種子町 | 1/4・27.6×59.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tanegashima-20261207/tanegashima.mcworld) | [詳細](credits/tanegashima.md) |

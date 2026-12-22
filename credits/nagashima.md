@@ -4,7 +4,7 @@
 
 制作: **mming -ミング-**（[mming-lab.github.io](https://mming-lab.github.io)）
 
-ファイル: `nagashima.mcworld`
+ファイル: `nagashima.mcworld`、`nagashima_dry.mcworld`（水なし）
 
 ![範囲の地図](../previews/nagashima.png)
 
