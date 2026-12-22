@@ -216,20 +216,20 @@
   ]
  },
  "aira": {
-  "tag": "aira-20261205",
-  "date": "2026-12-05",
+  "tag": "aira-20261222",
+  "date": "2026-12-22",
   "title": "姶良カルデラと桜島 1/4",
   "scale_range": "1/4・32.0×28.0 km",
   "assets": [
    {
     "name": "aira.mcworld",
-    "size": 392518249,
-    "sha256": "6fd1efbf6cf1c22aab63842caf49eaa05d302642d86c721eedbaf3c4e6d977fa"
+    "size": 392907992,
+    "sha256": "d215b2c313ddda0a750a8b542749cc692e1f939f92aac6fd74ef4d35362f648c"
    },
    {
     "name": "aira_dry.mcworld",
-    "size": 389551446,
-    "sha256": "64759d54a4bb57421303c9ee4b22d34f005be16e40ddd40d33f6b35aceda08e7"
+    "size": 389945672,
+    "sha256": "34a1b7ef44a4fdd05b5b7b718b260d4dcbd6c1f1ce8d28c05103c937cbf80bbe"
    }
   ]
  },
