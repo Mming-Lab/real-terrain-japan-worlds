@@ -9,6 +9,12 @@
 
 ## 関東
 
+### 神奈川県
+
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|
+| 江の島 1/2 | 藤沢市 | 1/2・3.2×2.6 | [enoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261222/enoshima.mcworld)<br>[enoshima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261222/enoshima_dry.mcworld)（水なし） | [enoshima.md](credits/enoshima.md) |
+
 ### 伊豆諸島（東京都）
 
 | ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
