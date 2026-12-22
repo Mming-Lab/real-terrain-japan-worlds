@@ -4,7 +4,7 @@
 
 制作: **mming -ミング-**（[mming-lab.github.io](https://mming-lab.github.io)）
 
-ファイル: `amami.mcworld`
+ファイル: `amami.mcworld`、`amami_dry.mcworld`（水なし）
 
 ![範囲の地図](../previews/amami.png)
 
