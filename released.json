@@ -558,8 +558,8 @@
   ]
  },
  "tokunoshima": {
-  "tag": "tokunoshima-20261207",
-  "date": "2026-12-07",
+  "tag": "tokunoshima-20261222",
+  "date": "2026-12-22",
   "title": "徳之島 1/4",
   "scale_range": "1/4・19.6×29.8 km",
   "assets": [
@@ -567,6 +567,11 @@
     "name": "tokunoshima.mcworld",
     "size": 237586886,
     "sha256": "a45a8cfccc201471eeb46f9b44f5c916ca8275f4b3dbefaf66f3f632a55113cd"
+   },
+   {
+    "name": "tokunoshima_dry.mcworld",
+    "size": 232995632,
+    "sha256": "7d3ca81b14c642ee861cf0b35f5cefd1002b07ea89245261e4a00c928ac5c008"
    }
   ]
  },
