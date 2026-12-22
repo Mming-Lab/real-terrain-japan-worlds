@@ -46,6 +46,14 @@
 | 中の島 1/2 | 那智勝浦町 | 1/2・2.8×2.8 | [nachinakanoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nachinakanoshima-20261222/nachinakanoshima.mcworld)<br>[nachinakanoshima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nachinakanoshima-20261222/nachinakanoshima_dry.mcworld)（水なし） | [nachinakanoshima.md](credits/nachinakanoshima.md) |
 | 紀伊大島 1/2 | 串本町 | 1/2・7.8×5.8 | [kiioshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kiioshima-20261222/kiioshima.mcworld)<br>[kiioshima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kiioshima-20261222/kiioshima_dry.mcworld)（水なし） | [kiioshima.md](credits/kiioshima.md) |
 
+## 中国
+
+### 山口県
+
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|
+| 彦島・竹ノ子島・六連島 1/2 | 下関市 | 1/2・8.4×9.7 | [hikoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima.mcworld)<br>[hikoshima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima_dry.mcworld)（水なし） | [hikoshima.md](credits/hikoshima.md) |
+
 ## 九州沖縄
 
 ### 九州本土（鹿児島県）
