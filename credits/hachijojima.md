@@ -4,7 +4,7 @@
 
 制作: **mming -ミング-**（[mming-lab.github.io](https://mming-lab.github.io)）
 
-ファイル: `hachijojima.mcworld`
+ファイル: `hachijojima.mcworld`、`hachijojima_dry.mcworld`（水なし）
 
 ![範囲の地図](../previews/hachijojima.png)
 

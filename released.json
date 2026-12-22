@@ -126,8 +126,8 @@
   ]
  },
  "hachijojima": {
-  "tag": "hachijojima-20261205",
-  "date": "2026-12-05",
+  "tag": "hachijojima-20261222",
+  "date": "2026-12-22",
   "title": "八丈島 1/4",
   "scale_range": "1/4・18.0×18.0 km",
   "assets": [
@@ -135,6 +135,11 @@
     "name": "hachijojima.mcworld",
     "size": 108291643,
     "sha256": "d1ba2da3d835d93fe3b662d9839cafe616e51682334f29c25ea9711fed0c6e18"
+   },
+   {
+    "name": "hachijojima_dry.mcworld",
+    "size": 103759742,
+    "sha256": "b9c7cba5fc504457fb881da8a3573b003e5711674c2fd5edacb4a65f9451cd7f"
    }
   ]
  },
