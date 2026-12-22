@@ -576,5 +576,23 @@
     "sha256": "ffa3f3d7f1175b3bc6fbcb390418243e664f6c733de29ac3a95d7b081f3e0a7d"
    }
   ]
+ },
+ "naruto": {
+  "tag": "naruto-20261222",
+  "date": "2026-12-22",
+  "title": "大毛島・島田島 1/2",
+  "scale_range": "1/2・7.3×9.3 km",
+  "assets": [
+   {
+    "name": "naruto.mcworld",
+    "size": 111949004,
+    "sha256": "b15e212bd73aa79f62e39279724862ce49f943a021522a9fd0ca9eee22ebee79"
+   },
+   {
+    "name": "naruto_dry.mcworld",
+    "size": 110229801,
+    "sha256": "3e5260ea1dcb0eae9e23db317adbd101fb29d83494936f14bea101e4f36f4ff5"
+   }
+  ]
  }
 }

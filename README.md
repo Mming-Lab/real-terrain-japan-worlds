@@ -57,6 +57,14 @@
 | 彦島・竹ノ子島・六連島 1/2 | 下関市 | 1/2・8.4×9.7 | [hikoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima.mcworld)<br>[hikoshima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima_dry.mcworld)（水なし） | [hikoshima.md](credits/hikoshima.md) |
 | 牛島 1/2 | 光市 | 1/2・4.5×4.2 | [ushima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima.mcworld)<br>[ushima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima_dry.mcworld)（水なし） | [ushima.md](credits/ushima.md) |
 
+## 四国
+
+### 徳島県
+
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|
+| 大毛島・島田島 1/2 | 鳴門市 | 1/2・7.3×9.3 | [naruto.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/naruto-20261222/naruto.mcworld)<br>[naruto_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/naruto-20261222/naruto_dry.mcworld)（水なし） | [naruto.md](credits/naruto.md) |
+
 ## 九州沖縄
 
 ### 九州本土（鹿児島県）
