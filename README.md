@@ -55,6 +55,7 @@
 | 角島 1/2 | 下関市 | 1/2・6.0×5.7 | [tsunoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsunoshima-20261222/tsunoshima.mcworld)<br>[tsunoshima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsunoshima-20261222/tsunoshima_dry.mcworld)（水なし） | [tsunoshima.md](credits/tsunoshima.md) |
 | 蓋井島 1/2 | 下関市 | 1/2・4.3×4.6 | [futaoijima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261222/futaoijima.mcworld)<br>[futaoijima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261222/futaoijima_dry.mcworld)（水なし） | [futaoijima.md](credits/futaoijima.md) |
 | 彦島・竹ノ子島・六連島 1/2 | 下関市 | 1/2・8.4×9.7 | [hikoshima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima.mcworld)<br>[hikoshima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima_dry.mcworld)（水なし） | [hikoshima.md](credits/hikoshima.md) |
+| 牛島 1/2 | 光市 | 1/2・4.5×4.2 | [ushima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima.mcworld)<br>[ushima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima_dry.mcworld)（水なし） | [ushima.md](credits/ushima.md) |
 
 ## 九州沖縄
 
