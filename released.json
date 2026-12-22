@@ -18,8 +18,8 @@
   ]
  },
  "toshima": {
-  "tag": "toshima-20261205",
-  "date": "2026-12-05",
+  "tag": "toshima-20261222",
+  "date": "2026-12-22",
   "title": "利島 1/2",
   "scale_range": "1/2・7.6×7.6 km",
   "assets": [
@@ -27,6 +27,11 @@
     "name": "toshima.mcworld",
     "size": 45725170,
     "sha256": "cc82c012f2570ac42a2ee7469359f0023f373227c44b332dce75da2c883531b4"
+   },
+   {
+    "name": "toshima_dry.mcworld",
+    "size": 42708568,
+    "sha256": "ebca45328df2697cc0cef0c299a2e118422a8e50c21416ac86b85157b1359a2e"
    }
   ]
  },
