@@ -4,7 +4,7 @@
 
 制作: **mming -ミング-**（[mming-lab.github.io](https://mming-lab.github.io)）
 
-ファイル: `shikinejima.mcworld`
+ファイル: `shikinejima.mcworld`、`shikinejima_dry.mcworld`（水なし）
 
 ![範囲の地図](../previews/shikinejima.png)
 
@@ -28,7 +28,7 @@
 
 このワールドは次のデータを mming が加工して作成しました。国や研究機関が作成したものではありません。
 
-- 地形（陸）: 地理院タイル（標高タイル（基盤地図情報数値標高モデル）DEM10B・DEM5A）を加工して作成（出典: 国土地理院 https://maps.gsi.go.jp/development/ichiran.html ）
+- 地形（陸）: 地理院タイル（標高タイル（基盤地図情報数値標高モデル）DEM10B・DEM5A・DEM5B）を加工して作成（出典: 国土地理院 https://maps.gsi.go.jp/development/ichiran.html ）
 - 地形（海底）: 内閣府 南海トラフの巨大地震モデル検討会「津波断層モデル (5)地形データ」第09系を加工して作成（G空間情報センター https://www.geospatial.jp/ckan/dataset/1205 ）
 - 植生: 「現存植生図2024_関東ブロック」GISデータ（環境省生物多様性センター、環境ジオポータル）を使用し、mming が作成・加工（CC BY 4.0）
 - 藻場: 「藻場調査第５回（1993-1999）」データ（環境省生物多様性センター、環境ジオポータル）を使用し、mming が作成・加工（CC BY 4.0）
