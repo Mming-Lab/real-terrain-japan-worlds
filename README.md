@@ -68,6 +68,12 @@
 | 出羽島 1/2 | 牟岐町 | 1/2・2.6×2.8 | [tebajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tebajima-20261222/tebajima.mcworld)<br>[tebajima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tebajima-20261222/tebajima_dry.mcworld)（水なし） | [tebajima.md](credits/tebajima.md) |
 | 竹ヶ島 1/2 | 海陽町 | 1/2・2.8×3.0 | [takegashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takegashima-20261222/takegashima.mcworld)<br>[takegashima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takegashima-20261222/takegashima_dry.mcworld)（水なし） | [takegashima.md](credits/takegashima.md) |
 
+### 高知県
+
+| ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|
+| 中ノ島・戸島 1/2 | 須崎市 | 1/2・4.5×3.8 | [susaki.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/susaki-20261222/susaki.mcworld)<br>[susaki_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/susaki-20261222/susaki_dry.mcworld)（水なし） | [susaki.md](credits/susaki.md) |
+
 ## 九州沖縄
 
 ### 九州本土（鹿児島県）
