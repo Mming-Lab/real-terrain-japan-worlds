@@ -81,6 +81,7 @@
 | ワールド | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|
 | 加唐島・松島・小川島・加部島 1/2 | 唐津市 | 1/2・8.3×10.3 | [kakarashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261222/kakarashima.mcworld)<br>[kakarashima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261222/kakarashima_dry.mcworld)（水なし） | [kakarashima.md](credits/kakarashima.md) |
+| 馬渡島・向島 1/2 | 唐津市 | 1/2・5.7×12.5 | [madarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261222/madarajima.mcworld)<br>[madarajima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261222/madarajima_dry.mcworld)（水なし） | [madarajima.md](credits/madarajima.md) |
 
 ### 熊本県
 
