@@ -24,7 +24,7 @@
 | 青ヶ島 1/2 | 伊豆諸島 | 青ヶ島村 | 1/2・6.0×6.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aogashima-20261222/aogashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aogashima-20261222/aogashima_dry.mcworld) | [詳細](credits/aogashima.md) |
 | 父島 1/2 | 小笠原諸島 | 小笠原村 | 1/2・10.5×13.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chichijima-20261222/chichijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chichijima-20261222/chichijima_dry.mcworld) | [詳細](credits/chichijima.md) |
 | 母島 1/2 | 小笠原諸島 | 小笠原村 | 1/2・9.5×18.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261222/hahajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261222/hahajima_dry.mcworld) | [詳細](credits/hahajima.md) |
-| 硫黄島 1/2 | 小笠原諸島 | 小笠原村 | 1/2・13.5×12.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261205/iwoto.mcworld) | [詳細](credits/iwoto.md) |
+| 硫黄島 1/2 | 小笠原諸島 | 小笠原村 | 1/2・13.5×12.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261222/iwoto.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261222/iwoto_dry.mcworld) | [詳細](credits/iwoto.md) |
 
 ### 神奈川県
 
