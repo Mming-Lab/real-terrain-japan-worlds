@@ -4,7 +4,7 @@
 
 制作: **mming -ミング-**（[mming-lab.github.io](https://mming-lab.github.io)）
 
-ファイル: `kikaijima.mcworld`
+ファイル: `kikaijima.mcworld`、`kikaijima_dry.mcworld`（水なし）
 
 ![範囲の地図](../previews/kikaijima.png)
 
@@ -26,7 +26,7 @@
 
 このワールドは次のデータを mming が加工して作成しました。国や研究機関が作成したものではありません。
 
-- 地形（陸）: 地理院タイル（標高タイル（基盤地図情報数値標高モデル）DEM10B・DEM5A）を加工して作成（出典: 国土地理院 https://maps.gsi.go.jp/development/ichiran.html ）
+- 地形（陸）: 地理院タイル（標高タイル（基盤地図情報数値標高モデル）DEM10B・DEM5A・DEM5B）を加工して作成（出典: 国土地理院 https://maps.gsi.go.jp/development/ichiran.html ）
 - 地形（海底）: 内閣府 南海トラフの巨大地震モデル検討会「津波断層モデル (5)地形データ」第01系を加工して作成（G空間情報センター https://www.geospatial.jp/ckan/dataset/1205 ）
 - 植生: 「現存植生図2024_九州沖縄ブロック」GISデータ（環境省生物多様性センター、環境ジオポータル）を使用し、mming が作成・加工（CC BY 4.0）
 - 岩石（地表の皮）: 産総研地質調査総合センター, 20万分の1日本シームレス地質図V2（地質図更新日: 2026年5月10日）, https://gbank.gsj.jp/seamless/ を加工して作成
