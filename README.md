@@ -9,12 +9,6 @@
 
 ## 関東
 
-### 神奈川県
-
-| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
-|---|---|---|---|---|---|
-| 江の島 1/2 | － | 藤沢市 | 1/2・3.2×2.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261222/enoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261222/enoshima_dry.mcworld) | [詳細](credits/enoshima.md) |
-
 ### 東京都
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
@@ -32,6 +26,12 @@
 | 母島 1/2 | 小笠原諸島 | 小笠原村 | 1/2・9.5×18.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261205/hahajima.mcworld) | [詳細](credits/hahajima.md) |
 | 硫黄島 1/2 | 小笠原諸島 | 小笠原村 | 1/2・13.5×12.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261205/iwoto.mcworld) | [詳細](credits/iwoto.md) |
 
+### 神奈川県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 江の島 1/2 | － | 藤沢市 | 1/2・3.2×2.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261222/enoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261222/enoshima_dry.mcworld) | [詳細](credits/enoshima.md) |
+
 ## 近畿
 
 ### 和歌山県
@@ -47,10 +47,10 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
+| 牛島 1/2 | 周南諸島 | 光市 | 1/2・4.5×4.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima_dry.mcworld) | [詳細](credits/ushima.md) |
+| 彦島・竹ノ子島・六連島 1/2 | 響灘諸島（六連島） | 下関市 | 1/2・8.4×9.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima_dry.mcworld) | [詳細](credits/hikoshima.md) |
 | 角島 1/2 | － | 下関市 | 1/2・6.0×5.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsunoshima-20261222/tsunoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsunoshima-20261222/tsunoshima_dry.mcworld) | [詳細](credits/tsunoshima.md) |
 | 蓋井島 1/2 | 響灘諸島 | 下関市 | 1/2・4.3×4.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261222/futaoijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261222/futaoijima_dry.mcworld) | [詳細](credits/futaoijima.md) |
-| 彦島・竹ノ子島・六連島 1/2 | 響灘諸島（六連島） | 下関市 | 1/2・8.4×9.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima_dry.mcworld) | [詳細](credits/hikoshima.md) |
-| 牛島 1/2 | 周南諸島 | 光市 | 1/2・4.5×4.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima_dry.mcworld) | [詳細](credits/ushima.md) |
 
 ## 四国
 
@@ -75,9 +75,9 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
+| 高島・神集島 1/2 | 玄海諸島 | 唐津市 | 1/2・4.8×9.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kashiwajima-20261222/kashiwajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kashiwajima-20261222/kashiwajima_dry.mcworld) | [詳細](credits/kashiwajima.md) |
 | 加唐島・松島・小川島・加部島 1/2 | 玄海諸島（加部島以外） | 唐津市 | 1/2・8.3×10.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261222/kakarashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261222/kakarashima_dry.mcworld) | [詳細](credits/kakarashima.md) |
 | 馬渡島・向島 1/2 | 玄海諸島 | 唐津市 | 1/2・5.7×12.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261222/madarajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261222/madarajima_dry.mcworld) | [詳細](credits/madarajima.md) |
-| 高島・神集島 1/2 | 玄海諸島 | 唐津市 | 1/2・4.8×9.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kashiwajima-20261222/kashiwajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kashiwajima-20261222/kashiwajima_dry.mcworld) | [詳細](credits/kashiwajima.md) |
 
 ### 熊本県
 
@@ -92,22 +92,22 @@
 | 長島周辺 1/4 | － | 長島町・出水市 | 1/4・19.8×27.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nagashima-20261207/nagashima.mcworld) | [詳細](credits/nagashima.md) |
 | 甑島列島 1/4 | － | 薩摩川内市 | 1/4・30.0×33.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/koshiki-20261207/koshiki.mcworld) | [詳細](credits/koshiki.md) |
 | 姶良カルデラと桜島 1/4 | － | 鹿児島市・霧島市・姶良市・垂水市 | 1/4・32.0×28.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261205/aira_dry.mcworld) | [詳細](credits/aira.md) |
-| 黒島 1/2 | 南西諸島 | 三島村 | 1/2・11.2×9.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuroshima-20261205/kuroshima.mcworld) | [詳細](credits/kuroshima.md) |
+| 種子島と馬毛島 1/4 | － | 西之表市・中種子町・南種子町 | 1/4・27.6×59.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tanegashima-20261207/tanegashima.mcworld) | [詳細](credits/tanegashima.md) |
+| 屋久島 1/4 | － | 屋久島町 | 1/4・32.5×31.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yakushima-20261207/yakushima.mcworld) | [詳細](credits/yakushima.md) |
+| 口永良部島 1/4 | － | 屋久島町 | 1/4・15.9×11.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuchinoerabu-20261207/kuchinoerabu.mcworld) | [詳細](credits/kuchinoerabu.md) |
 | 竹島 1/2 | 南西諸島 | 三島村 | 1/2・10.0×7.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takeshima-20261205/takeshima.mcworld) | [詳細](credits/takeshima.md) |
 | 硫黄島 1/4 | 南西諸島 | 三島村 | 1/4・11.3×8.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/satsumaiojima-20261205/satsumaiojima.mcworld) | [詳細](credits/satsumaiojima.md) |
+| 黒島 1/2 | 南西諸島 | 三島村 | 1/2・11.2×9.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuroshima-20261205/kuroshima.mcworld) | [詳細](credits/kuroshima.md) |
 | 鬼界カルデラと竹島と硫黄島 1/4 | 南西諸島 | 三島村 | 1/4・29.3×27.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261206/kikai.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261206/kikai_dry.mcworld) | [詳細](credits/kikai.md) |
-| 種子島と馬毛島 1/4 | － | 西之表市・中種子町・南種子町 | 1/4・27.6×59.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tanegashima-20261207/tanegashima.mcworld) | [詳細](credits/tanegashima.md) |
-| 口永良部島 1/4 | － | 屋久島町 | 1/4・15.9×11.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuchinoerabu-20261207/kuchinoerabu.mcworld) | [詳細](credits/kuchinoerabu.md) |
-| 屋久島 1/4 | － | 屋久島町 | 1/4・32.5×31.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yakushima-20261207/yakushima.mcworld) | [詳細](credits/yakushima.md) |
 | 口之島 1/2 | 南西諸島 | 十島村 | 1/2・9.5×11.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuchinoshima-20261205/kuchinoshima.mcworld) | [詳細](credits/kuchinoshima.md) |
 | 中之島 1/4 | 南西諸島 | 十島村 | 1/4・11.0×14.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nakanoshima-20261205/nakanoshima.mcworld) | [詳細](credits/nakanoshima.md) |
-| 平島 1/2 | 南西諸島 | 十島村 | 1/2・7.4×7.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tairajima-20261205/tairajima.mcworld) | [詳細](credits/tairajima.md) |
 | 諏訪之瀬島 1/4 | 南西諸島 | 十島村 | 1/4・11.0×13.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/suwanosejima-20261205/suwanosejima.mcworld) | [詳細](credits/suwanosejima.md) |
+| 平島 1/2 | 南西諸島 | 十島村 | 1/2・7.4×7.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tairajima-20261205/tairajima.mcworld) | [詳細](credits/tairajima.md) |
 | 悪石島 1/2 | 南西諸島 | 十島村 | 1/2・8.4×8.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/akusekijima-20261205/akusekijima.mcworld) | [詳細](credits/akusekijima.md) |
 | 小宝島 1/2 | 南西諸島 | 十島村 | 1/2・6.6×6.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kodakarajima-20261205/kodakarajima.mcworld) | [詳細](credits/kodakarajima.md) |
 | 宝島 1/2 | 南西諸島 | 十島村 | 1/2・9.5×8.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takarajima-20261205/takarajima.mcworld) | [詳細](credits/takarajima.md) |
-| 喜界島 1/2 | 奄美群島 | 喜界町 | 1/2・15.9×15.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikaijima-20261207/kikaijima.mcworld) | [詳細](credits/kikaijima.md) |
 | 奄美大島と加計呂麻島・請島・与路島 1/8 | 奄美群島 | 奄美市・大和村・宇検村・瀬戸内町・龍郷町 | 1/8・62.0×62.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/amami-20261207/amami.mcworld) | [詳細](credits/amami.md) |
+| 喜界島 1/2 | 奄美群島 | 喜界町 | 1/2・15.9×15.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikaijima-20261207/kikaijima.mcworld) | [詳細](credits/kikaijima.md) |
 | 徳之島 1/4 | 奄美群島 | 徳之島町・天城町・伊仙町 | 1/4・19.6×29.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tokunoshima-20261207/tokunoshima.mcworld) | [詳細](credits/tokunoshima.md) |
 | 沖永良部島 1/4 | 奄美群島 | 和泊町・知名町 | 1/4・23.0×16.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/okinoerabu-20261207/okinoerabu.mcworld) | [詳細](credits/okinoerabu.md) |
 | 与論島 1/2 | 奄美群島 | 与論町 | 1/2・10.2×9.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yoron-20261207/yoron.mcworld) | [詳細](credits/yoron.md) |
