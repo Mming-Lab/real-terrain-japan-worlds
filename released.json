@@ -720,5 +720,23 @@
     "sha256": "4b6c24a163a7e86e1ee5406ae27540f47713f1d7999731963572fb7d72fb208c"
    }
   ]
+ },
+ "kashiwajima": {
+  "tag": "kashiwajima-20261222",
+  "date": "2026-12-22",
+  "title": "高島・神集島 1/2",
+  "scale_range": "1/2・4.8×9.9 km",
+  "assets": [
+   {
+    "name": "kashiwajima.mcworld",
+    "size": 71807552,
+    "sha256": "2e18258f5532a7dcd060a6b2c9b3a50846e80cfbb89d10a98692e433e26cd05b"
+   },
+   {
+    "name": "kashiwajima_dry.mcworld",
+    "size": 70789144,
+    "sha256": "6318095bca70a458c405f4a20d11a2799fadebb7e9e42e9b69718e6657fa9674"
+   }
+  ]
  }
 }

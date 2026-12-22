@@ -82,6 +82,7 @@
 |---|---|---|---|---|
 | 加唐島・松島・小川島・加部島 1/2 | 唐津市 | 1/2・8.3×10.3 | [kakarashima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261222/kakarashima.mcworld)<br>[kakarashima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261222/kakarashima_dry.mcworld)（水なし） | [kakarashima.md](credits/kakarashima.md) |
 | 馬渡島・向島 1/2 | 唐津市 | 1/2・5.7×12.5 | [madarajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261222/madarajima.mcworld)<br>[madarajima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261222/madarajima_dry.mcworld)（水なし） | [madarajima.md](credits/madarajima.md) |
+| 高島・神集島 1/2 | 唐津市 | 1/2・4.8×9.9 | [kashiwajima.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kashiwajima-20261222/kashiwajima.mcworld)<br>[kashiwajima_dry.mcworld](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kashiwajima-20261222/kashiwajima_dry.mcworld)（水なし） | [kashiwajima.md](credits/kashiwajima.md) |
 
 ### 熊本県
 
