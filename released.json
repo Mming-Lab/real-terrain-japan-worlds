@@ -612,5 +612,23 @@
     "sha256": "de514fad010738b9e964e3c7930f82b4b5893c45a56a3b2fd297ba49adfeb727"
    }
   ]
+ },
+ "tebajima": {
+  "tag": "tebajima-20261222",
+  "date": "2026-12-22",
+  "title": "出羽島 1/2",
+  "scale_range": "1/2・2.6×2.8 km",
+  "assets": [
+   {
+    "name": "tebajima.mcworld",
+    "size": 10323757,
+    "sha256": "2d7b65786e1e3a289bdf8b229a2e1619672cd3d8f9e134c582dd9edbff398bdc"
+   },
+   {
+    "name": "tebajima_dry.mcworld",
+    "size": 10098156,
+    "sha256": "383e25d7c6dad2b0e0f0c8663525be672a57f842735924c349d0dd835c6af5aa"
+   }
+  ]
  }
 }
