@@ -1240,5 +1240,23 @@
     "sha256": "7cde692e3ef4f34514f254027267eb4c7c72e149cb0eba44e5fce09ca516f480"
    }
   ]
+ },
+ "narushima": {
+  "tag": "narushima-20261224",
+  "date": "2026-12-24",
+  "title": "奈留島・椛島 1/2",
+  "scale_range": "1/2・14.6×18.0 km",
+  "assets": [
+   {
+    "name": "narushima.mcworld",
+    "size": 434478935,
+    "sha256": "f51908819760b336860405e4a209423d1983da3b7fbae9911b6d6ff9f6b90298"
+   },
+   {
+    "name": "narushima_dry.mcworld",
+    "size": 423006248,
+    "sha256": "8664254b1995dd3c0f2da33fb9a6aac6cff9873db417a3732ac19112b8e53545"
+   }
+  ]
  }
 }
