@@ -203,6 +203,12 @@
 | 保戸島・無垢島 1/2 | － | 津久見市 | 1/2・6.7×10.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsukumi-20261223/tsukumi.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsukumi-20261223/tsukumi_dry.mcworld) | [詳細](credits/tsukumi.md) |
 | 深島・屋形島 1/2 | － | 佐伯市 | 1/2・4.4×8.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fukashima-20261223/fukashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fukashima-20261223/fukashima_dry.mcworld) | [詳細](credits/fukashima.md) |
 
+#### 宮崎県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 島野浦島 1/2 | － | 延岡市 | 1/2・4.9×4.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shimanoura-20261224/shimanoura.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shimanoura-20261224/shimanoura_dry.mcworld) | [詳細](credits/shimanoura.md) |
+
 #### 鹿児島県
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
