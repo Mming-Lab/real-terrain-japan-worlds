@@ -118,6 +118,7 @@
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
 | 鷹島・福島・青島・向島 1/2 | － | 松浦市・唐津市（佐賀県） | 1/2・18.0×16.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takashima-20261223/takashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takashima-20261223/takashima_dry.mcworld) | [詳細](credits/takashima.md) |
+| 小値賀島・宇久島・大島・野崎島 1/2 | － | 小値賀町・佐世保市 | 1/2・15.8×17.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ojika-20261224/ojika.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ojika-20261224/ojika_dry.mcworld) | [詳細](credits/ojika.md) |
 
 #### 熊本県
 
