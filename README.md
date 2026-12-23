@@ -86,6 +86,12 @@
 |---|---|---|---|---|---|
 | 戸馳島 1/2 | － | 宇城市 | 1/2・5.6×5.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobasejima-20261222/tobasejima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobasejima-20261222/tobasejima_dry.mcworld) | [詳細](credits/tobasejima.md) |
 
+### 大分県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 深島・屋形島 1/2 | － | 佐伯市 | 1/2・4.4×8.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fukashima-20261223/fukashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fukashima-20261223/fukashima_dry.mcworld) | [詳細](credits/fukashima.md) |
+
 ### 鹿児島県
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |

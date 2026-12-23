@@ -898,5 +898,23 @@
     "sha256": "6318095bca70a458c405f4a20d11a2799fadebb7e9e42e9b69718e6657fa9674"
    }
   ]
+ },
+ "fukashima": {
+  "tag": "fukashima-20261223",
+  "date": "2026-12-23",
+  "title": "深島・屋形島 1/2",
+  "scale_range": "1/2・4.4×8.6 km",
+  "assets": [
+   {
+    "name": "fukashima.mcworld",
+    "size": 48149209,
+    "sha256": "181a6428b3dd6a7e05ed6d7c06d771165066d527f8ef0da3fa111011e5ed1928"
+   },
+   {
+    "name": "fukashima_dry.mcworld",
+    "size": 46573184,
+    "sha256": "0b4292ecc8d38afc88eefec4d07759f73bc8b340cbab9deb130b744a0eb96732"
+   }
+  ]
  }
 }
