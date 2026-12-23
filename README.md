@@ -126,6 +126,7 @@
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
 | 大島・地島 1/2 | － | 宗像市 | 1/2・11.4×5.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/munakata-20261224/munakata.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/munakata-20261224/munakata_dry.mcworld) | [詳細](credits/munakata.md) |
+| 相島 1/2 | － | 新宮町 | 1/2・4.2×3.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ainoshima-20261224/ainoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ainoshima-20261224/ainoshima_dry.mcworld) | [詳細](credits/ainoshima.md) |
 | 小呂島 1/2 | － | 福岡市 | 1/2・2.5×3.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oronoshima-20261224/oronoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oronoshima-20261224/oronoshima_dry.mcworld) | [詳細](credits/oronoshima.md) |
 | 姫島 1/2 | － | 糸島市 | 1/2・2.9×3.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/himeshima_itoshima-20261224/himeshima_itoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/himeshima_itoshima-20261224/himeshima_itoshima_dry.mcworld) | [詳細](credits/himeshima_itoshima.md) |
 

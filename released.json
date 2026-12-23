@@ -1420,5 +1420,23 @@
     "sha256": "4cbfd1275531698e4cd2d95bb6963d892960fb790131b6f4c27d69c7712aaa8e"
    }
   ]
+ },
+ "ainoshima": {
+  "tag": "ainoshima-20261224",
+  "date": "2026-12-24",
+  "title": "相島（新宮町） 1/2",
+  "scale_range": "1/2・4.2×3.5 km",
+  "assets": [
+   {
+    "name": "ainoshima.mcworld",
+    "size": 21203737,
+    "sha256": "33f33de7d1f26892d4c6e282ab14266e2c9cceee860a96c3ce64e3fd6a81cc21"
+   },
+   {
+    "name": "ainoshima_dry.mcworld",
+    "size": 20782830,
+    "sha256": "90285c0edde957295bd9f76808c1cdd7dcdf6afec395b6d6c91236b73fac71f9"
+   }
+  ]
  }
 }
