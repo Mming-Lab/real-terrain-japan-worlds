@@ -46,6 +46,12 @@
 
 ### 中部
 
+#### 新潟県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 粟島 1/2 | － | 粟島浦村 | 1/2・6.4×8.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/awashima-20261224/awashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/awashima-20261224/awashima_dry.mcworld) | [詳細](credits/awashima.md) |
+
 #### 石川県
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
