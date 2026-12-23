@@ -1546,5 +1546,23 @@
     "sha256": "1882bf36f1d6e68927e24243ab2db2c795937347cffc0a40fc435ef0c5742fba"
    }
   ]
+ },
+ "mishima": {
+  "tag": "mishima-20261224",
+  "date": "2026-12-24",
+  "title": "見島 1/2",
+  "scale_range": "1/2・5.4×6.7 km",
+  "assets": [
+   {
+    "name": "mishima.mcworld",
+    "size": 55709590,
+    "sha256": "2174c14842d29e278a3f6bf2aaab698439f04dcdee33c525abef8e0e16b3df0f"
+   },
+   {
+    "name": "mishima_dry.mcworld",
+    "size": 54381751,
+    "sha256": "d5d7ef6b2b56fcba65235300657aa771bd4fa59753985dfce9684e17f7ec1393"
+   }
+  ]
  }
 }
