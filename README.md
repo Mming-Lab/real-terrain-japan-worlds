@@ -93,6 +93,7 @@
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
 | 興居島・釣島 1/2 | － | 松山市 | 1/2・8.1×8.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/gogoshima-20261223/gogoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/gogoshima-20261223/gogoshima_dry.mcworld) | [詳細](credits/gogoshima.md) |
+| 中島・津和地島・怒和島・二神島・睦月島・野忽那島 1/2 | － | 松山市 | 1/2・21.2×12.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kutsuna-20261223/kutsuna.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kutsuna-20261223/kutsuna_dry.mcworld) | [詳細](credits/kutsuna.md) |
 | 日振島・戸島・嘉島・竹ケ島 1/2 | － | 宇和島市 | 1/2・16.8×16.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hiburijima-20261223/hiburijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hiburijima-20261223/hiburijima_dry.mcworld) | [詳細](credits/hiburijima.md) |
 
 #### 高知県
