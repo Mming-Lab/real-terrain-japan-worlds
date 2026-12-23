@@ -666,20 +666,20 @@
   ]
  },
  "hikoshima": {
-  "tag": "hikoshima-20261222",
-  "date": "2026-12-22",
-  "title": "彦島・竹ノ子島・六連島 1/2",
-  "scale_range": "1/2・8.4×9.7 km",
+  "tag": "hikoshima-20261223",
+  "date": "2026-12-23",
+  "title": "彦島・竹ノ子島・六連島・馬島・藍島 1/2",
+  "scale_range": "1/2・14.1×13.1 km",
   "assets": [
    {
     "name": "hikoshima.mcworld",
-    "size": 132382411,
-    "sha256": "91da398feb9420b78a5eb193e42d3e1db61be97a5ab6b50de2dcb8589007f90b"
+    "size": 270160431,
+    "sha256": "636129d6f9baedd8e88b79724a536c376efa1e4fc08d7dee7e2a2556fcf499df"
    },
    {
     "name": "hikoshima_dry.mcworld",
-    "size": 131117538,
-    "sha256": "8f952d6e183f8c5002e0023a9cf03b8e8cb25eb5b48d5d0b5bf0a3fc2f4881db"
+    "size": 268207577,
+    "sha256": "e10cdecc9244c942fd2132f7c453f061433dea65ed36752b4e7bb209b1a159ed"
    }
   ]
  },
