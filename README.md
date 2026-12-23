@@ -56,7 +56,7 @@
 |---|---|---|---|---|---|
 | 柱島群島・情島・浮島 1/2 | － | 岩国市・周防大島町 | 1/2・14.7×14.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hashirajima-20261223/hashirajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hashirajima-20261223/hashirajima_dry.mcworld) | [詳細](credits/hashirajima.md) |
 | 牛島 1/2 | 周南諸島 | 光市 | 1/2・4.5×4.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima_dry.mcworld) | [詳細](credits/ushima.md) |
-| 彦島・竹ノ子島・六連島 1/2 | 響灘諸島（六連島） | 下関市 | 1/2・8.4×9.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima_dry.mcworld) | [詳細](credits/hikoshima.md) |
+| 彦島・竹ノ子島・六連島 1/2 | 響灘諸島（六連島） | 下関市・北九州市（福岡県） | 1/2・8.4×9.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima_dry.mcworld) | [詳細](credits/hikoshima.md) |
 | 角島 1/2 | － | 下関市 | 1/2・6.0×5.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsunoshima-20261222/tsunoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsunoshima-20261222/tsunoshima_dry.mcworld) | [詳細](credits/tsunoshima.md) |
 | 蓋井島 1/2 | 響灘諸島 | 下関市 | 1/2・4.3×4.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261222/futaoijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261222/futaoijima_dry.mcworld) | [詳細](credits/futaoijima.md) |
 
@@ -70,6 +70,12 @@
 | 伊島 1/2 | － | 阿南市 | 1/2・4.7×4.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ishima-20261222/ishima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ishima-20261222/ishima_dry.mcworld) | [詳細](credits/ishima.md) |
 | 出羽島 1/2 | － | 牟岐町 | 1/2・2.6×2.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tebajima-20261222/tebajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tebajima-20261222/tebajima_dry.mcworld) | [詳細](credits/tebajima.md) |
 | 竹ヶ島 1/2 | － | 海陽町 | 1/2・2.8×3.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takegashima-20261222/takegashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takegashima-20261222/takegashima_dry.mcworld) | [詳細](credits/takegashima.md) |
+
+### 香川県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 塩飽諸島 1/2 | － | 丸亀市・坂出市 | 1/2・20.0×10.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shiwaku-20261223/shiwaku.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shiwaku-20261223/shiwaku_dry.mcworld) | [詳細](credits/shiwaku.md) |
 
 ### 高知県
 
