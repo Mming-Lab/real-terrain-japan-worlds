@@ -1294,5 +1294,23 @@
     "sha256": "174eaf4f3ddf123166eba8a6f5191644e104c0a645828508c7c56576f5cfb2df"
    }
   ]
+ },
+ "nagasaki": {
+  "tag": "nagasaki-20261224",
+  "date": "2026-12-24",
+  "title": "伊王島・高島・端島（長崎市） 1/2",
+  "scale_range": "1/2・6.8×12.4 km",
+  "assets": [
+   {
+    "name": "nagasaki.mcworld",
+    "size": 116314556,
+    "sha256": "f6824350917f640e2c56f2289fed2e1b877a9137542a263f24444f37ea1ec914"
+   },
+   {
+    "name": "nagasaki_dry.mcworld",
+    "size": 113368111,
+    "sha256": "638256f1bdc36d32ade18c8b5478b3095d22119ddeb3d20bc88a97879dc6bfa3"
+   }
+  ]
  }
 }
