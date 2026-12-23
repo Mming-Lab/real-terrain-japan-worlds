@@ -44,6 +44,14 @@
 |---|---|---|---|---|---|
 | 江の島 1/2 | － | 藤沢市 | 1/2・3.2×2.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261222/enoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261222/enoshima_dry.mcworld) | [詳細](credits/enoshima.md) |
 
+### 中部
+
+#### 石川県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 舳倉島 1/2 | － | 輪島市 | 1/2・3.1×3.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hegurajima-20261224/hegurajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hegurajima-20261224/hegurajima_dry.mcworld) | [詳細](credits/hegurajima.md) |
+
 ### 近畿
 
 #### 和歌山県
