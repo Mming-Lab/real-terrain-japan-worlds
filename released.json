@@ -1672,5 +1672,23 @@
     "sha256": "37b29b01e09ae9e027907b57cac805709ba42400b94287ca0600439e1e099382"
    }
   ]
+ },
+ "hateruma": {
+  "tag": "hateruma-20261224",
+  "date": "2026-12-24",
+  "title": "波照間島 1/2",
+  "scale_range": "1/2・7.8×4.9 km",
+  "assets": [
+   {
+    "name": "hateruma.mcworld",
+    "size": 68230131,
+    "sha256": "06ddc05e9e8423845ac6ff316b164736ce69c92a01216e3292a90945b4578ad6"
+   },
+   {
+    "name": "hateruma_dry.mcworld",
+    "size": 67642322,
+    "sha256": "22e79045a93138c60ddd87fb48c2a2809a2dc1b159463cad42d0aea9ab740db7"
+   }
+  ]
  }
 }

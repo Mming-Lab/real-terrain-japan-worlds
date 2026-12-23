@@ -227,6 +227,7 @@
 | 座間味島・阿嘉島・慶留間島・渡嘉敷島 1/2 | － | 座間味村・渡嘉敷村 | 1/2・14.8×13.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kerama-20261224/kerama.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kerama-20261224/kerama_dry.mcworld) | [詳細](credits/kerama.md) |
 | 粟国島 1/2 | － | 粟国村 | 1/2・6.1×5.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aguni-20261224/aguni.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aguni-20261224/aguni_dry.mcworld) | [詳細](credits/aguni.md) |
 | 西表島・鳩間島・小浜島 1/4 | － | 竹富町 | 1/4・36.7×26.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iriomote-20261224/iriomote.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iriomote-20261224/iriomote_dry.mcworld) | [詳細](credits/iriomote.md) |
+| 波照間島 1/2 | － | 竹富町 | 1/2・7.8×4.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hateruma-20261224/hateruma.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hateruma-20261224/hateruma_dry.mcworld) | [詳細](credits/hateruma.md) |
 
 ## もっと詳しく
 
