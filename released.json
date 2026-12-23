@@ -1618,5 +1618,23 @@
     "sha256": "390331ad016d761c241fb9652860eb55fc793ed13ab01f470e5c937e54fb87f4"
    }
   ]
+ },
+ "dozen": {
+  "tag": "dozen-20261224",
+  "date": "2026-12-24",
+  "title": "隠岐の島前（西ノ島・中ノ島・知夫里島） 1/2",
+  "scale_range": "1/2・19.6×17.7 km",
+  "assets": [
+   {
+    "name": "dozen.mcworld",
+    "size": 596953063,
+    "sha256": "1d3a3666fdbf50cd80f015fd3d98f9c933a112e7a4a963a70096f2ccbfe32107"
+   },
+   {
+    "name": "dozen_dry.mcworld",
+    "size": 584271069,
+    "sha256": "b535162cece028f0bf1295f0cd41c1cc9539fedb8138c2e561d3d1361a94bcf1"
+   }
+  ]
  }
 }

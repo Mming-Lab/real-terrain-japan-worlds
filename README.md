@@ -81,6 +81,12 @@
 
 ### 中国
 
+#### 島根県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 隠岐の島前 1/2 | － | 海士町・西ノ島町・知夫村 | 1/2・19.6×17.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/dozen-20261224/dozen.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/dozen-20261224/dozen_dry.mcworld) | [詳細](credits/dozen.md) |
+
 #### 広島県
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
