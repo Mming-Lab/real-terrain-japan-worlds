@@ -52,6 +52,12 @@
 |---|---|---|---|---|---|
 | 舳倉島 1/2 | － | 輪島市 | 1/2・3.1×3.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hegurajima-20261224/hegurajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hegurajima-20261224/hegurajima_dry.mcworld) | [詳細](credits/hegurajima.md) |
 
+#### 静岡県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 初島 1/2 | － | 熱海市 | 1/2・3.1×2.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hatsushima-20261224/hatsushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hatsushima-20261224/hatsushima_dry.mcworld) | [詳細](credits/hatsushima.md) |
+
 ### 近畿
 
 #### 和歌山県

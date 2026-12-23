@@ -1348,5 +1348,23 @@
     "sha256": "56d3902c28f10d2a98d0fffb1cbb5084f287a756b823394564c71aec5ed2a3a5"
    }
   ]
+ },
+ "hatsushima": {
+  "tag": "hatsushima-20261224",
+  "date": "2026-12-24",
+  "title": "初島 1/2",
+  "scale_range": "1/2・3.1×2.8 km",
+  "assets": [
+   {
+    "name": "hatsushima.mcworld",
+    "size": 11319234,
+    "sha256": "0948d93b9233c7a1444f63e4ebe1d52139b50c9a11af50221b9c650519797c45"
+   },
+   {
+    "name": "hatsushima_dry.mcworld",
+    "size": 10996172,
+    "sha256": "8d1cb39d91a6d03e19a3c2f7c0d31aa06a9b847632da9b8cab58b2da5a6a8595"
+   }
+  ]
  }
 }
