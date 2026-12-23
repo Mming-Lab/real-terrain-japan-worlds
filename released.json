@@ -1060,5 +1060,23 @@
     "sha256": "9ecc3ffefe7645dde1ef5097999aca496f5c3c754f719c2569ae709e8870d9d0"
    }
   ]
+ },
+ "takashima": {
+  "tag": "takashima-20261223",
+  "date": "2026-12-23",
+  "title": "鷹島・福島・青島・向島 1/2",
+  "scale_range": "1/2・18.0×16.8 km",
+  "assets": [
+   {
+    "name": "takashima.mcworld",
+    "size": 524386911,
+    "sha256": "1263d645917ac0e1de344b63b2ba5d8fa72ec2b328756b19ad6cbface397f440"
+   },
+   {
+    "name": "takashima_dry.mcworld",
+    "size": 517509066,
+    "sha256": "6830badcbe6c61b53848c524ede2b166b5885842d0cd59444d95877ef828214a"
+   }
+  ]
  }
 }

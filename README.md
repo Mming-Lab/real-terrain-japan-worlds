@@ -110,6 +110,12 @@
 | 加唐島・松島・小川島・加部島 1/2 | 玄海諸島（加部島以外） | 唐津市 | 1/2・8.3×10.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261222/kakarashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261222/kakarashima_dry.mcworld) | [詳細](credits/kakarashima.md) |
 | 馬渡島・向島 1/2 | 玄海諸島 | 唐津市 | 1/2・5.7×12.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261222/madarajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261222/madarajima_dry.mcworld) | [詳細](credits/madarajima.md) |
 
+#### 長崎県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 鷹島・福島・青島・向島 1/2 | － | 松浦市・唐津市（佐賀県） | 1/2・18.0×16.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takashima-20261223/takashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takashima-20261223/takashima_dry.mcworld) | [詳細](credits/takashima.md) |
+
 #### 熊本県
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
