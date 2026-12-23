@@ -1078,5 +1078,23 @@
     "sha256": "6830badcbe6c61b53848c524ede2b166b5885842d0cd59444d95877ef828214a"
    }
   ]
+ },
+ "tsukumi": {
+  "tag": "tsukumi-20261223",
+  "date": "2026-12-23",
+  "title": "保戸島・無垢島 1/2",
+  "scale_range": "1/2・6.7×10.0 km",
+  "assets": [
+   {
+    "name": "tsukumi.mcworld",
+    "size": 80825867,
+    "sha256": "b26c60bdea8f1de0a2c18b23f7482543c41e6d1dc40670f2aba048a3466c8e9d"
+   },
+   {
+    "name": "tsukumi_dry.mcworld",
+    "size": 77257289,
+    "sha256": "3e04641df0b3e224f7b81e9b58505af992c5b85cc63b6fe0f9af23b1b14705df"
+   }
+  ]
  }
 }
