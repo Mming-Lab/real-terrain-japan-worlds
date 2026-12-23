@@ -1492,5 +1492,23 @@
     "sha256": "d3be5a57487d65a70e42e7d7f09506eda14d7f69f8da4435411d11d022bf4b3b"
    }
   ]
+ },
+ "genkai": {
+  "tag": "genkai-20261224",
+  "date": "2026-12-24",
+  "title": "玄界島・志賀島・能古島 1/2",
+  "scale_range": "1/2・10.6×11.6 km",
+  "assets": [
+   {
+    "name": "genkai.mcworld",
+    "size": 202254099,
+    "sha256": "472612b063dcf85157d56d95696806e18edd3f2a4ac59b9cdd721cf1cd45304c"
+   },
+   {
+    "name": "genkai_dry.mcworld",
+    "size": 198905340,
+    "sha256": "7ccaac0183851f8306b265611ec0a079991d537424e1005dcfd22524508a7f24"
+   }
+  ]
  }
 }
