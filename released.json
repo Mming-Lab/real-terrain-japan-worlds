@@ -1222,5 +1222,23 @@
     "sha256": "db38e6426f02a1cf7ec70fb6d72252d053ce4b8b78d48120815e2fab72b4abcf"
    }
   ]
+ },
+ "iheya": {
+  "tag": "iheya-20261224",
+  "date": "2026-12-24",
+  "title": "伊平屋島・野甫島・伊是名島 1/2",
+  "scale_range": "1/2・13.1×22.5 km",
+  "assets": [
+   {
+    "name": "iheya.mcworld",
+    "size": 501123090,
+    "sha256": "0e6d4ff8b964652dbcf8c9731f927531d0fda49d88878aaacf6c3ada23c7f52d"
+   },
+   {
+    "name": "iheya_dry.mcworld",
+    "size": 487905579,
+    "sha256": "7cde692e3ef4f34514f254027267eb4c7c72e149cb0eba44e5fce09ca516f480"
+   }
+  ]
  }
 }
