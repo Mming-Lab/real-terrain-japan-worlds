@@ -934,5 +934,23 @@
     "sha256": "fdee37ad9c6751f907011ac1d6436c24c050abc8468ffd41edf5397383aff9aa"
    }
   ]
+ },
+ "hashirajima": {
+  "tag": "hashirajima-20261223",
+  "date": "2026-12-23",
+  "title": "柱島群島・情島・浮島 1/2",
+  "scale_range": "1/2・14.7×14.4 km",
+  "assets": [
+   {
+    "name": "hashirajima.mcworld",
+    "size": 307716477,
+    "sha256": "d29b931117ecdcae6a8e6d66d59eec6238b9dff065d926fa0cbb8e48befae9b1"
+   },
+   {
+    "name": "hashirajima_dry.mcworld",
+    "size": 300829152,
+    "sha256": "c273a9945125a19b2a1616834242e081fd845baa5ae9a7342022390b020a0ad1"
+   }
+  ]
  }
 }

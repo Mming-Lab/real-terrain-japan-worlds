@@ -54,6 +54,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
+| 柱島群島・情島・浮島 1/2 | － | 岩国市・周防大島町 | 1/2・14.7×14.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hashirajima-20261223/hashirajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hashirajima-20261223/hashirajima_dry.mcworld) | [詳細](credits/hashirajima.md) |
 | 牛島 1/2 | 周南諸島 | 光市 | 1/2・4.5×4.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ushima-20261222/ushima_dry.mcworld) | [詳細](credits/ushima.md) |
 | 彦島・竹ノ子島・六連島 1/2 | 響灘諸島（六連島） | 下関市 | 1/2・8.4×9.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261222/hikoshima_dry.mcworld) | [詳細](credits/hikoshima.md) |
 | 角島 1/2 | － | 下関市 | 1/2・6.0×5.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsunoshima-20261222/tsunoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsunoshima-20261222/tsunoshima_dry.mcworld) | [詳細](credits/tsunoshima.md) |
