@@ -77,6 +77,12 @@
 |---|---|---|---|---|---|
 | 塩飽諸島 1/2 | － | 丸亀市・坂出市 | 1/2・20.0×10.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shiwaku-20261223/shiwaku.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shiwaku-20261223/shiwaku_dry.mcworld) | [詳細](credits/shiwaku.md) |
 
+### 愛媛県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 日振島・戸島・嘉島・竹ケ島 1/2 | － | 宇和島市 | 1/2・16.8×16.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hiburijima-20261223/hiburijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hiburijima-20261223/hiburijima_dry.mcworld) | [詳細](credits/hiburijima.md) |
+
 ### 高知県
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |

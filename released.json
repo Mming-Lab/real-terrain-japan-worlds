@@ -988,5 +988,23 @@
     "sha256": "71967b8a2021b6e9c8dc948a81050505733bbd76ebfebdcaae1d48ae0a443189"
    }
   ]
+ },
+ "hiburijima": {
+  "tag": "hiburijima-20261223",
+  "date": "2026-12-23",
+  "title": "日振島・戸島・嘉島・竹ケ島 1/2",
+  "scale_range": "1/2・16.8×16.4 km",
+  "assets": [
+   {
+    "name": "hiburijima.mcworld",
+    "size": 346081060,
+    "sha256": "aff4a606aae6835b889b8ffc3f2eed4c103978777f5cb273f6e6e61752bad721"
+   },
+   {
+    "name": "hiburijima_dry.mcworld",
+    "size": 332242009,
+    "sha256": "69be448bd014ecea072c1bb48986df56dc3f609d2751bf03d85b80764d4eef5f"
+   }
+  ]
  }
 }
