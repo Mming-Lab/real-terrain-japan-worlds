@@ -1708,5 +1708,23 @@
     "sha256": "0a67200cf0627c79ae2d887fcc1dc13ed3991dec09edb2c254321bfe84fa459c"
    }
   ]
+ },
+ "daito": {
+  "tag": "daito-20261224",
+  "date": "2026-12-24",
+  "title": "南大東島・北大東島 1/2",
+  "scale_range": "1/2・14.0×18.6 km",
+  "assets": [
+   {
+    "name": "daito.mcworld",
+    "size": 265352213,
+    "sha256": "b7550160929f8b348a26e57c8b1b0f5e0c890f8edf8d777de6a954bc626920a2"
+   },
+   {
+    "name": "daito_dry.mcworld",
+    "size": 202947830,
+    "sha256": "109fc3f3dd3dd9462e56acbc21cb23f3d9bbe93f8e7c1c461a5a451ebfe77f02"
+   }
+  ]
  }
 }

@@ -222,6 +222,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
+| 南大東島・北大東島 1/2 | － | 南大東村・北大東村 | 1/2・14.0×18.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/daito-20261224/daito.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/daito-20261224/daito_dry.mcworld) | [詳細](credits/daito.md) |
 | 伊平屋島・野甫島・伊是名島 1/2 | － | 伊平屋村・伊是名村 | 1/2・13.1×22.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iheya-20261224/iheya.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iheya-20261224/iheya_dry.mcworld) | [詳細](credits/iheya.md) |
 | 水納島・瀬底島・伊江島 1/2 | － | 本部町・伊江村 | 1/2・14.5×14.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/sesoko-20261223/sesoko.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/sesoko-20261223/sesoko_dry.mcworld) | [詳細](credits/sesoko.md) |
 | 久高島 1/2 | － | 南城市 | 1/2・4.8×4.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kudakajima-20261224/kudakajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kudakajima-20261224/kudakajima_dry.mcworld) | [詳細](credits/kudakajima.md) |
