@@ -1258,5 +1258,23 @@
     "sha256": "8664254b1995dd3c0f2da33fb9a6aac6cff9873db417a3732ac19112b8e53545"
    }
   ]
+ },
+ "hirashima": {
+  "tag": "hirashima-20261224",
+  "date": "2026-12-24",
+  "title": "江島・平島（西海市） 1/2",
+  "scale_range": "1/2・15.2×5.9 km",
+  "assets": [
+   {
+    "name": "hirashima.mcworld",
+    "size": 131288681,
+    "sha256": "d2f9b37329c6d6fbe2ea67e579a5068f1bed37d5454bf2e9f6c842eb74b456db"
+   },
+   {
+    "name": "hirashima_dry.mcworld",
+    "size": 128792400,
+    "sha256": "1297e8e8b35005606cc65cb328cffb39c91c9b9fbc3195027e36e5bb0e277d5f"
+   }
+  ]
  }
 }
