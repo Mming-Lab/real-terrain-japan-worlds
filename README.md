@@ -128,6 +128,12 @@
 
 「アドオン入り」のワールドには、ワールドの高さを広げるアドオン（ビヘイビアーパック）が入っています。山の高い所が標準の高さの上限（y=320）を超えるためです。アドオンは外さないでください。
 
+### 沖縄県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 水納島・瀬底島・伊江島 1/2 | － | 本部町・伊江村 | 1/2・14.5×14.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/sesoko-20261223/sesoko.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/sesoko-20261223/sesoko_dry.mcworld) | [詳細](credits/sesoko.md) |
+
 ## もっと詳しく
 
 - [ABOUT.md](ABOUT.md) … 何がデータどおりで何が遊び・模式か、座標の読み方

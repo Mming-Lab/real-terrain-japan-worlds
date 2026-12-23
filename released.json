@@ -952,5 +952,23 @@
     "sha256": "c273a9945125a19b2a1616834242e081fd845baa5ae9a7342022390b020a0ad1"
    }
   ]
+ },
+ "sesoko": {
+  "tag": "sesoko-20261223",
+  "date": "2026-12-23",
+  "title": "水納島・瀬底島・伊江島 1/2",
+  "scale_range": "1/2・14.5×14.2 km",
+  "assets": [
+   {
+    "name": "sesoko.mcworld",
+    "size": 302062165,
+    "sha256": "439fbfb2a862c61944ba2615d96b194eb9c079f211f9e484147b26bd5888c39f"
+   },
+   {
+    "name": "sesoko_dry.mcworld",
+    "size": 289508381,
+    "sha256": "c4b00a3155b877cae213424cdd0164499d9a723d84312c710c05c41071da9a64"
+   }
+  ]
  }
 }
