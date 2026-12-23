@@ -1168,5 +1168,23 @@
     "sha256": "f17b967709d523906b55e61fba41efd1ba39e9b28d8d8ecb2b3441888ba63c9d"
    }
   ]
+ },
+ "kerama": {
+  "tag": "kerama-20261224",
+  "date": "2026-12-24",
+  "title": "座間味島・阿嘉島・慶留間島・渡嘉敷島 1/2",
+  "scale_range": "1/2・14.8×13.8 km",
+  "assets": [
+   {
+    "name": "kerama.mcworld",
+    "size": 304609078,
+    "sha256": "53c30b84d09512623e8d783f8c9068687d2499f3db370734fec5469598393614"
+   },
+   {
+    "name": "kerama_dry.mcworld",
+    "size": 297419039,
+    "sha256": "cce0657fdf6b98d1d2df5d19bdcd378dfb9763a81290ab11d0e832cd21909dc6"
+   }
+  ]
  }
 }

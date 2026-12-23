@@ -167,6 +167,7 @@
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
 | 水納島・瀬底島・伊江島 1/2 | － | 本部町・伊江村 | 1/2・14.5×14.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/sesoko-20261223/sesoko.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/sesoko-20261223/sesoko_dry.mcworld) | [詳細](credits/sesoko.md) |
+| 座間味島・阿嘉島・慶留間島・渡嘉敷島 1/2 | － | 座間味村・渡嘉敷村 | 1/2・14.8×13.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kerama-20261224/kerama.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kerama-20261224/kerama_dry.mcworld) | [詳細](credits/kerama.md) |
 
 ## もっと詳しく
 
