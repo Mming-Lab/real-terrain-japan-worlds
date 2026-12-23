@@ -1456,5 +1456,23 @@
     "sha256": "173f829f4f7e66d9e627409bcb52e91691b84b234e711444210ebc5f2deab881"
    }
   ]
+ },
+ "kaminoseki": {
+  "tag": "kaminoseki-20261224",
+  "date": "2026-12-24",
+  "title": "祝島・長島（上関町） 1/2",
+  "scale_range": "1/2・17.8×12.1 km",
+  "assets": [
+   {
+    "name": "kaminoseki.mcworld",
+    "size": 324488588,
+    "sha256": "68ba7ca29420d4c269db38dfb76e66ecc4b94a758bc947d73c39d9a0fffac043"
+   },
+   {
+    "name": "kaminoseki_dry.mcworld",
+    "size": 316922257,
+    "sha256": "e5f2f2ae53ee02e47399d104392c620d573d08f9a4e46cc1c639f6da49dc3d6c"
+   }
+  ]
  }
 }
