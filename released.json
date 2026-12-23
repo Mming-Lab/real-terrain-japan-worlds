@@ -1474,5 +1474,23 @@
     "sha256": "e5f2f2ae53ee02e47399d104392c620d573d08f9a4e46cc1c639f6da49dc3d6c"
    }
   ]
+ },
+ "fukue": {
+  "tag": "fukue-20261224",
+  "date": "2026-12-24",
+  "title": "福江島・久賀島・嵯峨島 1/4",
+  "scale_range": "1/4・32.1×32.1 km",
+  "assets": [
+   {
+    "name": "fukue.mcworld",
+    "size": 451714706,
+    "sha256": "3ef39234b501bf84bc1d47e6cd684b8f80030479f0187b5b2c02a55a723704c3"
+   },
+   {
+    "name": "fukue_dry.mcworld",
+    "size": 445047164,
+    "sha256": "d3be5a57487d65a70e42e7d7f09506eda14d7f69f8da4435411d11d022bf4b3b"
+   }
+  ]
  }
 }
