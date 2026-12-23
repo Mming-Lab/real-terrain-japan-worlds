@@ -70,6 +70,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
+| 淡路島・沼島 1/4 | － | 淡路市・洲本市・南あわじ市 | 1/4・35.6×51.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/awajishima-20261224/awajishima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/awajishima-20261224/awajishima_dry.mcworld) | [詳細](credits/awajishima.md) |
 | 沼島 1/2 | － | 南あわじ市 | 1/2・3.8×4.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nushima-20261224/nushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nushima-20261224/nushima_dry.mcworld) | [詳細](credits/nushima.md) |
 
 #### 和歌山県
