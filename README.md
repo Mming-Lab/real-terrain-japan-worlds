@@ -44,6 +44,12 @@
 
 ## 中国
 
+### 広島県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 倉橋島・情島・鹿島 1/2 | － | 呉市・江田島市 | 1/2・13.9×18.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kurahashi-20261223/kurahashi.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kurahashi-20261223/kurahashi_dry.mcworld) | [詳細](credits/kurahashi.md) |
+
 ### 山口県
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
