@@ -106,6 +106,12 @@
 
 ### 九州沖縄
 
+#### 福岡県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 大島・地島 1/2 | － | 宗像市 | 1/2・11.4×5.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/munakata-20261224/munakata.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/munakata-20261224/munakata_dry.mcworld) | [詳細](credits/munakata.md) |
+
 #### 佐賀県
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |

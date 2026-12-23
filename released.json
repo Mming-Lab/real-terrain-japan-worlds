@@ -1276,5 +1276,23 @@
     "sha256": "1297e8e8b35005606cc65cb328cffb39c91c9b9fbc3195027e36e5bb0e277d5f"
    }
   ]
+ },
+ "munakata": {
+  "tag": "munakata-20261224",
+  "date": "2026-12-24",
+  "title": "大島・地島（宗像市） 1/2",
+  "scale_range": "1/2・11.4×5.2 km",
+  "assets": [
+   {
+    "name": "munakata.mcworld",
+    "size": 95057271,
+    "sha256": "00983ae1e7a2501ce62728b0384ccb176c381f2fcc9be9a36013d9925e30d2dc"
+   },
+   {
+    "name": "munakata_dry.mcworld",
+    "size": 92738008,
+    "sha256": "174eaf4f3ddf123166eba8a6f5191644e104c0a645828508c7c56576f5cfb2df"
+   }
+  ]
  }
 }
