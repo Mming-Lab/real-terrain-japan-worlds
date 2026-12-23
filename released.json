@@ -1384,5 +1384,23 @@
     "sha256": "4d8ebbcdeb069d6de6359866689b6ebc0c21cd9952c2d6479026072ab292f5e6"
    }
   ]
+ },
+ "himeshima_itoshima": {
+  "tag": "himeshima_itoshima-20261224",
+  "date": "2026-12-24",
+  "title": "姫島（糸島市） 1/2",
+  "scale_range": "1/2・2.9×3.3 km",
+  "assets": [
+   {
+    "name": "himeshima_itoshima.mcworld",
+    "size": 14839082,
+    "sha256": "963145a779fe9c38079bd7ecbfe1bf1bf630f52d8d717e9bc2ad69a74bcdcc89"
+   },
+   {
+    "name": "himeshima_itoshima_dry.mcworld",
+    "size": 14381551,
+    "sha256": "62b5bd9f1f6e06837a2e9181240730d32e28cb3e6326de633b6fc97ebae1314e"
+   }
+  ]
  }
 }
