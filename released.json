@@ -1600,5 +1600,23 @@
     "sha256": "14f0f6486f9bb06c9ea9c89d1ff7ba5f11ab6bbbbbd5bb6ef365ce6375082f0a"
    }
   ]
+ },
+ "etajima": {
+  "tag": "etajima-20261224",
+  "date": "2026-12-24",
+  "title": "江田島・能美島・似島 1/2",
+  "scale_range": "1/2・12.9×23.2 km",
+  "assets": [
+   {
+    "name": "etajima.mcworld",
+    "size": 500707812,
+    "sha256": "8db86635bcbab8acb0bed2109fa54e39fde8b7f2c8047fd6793dbca81fa95c20"
+   },
+   {
+    "name": "etajima_dry.mcworld",
+    "size": 497353091,
+    "sha256": "390331ad016d761c241fb9652860eb55fc793ed13ab01f470e5c937e54fb87f4"
+   }
+  ]
  }
 }

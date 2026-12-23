@@ -85,6 +85,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
+| 江田島・能美島・似島 1/2 | － | 江田島市・広島市 | 1/2・12.9×23.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/etajima-20261224/etajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/etajima-20261224/etajima_dry.mcworld) | [詳細](credits/etajima.md) |
 | 倉橋島・情島・鹿島 1/2 | － | 呉市・江田島市 | 1/2・13.9×18.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kurahashi-20261223/kurahashi.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kurahashi-20261223/kurahashi_dry.mcworld) | [詳細](credits/kurahashi.md) |
 
 #### 山口県
