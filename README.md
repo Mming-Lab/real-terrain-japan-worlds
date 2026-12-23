@@ -103,6 +103,7 @@
 |---|---|---|---|---|---|
 | 直島・豊島・男木島・女木島・大島 1/2 | － | 直島町・土庄町・高松市 | 1/2・15.5×15.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/naoshima-20261223/naoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/naoshima-20261223/naoshima_dry.mcworld) | [詳細](credits/naoshima.md) |
 | 塩飽諸島 1/2 | － | 丸亀市・坂出市 | 1/2・20.0×10.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shiwaku-20261223/shiwaku.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shiwaku-20261223/shiwaku_dry.mcworld) | [詳細](credits/shiwaku.md) |
+| 伊吹島 1/2 | － | 観音寺市 | 1/2・3.5×3.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ibukijima-20261224/ibukijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ibukijima-20261224/ibukijima_dry.mcworld) | [詳細](credits/ibukijima.md) |
 
 #### 愛媛県
 

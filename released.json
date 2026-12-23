@@ -1402,5 +1402,23 @@
     "sha256": "62b5bd9f1f6e06837a2e9181240730d32e28cb3e6326de633b6fc97ebae1314e"
    }
   ]
+ },
+ "ibukijima": {
+  "tag": "ibukijima-20261224",
+  "date": "2026-12-24",
+  "title": "伊吹島 1/2",
+  "scale_range": "1/2・3.5×3.4 km",
+  "assets": [
+   {
+    "name": "ibukijima.mcworld",
+    "size": 17344916,
+    "sha256": "c9594a94418ddb1729ed8042b919c1fbf43b6e1a36e97ad25061ffd458d7b499"
+   },
+   {
+    "name": "ibukijima_dry.mcworld",
+    "size": 17159452,
+    "sha256": "4cbfd1275531698e4cd2d95bb6963d892960fb790131b6f4c27d69c7712aaa8e"
+   }
+  ]
  }
 }
