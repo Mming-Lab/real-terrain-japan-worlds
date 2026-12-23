@@ -1528,5 +1528,23 @@
     "sha256": "681299109f41027dacf74185a29be0583e631d65d73b92f1f30a75518e276e57"
    }
   ]
+ },
+ "himeshima_oita": {
+  "tag": "himeshima_oita-20261224",
+  "date": "2026-12-24",
+  "title": "姫島（大分） 1/2",
+  "scale_range": "1/2・8.5×4.6 km",
+  "assets": [
+   {
+    "name": "himeshima_oita.mcworld",
+    "size": 61263083,
+    "sha256": "bfd97aec25d2b1c4de1a43ee9f3ae827032c92e65711645243345804eecc73bb"
+   },
+   {
+    "name": "himeshima_oita_dry.mcworld",
+    "size": 60149486,
+    "sha256": "1882bf36f1d6e68927e24243ab2db2c795937347cffc0a40fc435ef0c5742fba"
+   }
+  ]
  }
 }
