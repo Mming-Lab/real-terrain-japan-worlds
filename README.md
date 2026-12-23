@@ -112,7 +112,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 戸馳島 1/2 | － | 宇城市 | 1/2・5.6×5.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobasejima-20261222/tobasejima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobasejima-20261222/tobasejima_dry.mcworld) | [詳細](credits/tobasejima.md) |
+| 大矢野島・湯島・維和島・戸馳島 1/2 | － | 上天草市・宇城市 | 1/2・19.0×12.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oyano-20261223/oyano.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oyano-20261223/oyano_dry.mcworld) | [詳細](credits/oyano.md) |
 | 天草上島・御所浦島・獅子島 1/4 | － | 上天草市・天草市・長島町（鹿児島県） | 1/4・27.1×36.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/goshoura-20261223/goshoura.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/goshoura-20261223/goshoura_dry.mcworld) | [詳細](credits/goshoura.md) |
 
 #### 大分県

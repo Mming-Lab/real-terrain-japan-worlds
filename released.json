@@ -1024,5 +1024,23 @@
     "sha256": "a93ba0c8ff57918475710b38eeafc3a9caeaf8b03ba38246c1cd84ebb0881286"
    }
   ]
+ },
+ "oyano": {
+  "tag": "oyano-20261223",
+  "date": "2026-12-23",
+  "title": "大矢野島・湯島・維和島・戸馳島 1/2",
+  "scale_range": "1/2・19.0×12.7 km",
+  "assets": [
+   {
+    "name": "oyano.mcworld",
+    "size": 394829315,
+    "sha256": "6318708e95cf90847b5802a7e6c923dd7dabc67625041966c9cda3e0d3e123ca"
+   },
+   {
+    "name": "oyano_dry.mcworld",
+    "size": 389144240,
+    "sha256": "a284a661b74ec0c37a6c2bf47179e405e65e2e00e7739b3b4d2a52c6b33bccca"
+   }
+  ]
  }
 }
