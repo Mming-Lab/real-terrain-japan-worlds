@@ -20,6 +20,14 @@
 
 ## 離島
 
+### 北海道
+
+#### 北海道
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 利尻島 1/6 | － | 利尻町・利尻富士町 | 1/6・18.0×20.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/rishiri-20261224/rishiri.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/rishiri-20261224/rishiri_dry.mcworld) | [詳細](credits/rishiri.md) |
+
 ### 関東
 
 #### 東京都
