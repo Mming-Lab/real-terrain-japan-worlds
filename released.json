@@ -1096,5 +1096,23 @@
     "sha256": "3e04641df0b3e224f7b81e9b58505af992c5b85cc63b6fe0f9af23b1b14705df"
    }
   ]
+ },
+ "gogoshima": {
+  "tag": "gogoshima-20261223",
+  "date": "2026-12-23",
+  "title": "興居島・釣島 1/2",
+  "scale_range": "1/2・8.1×8.4 km",
+  "assets": [
+   {
+    "name": "gogoshima.mcworld",
+    "size": 99779341,
+    "sha256": "3ebddcb588b4a118c07f433a32fd1deae61ce2e13da28211f641315d459d59d0"
+   },
+   {
+    "name": "gogoshima_dry.mcworld",
+    "size": 97471686,
+    "sha256": "51dc0b30b1453729862261558692430a89c493ec9982a2be8d0f8b2e946b1d0b"
+   }
+  ]
  }
 }
