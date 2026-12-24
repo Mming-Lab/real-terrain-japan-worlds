@@ -1924,5 +1924,23 @@
     "sha256": "0e7fcc94d9c4c8f2934c29a6825c3d73a7a66d09c67ba5ea8800d9b6de0c8c36"
    }
   ]
+ },
+ "tonaki": {
+  "tag": "tonaki-20261224",
+  "date": "2026-12-24",
+  "title": "渡名喜島 1/2",
+  "scale_range": "1/2・4.5×5.8 km",
+  "assets": [
+   {
+    "name": "tonaki.mcworld",
+    "size": 41527788,
+    "sha256": "db60b1f1f58d9cbcd35d75c82b28405470934ec98d1f7bd9cd975b8e7fd67056"
+   },
+   {
+    "name": "tonaki_dry.mcworld",
+    "size": 40914276,
+    "sha256": "6c9d4443f458a2e0ae25e43d1e598ddf69db9d472c3c203b639c3fc9eb061f8c"
+   }
+  ]
  }
 }
