@@ -25,6 +25,7 @@
 | ワールド | 都道府県 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
 | 屈斜路湖と摩周湖 1/4 | 北海道 | 弟子屈町・美幌町・津別町・大空町・小清水町・清里町・標茶町・中標津町 | 1/4・33.0×27.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kussharo-20261224b/kussharo.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kussharo-20261224b/kussharo_dry.mcworld) | [詳細](credits/kussharo.md) |
+| 倶多楽湖と登別温泉 1/2 | 北海道 | 白老町・登別市 | 1/2・7.4×7.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuttara-20261224/kuttara.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuttara-20261224/kuttara_dry.mcworld) | [詳細](credits/kuttara.md) |
 | 芦ノ湖と箱根カルデラ 1/4 | 神奈川県 | 箱根町・南足柄市・湯河原町・小田原市・御殿場市（静岡県）・裾野市（静岡県）・三島市（静岡県）・函南町（静岡県） | 1/4・13.6×15.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ashinoko-20261224/ashinoko.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ashinoko-20261224/ashinoko_dry.mcworld) | [詳細](credits/ashinoko.md) |
 
 ## 離島

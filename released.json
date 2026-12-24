@@ -2626,5 +2626,23 @@
     "sha256": "ab51f60ef16148c8293fa06b399e888424bf5919cafe36a6ee2111f2a662afd2"
    }
   ]
+ },
+ "kuttara": {
+  "tag": "kuttara-20261224",
+  "date": "2026-12-24",
+  "title": "倶多楽湖と登別温泉 1/2",
+  "scale_range": "1/2・7.4×7.4 km",
+  "assets": [
+   {
+    "name": "kuttara.mcworld",
+    "size": 139117420,
+    "sha256": "a6ab9e4cdffa728f156e6e675ee45586cbd669d27e2e25399c66e7b9d8e45fc2"
+   },
+   {
+    "name": "kuttara_dry.mcworld",
+    "size": 138834698,
+    "sha256": "944fc7469226be738803c6e929eb41cc61d2026471a95c048516590fd994b5f7"
+   }
+  ]
  }
 }
