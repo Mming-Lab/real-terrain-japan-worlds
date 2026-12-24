@@ -306,6 +306,7 @@
 | 黒島・新城島 1/2 | － | 竹富町 | 1/2・12.4×7.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuroshima_yaeyama-20261224/kuroshima_yaeyama.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kuroshima_yaeyama-20261224/kuroshima_yaeyama_dry.mcworld) | [詳細](credits/kuroshima_yaeyama.md) |
 | 西表島・鳩間島・小浜島 1/4 | － | 竹富町 | 1/4・36.7×26.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iriomote-20261224/iriomote.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iriomote-20261224/iriomote_dry.mcworld) | [詳細](credits/iriomote.md) |
 | 波照間島 1/2 | － | 竹富町 | 1/2・7.8×4.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hateruma-20261224/hateruma.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hateruma-20261224/hateruma_dry.mcworld) | [詳細](credits/hateruma.md) |
+| 与那国島 1/2 | － | 与那国町 | 1/2・13.0×6.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yonaguni-20261224/yonaguni.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yonaguni-20261224/yonaguni_dry.mcworld) | [詳細](credits/yonaguni.md) |
 
 ## もっと詳しく
 

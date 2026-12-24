@@ -2392,5 +2392,23 @@
     "sha256": "c86e06b7fb33cfe582e2bb5a1ca51290eb038cda8a82fc10917d5875139086d1"
    }
   ]
+ },
+ "yonaguni": {
+  "tag": "yonaguni-20261224",
+  "date": "2026-12-24",
+  "title": "与那国島 1/2",
+  "scale_range": "1/2・13.0×6.1 km",
+  "assets": [
+   {
+    "name": "yonaguni.mcworld",
+    "size": 149920203,
+    "sha256": "7000ebb26b6a91addb582754e7e2e052e33e0059c8d1c7c5b2da89bc3435395e"
+   },
+   {
+    "name": "yonaguni_dry.mcworld",
+    "size": 147406123,
+    "sha256": "39dde6bde91697ee01f2bda1bc2c469b8d9c9d50cd3aab656d4e4a513c7a0b5b"
+   }
+  ]
  }
 }
