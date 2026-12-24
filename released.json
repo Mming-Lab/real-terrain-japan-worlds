@@ -2014,5 +2014,23 @@
     "sha256": "c345052f20d284ba474d419483c503040c8b4d8b640215d13ef3ccf3205412b2"
    }
   ]
+ },
+ "kumejima": {
+  "tag": "kumejima-20261224",
+  "date": "2026-12-24",
+  "title": "久米島 1/2",
+  "scale_range": "1/2・18.6×13.2 km",
+  "assets": [
+   {
+    "name": "kumejima.mcworld",
+    "size": 379501214,
+    "sha256": "87b1d4f2a12bad89a2723633b1b037e4640953496966f2fce35c4e08b46a1bd0"
+   },
+   {
+    "name": "kumejima_dry.mcworld",
+    "size": 364455461,
+    "sha256": "6930580e90ad406a77ea1578f7b3af6e22090da281fba0f6eba9e603a21fd1b8"
+   }
+  ]
  }
 }
