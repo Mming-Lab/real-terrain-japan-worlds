@@ -2680,5 +2680,23 @@
     "sha256": "4bea26133880715d5635c5e17f218cd2d1d0fd6799b6543b18da679d879cf75e"
    }
   ]
+ },
+ "akkeshi": {
+  "tag": "akkeshi-20261224",
+  "date": "2026-12-24",
+  "title": "厚岸湖 1/2",
+  "scale_range": "1/2・16.5×13.0 km",
+  "assets": [
+   {
+    "name": "akkeshi.mcworld",
+    "size": 424220910,
+    "sha256": "6845bb7434f5936f55a6a5d86228168d5f7fa17c36b9d9a8087813b705590098"
+   },
+   {
+    "name": "akkeshi_dry.mcworld",
+    "size": 422838253,
+    "sha256": "2f3fa2bfe7cd97098cfd65f170fcca6be34c6bf35dbb37169f53ba599be54b60"
+   }
+  ]
  }
 }
