@@ -182,6 +182,7 @@
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
 | 中ノ島・戸島 1/2 | － | 須崎市 | 1/2・4.5×3.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/susaki-20261222/susaki.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/susaki-20261222/susaki_dry.mcworld) | [詳細](credits/susaki.md) |
+| 沖の島・鵜来島 1/2 | － | 宿毛市 | 1/2・11.0×14.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/okinoshima-20261224/okinoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/okinoshima-20261224/okinoshima_dry.mcworld) | [詳細](credits/okinoshima.md) |
 
 ### 九州沖縄
 
