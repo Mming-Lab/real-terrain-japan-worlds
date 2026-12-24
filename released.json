@@ -414,20 +414,20 @@
   ]
  },
  "takarajima": {
-  "tag": "takarajima-20261222",
-  "date": "2026-12-22",
+  "tag": "takarajima-20261224",
+  "date": "2026-12-24",
   "title": "宝島 1/2",
   "scale_range": "1/2・9.5×8.8 km",
   "assets": [
    {
     "name": "takarajima.mcworld",
-    "size": 91750610,
-    "sha256": "389e2bf9aa0c19fcee1d4863f8af3bba385cfe800c406431bc361a27182d7206"
+    "size": 93079825,
+    "sha256": "c71e69605508a4df3101c05dabe98c18b33b6386a3e5340d9af16e12d30147f1"
    },
    {
     "name": "takarajima_dry.mcworld",
-    "size": 86594827,
-    "sha256": "557adc51da13bd0caed14eb775f000c810cb1b0588a01e9801a2d34f099b117d"
+    "size": 87670739,
+    "sha256": "5cbd77f912b932c7b1080fc6fe7782f5d42a9fc4fe395148426250ae6c1b1bd8"
    }
   ]
  },
