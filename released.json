@@ -2214,15 +2214,15 @@
   ]
  },
  "urato": {
-  "tag": "urato-20261224",
+  "tag": "urato-20261224b",
   "date": "2026-12-24",
   "title": "浦戸諸島（野々島・寒風沢島・桂島・朴島） 1/2",
   "scale_range": "1/2・7.7×6.9 km",
   "assets": [
    {
     "name": "urato.mcworld",
-    "size": 83824781,
-    "sha256": "2ecc996766c48261732650e8c93695f322c3227fb892c76a70739db47c67c052"
+    "size": 83952047,
+    "sha256": "5469459c885e823820c8c72412152f4d41f5d626773e01b0b5d8f11212c08d2d"
    },
    {
     "name": "urato_dry.mcworld",
