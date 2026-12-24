@@ -2500,5 +2500,23 @@
     "sha256": "a00b76bd5b35014785a710aaa48bc6940720fdc84b9a3e5d893455285ff58eaa"
    }
   ]
+ },
+ "yokoate": {
+  "tag": "yokoate-20261224",
+  "date": "2026-12-24",
+  "title": "横当島 1/4",
+  "scale_range": "1/4・12.0×11.0 km",
+  "assets": [
+   {
+    "name": "yokoate.mcworld",
+    "size": 36198207,
+    "sha256": "f73addb5328e097bd93c1a22ce4b48d238e51660e4abfece04c633614e776a8a"
+   },
+   {
+    "name": "yokoate_dry.mcworld",
+    "size": 33126768,
+    "sha256": "a738e8606523b87e53ab7d6fb91d4fc08e0a5b76dc5b7cb164aa089dd4aeb0fb"
+   }
+  ]
  }
 }
