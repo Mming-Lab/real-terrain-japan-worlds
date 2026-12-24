@@ -1962,20 +1962,20 @@
   ]
  },
  "kamagari": {
-  "tag": "kamagari-20261224",
+  "tag": "kamagari-20261224b",
   "date": "2026-12-24",
   "title": "上蒲刈島・下蒲刈島・豊島・大崎下島・岡村島 1/2",
   "scale_range": "1/2・24.6×8.1 km",
   "assets": [
    {
     "name": "kamagari.mcworld",
-    "size": 340583355,
-    "sha256": "b4a6c8bdd473d083c02246aad04ec56007062227158036d5f65ec25c44ec4122"
+    "size": 340895608,
+    "sha256": "96f057d1d702f4555df027c6b9af0cfd0d2bf8be6c1e1cccb5d01c4eb747961a"
    },
    {
     "name": "kamagari_dry.mcworld",
-    "size": 335607296,
-    "sha256": "805d56ec4fb04581fc17e7eec588af679bef19d839c1e5e85433710e1d1b9a74"
+    "size": 335918394,
+    "sha256": "2cde29ae46c72754027de26f7a7bbc34c987f6144b2c2c2abf0e4287c5904340"
    }
   ]
  },
