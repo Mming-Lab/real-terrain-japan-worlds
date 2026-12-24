@@ -522,20 +522,20 @@
   ]
  },
  "amami": {
-  "tag": "amami-20261222",
-  "date": "2026-12-22",
+  "tag": "amami-20261224",
+  "date": "2026-12-24",
   "title": "奄美大島と加計呂麻島・請島・与路島 1/8",
   "scale_range": "1/8・62.0×62.5 km",
   "assets": [
    {
     "name": "amami.mcworld",
-    "size": 311555813,
-    "sha256": "da3800b0c614bd34ef8cb9ce4e9ef449519535f0e8d914067a589d4b1c87779a"
+    "size": 327973148,
+    "sha256": "90436dd998920aa09519eafa5033aa96a08c78217159bab1ac19372e37e07832"
    },
    {
     "name": "amami_dry.mcworld",
-    "size": 300001182,
-    "sha256": "ff51692c4701edde71ac75e5945646142f1a2b2714ef9c63a65b1bda2da6b721"
+    "size": 314680876,
+    "sha256": "961307aad18420f48f2e9ade5578120c9087ecf206cccad089b53aab44126df1"
    }
   ]
  },
