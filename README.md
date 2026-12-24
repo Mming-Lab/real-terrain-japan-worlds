@@ -49,6 +49,7 @@
 | 久美浜湾 1/2 | 京都府 | 京丹後市・豊岡市（兵庫県） | 1/2・9.0×9.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kumihama-20261224/kumihama.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kumihama-20261224/kumihama_dry.mcworld) | [詳細](credits/kumihama.md) |
 | 天橋立と阿蘇海 1/2 | 京都府 | 宮津市・与謝野町・京丹後市 | 1/2・10.0×8.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/amanohashidate-20261224/amanohashidate.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/amanohashidate-20261224/amanohashidate_dry.mcworld) | [詳細](credits/amanohashidate.md) |
 | 湖山池 1/2 | 鳥取県 | 鳥取市 | 1/2・9.0×7.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/koyamaike-20261224/koyamaike.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/koyamaike-20261224/koyamaike_dry.mcworld) | [詳細](credits/koyamaike.md) |
+| 東郷池 1/2 | 鳥取県 | 湯梨浜町・倉吉市・北栄町 | 1/2・8.0×7.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/togoike-20261224/togoike.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/togoike-20261224/togoike_dry.mcworld) | [詳細](credits/togoike.md) |
 
 ## 離島
 
