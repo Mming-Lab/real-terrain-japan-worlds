@@ -2752,5 +2752,23 @@
     "sha256": "0de57dc70b347b56aed49409273f4c493fc9e2eb4a29c901e464f4c9155113ad"
    }
   ]
+ },
+ "suwako": {
+  "tag": "suwako-20261224",
+  "date": "2026-12-24",
+  "title": "諏訪湖 1/3",
+  "scale_range": "1/3・14.4×14.4 km",
+  "assets": [
+   {
+    "name": "suwako.mcworld",
+    "size": 176353249,
+    "sha256": "85932e106401145c6742590aa9846203ce33caf2c7f1f0bd6e0ededda5b9253c"
+   },
+   {
+    "name": "suwako_dry.mcworld",
+    "size": 176312893,
+    "sha256": "af947cf779fcb09e57ca8d4931007613873d2bfe7224e10dce92d8470edbae03"
+   }
+  ]
  }
 }
