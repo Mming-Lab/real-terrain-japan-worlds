@@ -1800,15 +1800,15 @@
   ]
  },
  "rishiri": {
-  "tag": "rishiri-20261224",
+  "tag": "rishiri-20261224b",
   "date": "2026-12-24",
   "title": "利尻島 1/6",
   "scale_range": "1/6・18.0×20.0 km",
   "assets": [
    {
     "name": "rishiri.mcworld",
-    "size": 65074947,
-    "sha256": "57d194bfb38e98747775fd9a6bc70f7e3bac15deac5812dfa89d75851b979ca1"
+    "size": 66232353,
+    "sha256": "2ae0e7e9a29e3dab49d6212cea4e485ab1eae4078c16b78bcd72e6a132294087"
    },
    {
     "name": "rishiri_dry.mcworld",
