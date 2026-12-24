@@ -15,6 +15,7 @@
 
 | ワールド | 都道府県 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
+| 明神礁カルデラ 1/4 | 東京都 | 八丈支庁（所属市町村なし） | 1/4・17.0×19.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/myojinsho-20261224/myojinsho.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/myojinsho-20261224/myojinsho_dry.mcworld) | [詳細](credits/myojinsho.md) |
 | 姶良カルデラと桜島 1/4 | 鹿児島県 | 鹿児島市・霧島市・姶良市・垂水市 | 1/4・32.0×28.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261222/aira.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/aira-20261222/aira_dry.mcworld) | [詳細](credits/aira.md) |
 | 鬼界カルデラと竹島と硫黄島 1/4 | 鹿児島県 | 三島村 | 1/4・29.3×27.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261222/kikai.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261222/kikai_dry.mcworld) | [詳細](credits/kikai.md) |
 
