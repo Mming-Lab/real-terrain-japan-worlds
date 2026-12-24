@@ -80,6 +80,12 @@
 |---|---|---|---|---|---|
 | 初島 1/2 | － | 熱海市 | 1/2・3.1×2.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hatsushima-20261224/hatsushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hatsushima-20261224/hatsushima_dry.mcworld) | [詳細](credits/hatsushima.md) |
 
+#### 愛知県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 佐久島・日間賀島・篠島 1/2 | － | 西尾市・南知多町 | 1/2・7.4×10.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/mikawa-20261224/mikawa.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/mikawa-20261224/mikawa_dry.mcworld) | [詳細](credits/mikawa.md) |
+
 ### 近畿
 
 #### 兵庫県
