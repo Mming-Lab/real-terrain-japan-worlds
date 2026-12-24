@@ -13,5 +13,6 @@
 - Ryan, W. B. F. et al. (2009) Global Multi-Resolution Topography (GMRT) synthesis data set, doi:10.1029/2008GC002332（データ doi:10.1594/IEDA.100001、https://www.gmrt.org 、CC BY 4.0。明神礁カルデラのワールドだけ）を加工して作成
 - 海上保安庁「海域火山データベース」の海底地形図と「水路部研究報告」の等深線（明神礁カルデラと孀婦岩のワールドだけ。https://www1.kaiho.mlit.go.jp/kaiikiDB/kaiyo14-2.htm 、https://www1.kaiho.mlit.go.jp/kaiikiDB/kaiyo17-2.htm ）を加工して作成（出典: 海上保安庁ホームページ）
 - 国土地理院「地理院地図Vector（仮称）」提供実験の噴気口の記号（硫黄ブロックを置いたワールドだけ。https://github.com/gsi-cyberjapan/gsimaps-vector-experiment ）を加工して作成（出典: 国土地理院）
+- 黒曜石を置いた場所（姶良・神津島・姫島・隠岐の島後）は、鈴木達郎（1992、鹿児島大学）、明治大学黒耀石研究センター「資源環境と人類」の論文（神津島・隠岐の島後）、産総研「地質ニュース」521号（姫島）を参考にした。題名と URL は各ワールドの詳細ページに書いた
 
 元のデータ（標高タイル、水深データ、植生・藻場・地質の GIS データ）はこのリポジトリには含めていません。
