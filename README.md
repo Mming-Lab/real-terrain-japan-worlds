@@ -36,6 +36,12 @@
 |---|---|---|---|---|---|
 | 大島 1/2 | － | 気仙沼市 | 1/2・5.2×8.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kesennuma_oshima-20261224/kesennuma_oshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kesennuma_oshima-20261224/kesennuma_oshima_dry.mcworld) | [詳細](credits/kesennuma_oshima.md) |
 
+#### 山形県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 飛島 1/2 | － | 酒田市 | 1/2・4.2×5.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobishima-20261224/tobishima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobishima-20261224/tobishima_dry.mcworld) | [詳細](credits/tobishima.md) |
+
 ### 関東
 
 #### 東京都
