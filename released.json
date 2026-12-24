@@ -2194,5 +2194,23 @@
     "sha256": "766cbb0684a214bcb11d81aa3a4f88ff472f8546ab75642fa8d8155a546970eb"
    }
   ]
+ },
+ "teuri_yagishiri": {
+  "tag": "teuri_yagishiri-20261224",
+  "date": "2026-12-24",
+  "title": "天売島・焼尻島 1/2",
+  "scale_range": "1/2・13.0×5.9 km",
+  "assets": [
+   {
+    "name": "teuri_yagishiri.mcworld",
+    "size": 113120106,
+    "sha256": "c33227c1514e73f4a29134fc4df0731c7271008a37b8b97c8d37a1e70ba7d5c6"
+   },
+   {
+    "name": "teuri_yagishiri_dry.mcworld",
+    "size": 110203812,
+    "sha256": "10575e9e538135d844d0db30b2969583fc66ae2d3f8b8b589b835c8a21eddac0"
+   }
+  ]
  }
 }
