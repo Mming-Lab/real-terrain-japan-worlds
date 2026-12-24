@@ -1978,5 +1978,23 @@
     "sha256": "805d56ec4fb04581fc17e7eec588af679bef19d839c1e5e85433710e1d1b9a74"
    }
   ]
+ },
+ "kasaoka": {
+  "tag": "kasaoka-20261224",
+  "date": "2026-12-24",
+  "title": "笠岡諸島（白石島・北木島・真鍋島・六島）と佐柳島 1/2",
+  "scale_range": "1/2・14.0×16.8 km",
+  "assets": [
+   {
+    "name": "kasaoka.mcworld",
+    "size": 354688463,
+    "sha256": "1f50d301a5e275ee5f8bf0b7d728e06cf60fdf2d2900d6a1b630a765036838d6"
+   },
+   {
+    "name": "kasaoka_dry.mcworld",
+    "size": 349918980,
+    "sha256": "e5c006c7adb9992b51f44d5c503a9a83953d41a101d6b651eae1315513f01329"
+   }
+  ]
  }
 }

@@ -119,6 +119,12 @@
 | 隠岐の島前 1/2 | － | 海士町・西ノ島町・知夫村 | 1/2・19.6×17.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/dozen-20261224/dozen.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/dozen-20261224/dozen_dry.mcworld) | [詳細](credits/dozen.md) |
 | 大根島・江島 1/2 | － | 松江市 | 1/2・6.8×5.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/daikonjima-20261224/daikonjima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/daikonjima-20261224/daikonjima_dry.mcworld) | [詳細](credits/daikonjima.md) |
 
+#### 岡山県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 笠岡諸島と佐柳島 1/2 | － | 笠岡市・多度津町（香川県） | 1/2・14.0×16.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kasaoka-20261224/kasaoka.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kasaoka-20261224/kasaoka_dry.mcworld) | [詳細](credits/kasaoka.md) |
+
 #### 広島県
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
