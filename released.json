@@ -2284,5 +2284,23 @@
     "sha256": "82a936450307b93bb5e4513b95f3855f58033417f681d47ec9b7317ad1c2c94d"
    }
   ]
+ },
+ "shimanami": {
+  "tag": "shimanami-20261224",
+  "date": "2026-12-24",
+  "title": "しまなみ海道の島々 1/4",
+  "scale_range": "1/4・33.2×35.3 km",
+  "assets": [
+   {
+    "name": "shimanami.mcworld",
+    "size": 523570343,
+    "sha256": "d24a2f169998796cf5d895f39cbc1a743213df6c741ae616f289c31631208655"
+   },
+   {
+    "name": "shimanami_dry.mcworld",
+    "size": 518514562,
+    "sha256": "1d9525748e13ee87ef0c949f13848da8cf5abdb592687d3ab6840516b6b56041"
+   }
+  ]
  }
 }
