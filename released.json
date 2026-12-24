@@ -2322,20 +2322,20 @@
   ]
  },
  "shodoshima": {
-  "tag": "shodoshima-20261224",
+  "tag": "shodoshima-20261224b",
   "date": "2026-12-24",
   "title": "小豆島 1/4",
   "scale_range": "1/4・22.5×18.6 km",
   "assets": [
    {
     "name": "shodoshima.mcworld",
-    "size": 190748460,
-    "sha256": "cb619f9e5737f630d7af83fa607557b125317845c66518d0c2eb15633c6a7a50"
+    "size": 190843944,
+    "sha256": "7d59186e0d11266770843f52bdab55e74968acd2882cd4ae4bd3d68019ab05d2"
    },
    {
     "name": "shodoshima_dry.mcworld",
-    "size": 189212291,
-    "sha256": "d97daab8acddff048b37bb1e8d0c433ddc93cb060d9a5cd5cde669c8fb23e12c"
+    "size": 189307567,
+    "sha256": "50898834540e107e78f1d539b00f9313511d2aa619d9952410fabcaf500c99c4"
    }
   ]
  },
