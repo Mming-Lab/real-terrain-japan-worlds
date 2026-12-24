@@ -2950,5 +2950,23 @@
     "sha256": "ea94b06ca0d4e3e089a110d5da43a7b566fbd9bcd55d557a03e599909afe5627"
    }
   ]
+ },
+ "mangokuura": {
+  "tag": "mangokuura-20261224",
+  "date": "2026-12-24",
+  "title": "万石浦 1/2",
+  "scale_range": "1/2・10.0×8.0 km",
+  "assets": [
+   {
+    "name": "mangokuura.mcworld",
+    "size": 173550781,
+    "sha256": "536cabc7942f60bf2f4248c3109515354e731ef5e1c7f60bbb9ae88973eeb807"
+   },
+   {
+    "name": "mangokuura_dry.mcworld",
+    "size": 172860441,
+    "sha256": "dc0b59958d8c1fa13faae74211b7d2a2915408cbc27f5e838ce1f1ad9757c2ce"
+   }
+  ]
  }
 }
