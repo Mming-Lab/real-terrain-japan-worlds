@@ -224,6 +224,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
+| 対馬島 1/8 | － | 対馬市 | 1/8・32.5×71.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsushima-20261224/tsushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsushima-20261224/tsushima_dry.mcworld) | [詳細](credits/tsushima.md) |
 | 壱岐島と三島 1/2 | － | 壱岐市 | 1/2・17.4×18.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iki-20261224/iki.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iki-20261224/iki_dry.mcworld) | [詳細](credits/iki.md) |
 | 鷹島・福島・青島・向島 1/2 | － | 松浦市・唐津市（佐賀県） | 1/2・18.0×16.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takashima-20261223/takashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takashima-20261223/takashima_dry.mcworld) | [詳細](credits/takashima.md) |
 | 平戸島・生月島・度島・大島 1/4 | － | 平戸市 | 1/4・23.8×39.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hirado-20261224/hirado.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hirado-20261224/hirado_dry.mcworld) | [詳細](credits/hirado.md) |

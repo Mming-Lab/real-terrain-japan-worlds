@@ -2374,5 +2374,23 @@
     "sha256": "08f6ce6df2956ef54aef58d064928833d763f52f99aad5f09ac1080d5df0c013"
    }
   ]
+ },
+ "tsushima": {
+  "tag": "tsushima-20261224",
+  "date": "2026-12-24",
+  "title": "対馬島 1/8",
+  "scale_range": "1/8・32.5×71.4 km",
+  "assets": [
+   {
+    "name": "tsushima.mcworld",
+    "size": 242481836,
+    "sha256": "6797f08730c5964737c8509f8d586556670a3e07dcffacf44f21bef6f1a3cac4"
+   },
+   {
+    "name": "tsushima_dry.mcworld",
+    "size": 239447048,
+    "sha256": "c86e06b7fb33cfe582e2bb5a1ca51290eb038cda8a82fc10917d5875139086d1"
+   }
+  ]
  }
 }
