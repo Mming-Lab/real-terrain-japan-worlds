@@ -20,6 +20,12 @@
 | 阿多カルデラと開聞岳 1/4 | 鹿児島県 | 指宿市・鹿児島市・南九州市・垂水市・鹿屋市・錦江町・南大隅町 | 1/4・30.5×38.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ata-20261224/ata.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ata-20261224/ata_dry.mcworld) | [詳細](credits/ata.md) |
 | 鬼界カルデラと竹島と硫黄島 1/4 | 鹿児島県 | 三島村 | 1/4・29.3×27.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261222/kikai.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikai-20261222/kikai_dry.mcworld) | [詳細](credits/kikai.md) |
 
+## 湖
+
+| ワールド | 都道府県 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 屈斜路湖と摩周湖 1/4 | 北海道 | 弟子屈町・美幌町・津別町・大空町・小清水町・清里町・標茶町・中標津町 | 1/4・33.0×27.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kussharo-20261224/kussharo.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kussharo-20261224/kussharo_dry.mcworld) | [詳細](credits/kussharo.md) |
+
 ## 離島
 
 ### 北海道
