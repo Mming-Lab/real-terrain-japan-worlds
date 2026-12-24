@@ -2860,5 +2860,23 @@
     "sha256": "77124fb27cbc715d2712c4a1a1a006f2d1a5a1b74099d665b7f52f6cfa98b5ec"
    }
   ]
+ },
+ "izunuma": {
+  "tag": "izunuma-20261224",
+  "date": "2026-12-24",
+  "title": "伊豆沼・内沼 1/1",
+  "scale_range": "1/1・7.2×4.6 km",
+  "assets": [
+   {
+    "name": "izunuma.mcworld",
+    "size": 242229404,
+    "sha256": "63f2e22a424eff47bc071317a0f16949454e6b35de7c0690400ab953ac8e695f"
+   },
+   {
+    "name": "izunuma_dry.mcworld",
+    "size": 242145116,
+    "sha256": "baf016038a897eab5481dcbd2153a4387b14939933bf7f418266726eceff04cc"
+   }
+  ]
  }
 }
