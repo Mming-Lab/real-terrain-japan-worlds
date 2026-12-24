@@ -1834,5 +1834,23 @@
     "sha256": "083f4efbca75986f40a60ef5d7437b1be6cf877b789c16841c49b80616322237"
    }
   ]
+ },
+ "hirado": {
+  "tag": "hirado-20261224",
+  "date": "2026-12-24",
+  "title": "平戸島・生月島・度島・大島（平戸市） 1/4",
+  "scale_range": "1/4・23.8×39.9 km",
+  "assets": [
+   {
+    "name": "hirado.mcworld",
+    "size": 391591376,
+    "sha256": "9502a8773239dda6963efb2ce42753a7a0b4913a2edb8c2c11404e198ccae08c"
+   },
+   {
+    "name": "hirado_dry.mcworld",
+    "size": 386326938,
+    "sha256": "e7fd5412f360879926bf66f8833bd7cbba0cd9813d356faaafb531b01d31c3cf"
+   }
+  ]
  }
 }
