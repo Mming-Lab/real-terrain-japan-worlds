@@ -2410,5 +2410,23 @@
     "sha256": "39dde6bde91697ee01f2bda1bc2c469b8d9c9d50cd3aab656d4e4a513c7a0b5b"
    }
   ]
+ },
+ "yashirojima": {
+  "tag": "yashirojima-20261224",
+  "date": "2026-12-24",
+  "title": "屋代島（周防大島）・情島・浮島 1/4",
+  "scale_range": "1/4・29.6×16.8 km",
+  "assets": [
+   {
+    "name": "yashirojima.mcworld",
+    "size": 212648156,
+    "sha256": "e9c755fe74cd20dea55380ad923ac613d29d68848a64ab3e3a2a694f50dbfa89"
+   },
+   {
+    "name": "yashirojima_dry.mcworld",
+    "size": 210737011,
+    "sha256": "0c6e515a301954c97ad8fbfecb2e063e34b1aec401e20854b896bc9e36004d9b"
+   }
+  ]
  }
 }
