@@ -2662,5 +2662,23 @@
     "sha256": "155a8c397868619327c45c39b3920ab4a094524a537a7fe59e50d30ee3bd8aaf"
    }
   ]
+ },
+ "chuzenji": {
+  "tag": "chuzenji-20261224",
+  "date": "2026-12-24",
+  "title": "中禅寺湖と男体山 1/5",
+  "scale_range": "1/5・13.4×13.4 km",
+  "assets": [
+   {
+    "name": "chuzenji.mcworld",
+    "size": 68961740,
+    "sha256": "7d162940bf86b5d34e8ebff2e657652ce457f6d4db82a881e036234b69c1b367"
+   },
+   {
+    "name": "chuzenji_dry.mcworld",
+    "size": 68915223,
+    "sha256": "4bea26133880715d5635c5e17f218cd2d1d0fd6799b6543b18da679d879cf75e"
+   }
+  ]
  }
 }
