@@ -253,6 +253,7 @@
 |---|---|---|---|---|---|
 | 姫島 1/2 | － | 姫島村 | 1/2・8.5×4.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/himeshima_oita-20261224/himeshima_oita.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/himeshima_oita-20261224/himeshima_oita_dry.mcworld) | [詳細](credits/himeshima_oita.md) |
 | 保戸島・無垢島 1/2 | － | 津久見市 | 1/2・6.7×10.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsukumi-20261223/tsukumi.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsukumi-20261223/tsukumi_dry.mcworld) | [詳細](credits/tsukumi.md) |
+| 大入島・大島 1/2 | － | 佐伯市 | 1/2・18.3×9.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/saiki-20261224/saiki.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/saiki-20261224/saiki_dry.mcworld) | [詳細](credits/saiki.md) |
 | 深島・屋形島 1/2 | － | 佐伯市 | 1/2・4.4×8.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fukashima-20261223/fukashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fukashima-20261223/fukashima_dry.mcworld) | [詳細](credits/fukashima.md) |
 
 #### 宮崎県
