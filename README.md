@@ -24,7 +24,7 @@
 
 | ワールド | 都道府県 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 屈斜路湖と摩周湖 1/4 | 北海道 | 弟子屈町・美幌町・津別町・大空町・小清水町・清里町・標茶町・中標津町 | 1/4・33.0×27.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kussharo-20261224/kussharo.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kussharo-20261224/kussharo_dry.mcworld) | [詳細](credits/kussharo.md) |
+| 屈斜路湖と摩周湖 1/4 | 北海道 | 弟子屈町・美幌町・津別町・大空町・小清水町・清里町・標茶町・中標津町 | 1/4・33.0×27.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kussharo-20261224b/kussharo.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kussharo-20261224b/kussharo_dry.mcworld) | [詳細](credits/kussharo.md) |
 
 ## 離島
 
