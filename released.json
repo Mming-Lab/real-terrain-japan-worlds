@@ -1888,5 +1888,23 @@
     "sha256": "7bb17e2054bd3d187d597e6fbad9052589a4fb1ddcf8af930f277dc2f105a9b1"
    }
   ]
+ },
+ "ishigaki": {
+  "tag": "ishigaki-20261224",
+  "date": "2026-12-24",
+  "title": "石垣島・竹富島 1/4",
+  "scale_range": "1/4・29.4×35.5 km",
+  "assets": [
+   {
+    "name": "ishigaki.mcworld",
+    "size": 364806645,
+    "sha256": "e2caa13f7feb2200c6b4e88b53f0debb4d0cb4cb8c2f1edbb870d3764a9b540a"
+   },
+   {
+    "name": "ishigaki_dry.mcworld",
+    "size": 353203935,
+    "sha256": "dd39fc464d00ec5c2d1bce5b6001c6275880f9098bd242c5bac3a2c5726b9696"
+   }
+  ]
  }
 }
