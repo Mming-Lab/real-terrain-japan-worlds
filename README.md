@@ -30,6 +30,7 @@
 | 厚岸湖 1/2 | 北海道 | 厚岸町・浜中町 | 1/2・16.5×13.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/akkeshi-20261224/akkeshi.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/akkeshi-20261224/akkeshi_dry.mcworld) | [詳細](credits/akkeshi.md) |
 | 中禅寺湖と男体山 1/5 | 栃木県 | 日光市・鹿沼市 | 1/5・13.4×13.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chuzenji-20261224/chuzenji.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chuzenji-20261224/chuzenji_dry.mcworld) | [詳細](credits/chuzenji.md) |
 | 芦ノ湖と箱根カルデラ 1/4 | 神奈川県 | 箱根町・南足柄市・湯河原町・小田原市・御殿場市（静岡県）・裾野市（静岡県）・三島市（静岡県）・函南町（静岡県） | 1/4・13.6×15.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ashinoko-20261224/ashinoko.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ashinoko-20261224/ashinoko_dry.mcworld) | [詳細](credits/ashinoko.md) |
+| 富士五湖 1/5 | 山梨県 | 富士河口湖町・富士吉田市・鳴沢村・山中湖村・都留市・身延町・忍野村・甲府市・富士宮市（静岡県） | 1/5・32.0×14.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fujigoko-20261224/fujigoko.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fujigoko-20261224/fujigoko_dry.mcworld) | [詳細](credits/fujigoko.md) |
 
 ## 離島
 

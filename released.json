@@ -2698,5 +2698,23 @@
     "sha256": "2f3fa2bfe7cd97098cfd65f170fcca6be34c6bf35dbb37169f53ba599be54b60"
    }
   ]
+ },
+ "fujigoko": {
+  "tag": "fujigoko-20261224",
+  "date": "2026-12-24",
+  "title": "富士五湖 1/5",
+  "scale_range": "1/5・32.0×14.1 km",
+  "assets": [
+   {
+    "name": "fujigoko.mcworld",
+    "size": 150068550,
+    "sha256": "15dc595d23306adcfe955624b76d9a2b761ad753d09d66b7cc08da1f80b52873"
+   },
+   {
+    "name": "fujigoko_dry.mcworld",
+    "size": 150012921,
+    "sha256": "403821a97bf75347eecf85134dbf5c7b575b5b9be08bf8cd6c9c237026713f08"
+   }
+  ]
  }
 }
