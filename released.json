@@ -2482,5 +2482,23 @@
     "sha256": "83118c67a90fb04957a949870213911f249ea34fb3515912b279defce3611ba1"
    }
   ]
+ },
+ "gajajima": {
+  "tag": "gajajima-20261224",
+  "date": "2026-12-24",
+  "title": "臥蛇島 1/3",
+  "scale_range": "1/3・14.4×9.0 km",
+  "assets": [
+   {
+    "name": "gajajima.mcworld",
+    "size": 56920205,
+    "sha256": "92591db53b7070157bd3d9845f4a4a9a796a16900242c8997712b0cae2b76d34"
+   },
+   {
+    "name": "gajajima_dry.mcworld",
+    "size": 51621337,
+    "sha256": "a00b76bd5b35014785a710aaa48bc6940720fdc84b9a3e5d893455285ff58eaa"
+   }
+  ]
  }
 }

@@ -11,6 +11,6 @@
 - 産総研地質調査総合センター, 20万分の1日本シームレス地質図V2（地質図更新日: 2026年5月10日）, https://gbank.gsj.jp/seamless/ を加工して作成
 - 海上保安庁「海底地質構造図」（姶良カルデラ・鬼界カルデラ・明神礁カルデラのワールドだけ。https://www1.kaiho.mlit.go.jp/kaiikiDB/list-2.htm ）を加工して作成（出典: 海上保安庁ホームページ）
 - Ryan, W. B. F. et al. (2009) Global Multi-Resolution Topography (GMRT) synthesis data set, doi:10.1029/2008GC002332（データ doi:10.1594/IEDA.100001、https://www.gmrt.org 、CC BY 4.0。明神礁カルデラのワールドだけ）を加工して作成
-- 海上保安庁「海域火山データベース」の海底地形図と「水路部研究報告」の等深線（明神礁カルデラのワールドだけ。https://www1.kaiho.mlit.go.jp/kaiikiDB/kaiyo14-2.htm ）を加工して作成（出典: 海上保安庁ホームページ）
+- 海上保安庁「海域火山データベース」の海底地形図と「水路部研究報告」の等深線（明神礁カルデラと孀婦岩のワールドだけ。https://www1.kaiho.mlit.go.jp/kaiikiDB/kaiyo14-2.htm 、https://www1.kaiho.mlit.go.jp/kaiikiDB/kaiyo17-2.htm ）を加工して作成（出典: 海上保安庁ホームページ）
 
 元のデータ（標高タイル、水深データ、植生・藻場・地質の GIS データ）はこのリポジトリには含めていません。
