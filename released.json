@@ -2268,20 +2268,20 @@
   ]
  },
  "tarama": {
-  "tag": "tarama-20261224",
+  "tag": "tarama-20261224b",
   "date": "2026-12-24",
   "title": "多良間島・水納島 1/2",
   "scale_range": "1/2・7.8×16.7 km",
   "assets": [
    {
     "name": "tarama.mcworld",
-    "size": 190558620,
-    "sha256": "c4ecd808662a0ff9ec50f181b47114f32279478067edda84a1b65db108115a5c"
+    "size": 200503437,
+    "sha256": "06ae98391f477c953cfdd553c26cc5b627eb615938a4bda3882fb77ca27546aa"
    },
    {
     "name": "tarama_dry.mcworld",
-    "size": 187276825,
-    "sha256": "82a936450307b93bb5e4513b95f3855f58033417f681d47ec9b7317ad1c2c94d"
+    "size": 195288497,
+    "sha256": "a529a904f61b6bb1281f7505f0ebcaa06c1dea3fe4f4d4cd7f45e351382d3fc2"
    }
   ]
  },
