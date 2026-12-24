@@ -162,20 +162,20 @@
   ]
  },
  "chichijima": {
-  "tag": "chichijima-20261223",
-  "date": "2026-12-23",
+  "tag": "chichijima-20261224",
+  "date": "2026-12-24",
   "title": "父島・兄島・弟島 1/2",
   "scale_range": "1/2・11.2×20.8 km",
   "assets": [
    {
     "name": "chichijima.mcworld",
-    "size": 301585640,
-    "sha256": "3c97ebed3d8ca247856e1036b6b0f09a8de980029233dd32a502be95e5355299"
+    "size": 321698921,
+    "sha256": "bec6a0cda7c37268b292e7248ec1831cc75a09f50e15dc9baed06efa58012441"
    },
    {
     "name": "chichijima_dry.mcworld",
-    "size": 288671411,
-    "sha256": "03909bd02bdb56f88f87d445ad1953a0f6f9689f053c7cb07cfa94a57fb4119b"
+    "size": 303541882,
+    "sha256": "30061dcdab36dc3385cac5e011140e351f98917dcc8d752b8301e5dfcb2677ac"
    }
   ]
  },
