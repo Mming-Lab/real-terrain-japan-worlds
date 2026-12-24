@@ -2824,5 +2824,23 @@
     "sha256": "e232629a11419709a6dfbb06048a91dffb9739fe0110de9873a726cf8b3da830"
    }
   ]
+ },
+ "amanohashidate": {
+  "tag": "amanohashidate-20261224",
+  "date": "2026-12-24",
+  "title": "天橋立と阿蘇海 1/2",
+  "scale_range": "1/2・10.0×8.5 km",
+  "assets": [
+   {
+    "name": "amanohashidate.mcworld",
+    "size": 129086551,
+    "sha256": "dc001f44bf40f8840419132a7994996f05333e2c50a2bf02d4967e615d964a5d"
+   },
+   {
+    "name": "amanohashidate_dry.mcworld",
+    "size": 128472032,
+    "sha256": "3a4381e85b30cc9887986c33f41f67e9ad8907e9f5ee8c5de569bdcd2822fda9"
+   }
+  ]
  }
 }

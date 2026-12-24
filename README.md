@@ -37,6 +37,7 @@
 | 富士五湖 1/5 | 山梨県 | 富士河口湖町・富士吉田市・鳴沢村・山中湖村・都留市・身延町・忍野村・甲府市・富士宮市（静岡県） | 1/5・32.0×14.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fujigoko-20261224/fujigoko.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fujigoko-20261224/fujigoko_dry.mcworld) | [詳細](credits/fujigoko.md) |
 | 諏訪湖 1/3 | 長野県 | 諏訪市・岡谷市・下諏訪町・茅野市・塩尻市・辰野町 | 1/3・14.4×14.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/suwako-20261224/suwako.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/suwako-20261224/suwako_dry.mcworld) | [詳細](credits/suwako.md) |
 | 野尻湖 1/3 | 長野県 | 信濃町・飯綱町・妙高市（新潟県） | 1/3・11.5×11.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nojiriko-20261224/nojiriko.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nojiriko-20261224/nojiriko_dry.mcworld) | [詳細](credits/nojiriko.md) |
+| 天橋立と阿蘇海 1/2 | 京都府 | 宮津市・与謝野町・京丹後市 | 1/2・10.0×8.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/amanohashidate-20261224/amanohashidate.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/amanohashidate-20261224/amanohashidate_dry.mcworld) | [詳細](credits/amanohashidate.md) |
 
 ## 離島
 
