@@ -303,7 +303,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 長島周辺 1/4 | － | 長島町・出水市 | 1/4・19.8×27.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nagashima-20261222/nagashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nagashima-20261222/nagashima_dry.mcworld) | [詳細](credits/nagashima.md) |
+| 長島周辺 1/4 | － | 長島町・出水市 | 1/4・19.8×27.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nagashima-20261224/nagashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nagashima-20261224/nagashima_dry.mcworld) | [詳細](credits/nagashima.md) |
 | 甑島列島 1/4 | － | 薩摩川内市 | 1/4・30.0×33.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/koshiki-20261224/koshiki.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/koshiki-20261224/koshiki_dry.mcworld) | [詳細](credits/koshiki.md) |
 | 枇榔島 1/1 | － | 志布志市 | 1/1・3.0×3.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/birojima-20261224/birojima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/birojima-20261224/birojima_dry.mcworld) | [詳細](credits/birojima.md) |
 | 種子島と馬毛島 1/4 | － | 西之表市・中種子町・南種子町 | 1/4・27.6×59.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tanegashima-20261222/tanegashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tanegashima-20261222/tanegashima_dry.mcworld) | [詳細](credits/tanegashima.md) |
