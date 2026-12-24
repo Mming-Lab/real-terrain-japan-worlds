@@ -1044,20 +1044,20 @@
   ]
  },
  "shimoshima": {
-  "tag": "shimoshima-20261223",
-  "date": "2026-12-23",
+  "tag": "shimoshima-20261224",
+  "date": "2026-12-24",
   "title": "天草下島 1/4",
   "scale_range": "1/4・27.3×46.3 km",
   "assets": [
    {
     "name": "shimoshima.mcworld",
-    "size": 629304157,
-    "sha256": "0b7eef617aedfec7b67fcfd787ca36fefdc227d173ec6d2ef5aaf3e0e68da8d7"
+    "size": 631868744,
+    "sha256": "c0f26021d6f416a8144d07208e2a063cdf95f4c29998316a2f0433f88d510bc3"
    },
    {
     "name": "shimoshima_dry.mcworld",
-    "size": 623420728,
-    "sha256": "9ecc3ffefe7645dde1ef5097999aca496f5c3c754f719c2569ae709e8870d9d0"
+    "size": 625974945,
+    "sha256": "f1173c0cda321986e5c875e98eb4ada802ed662f1030e2c3209ba91b82b80014"
    }
   ]
  },
