@@ -252,20 +252,20 @@
   ]
  },
  "takeshima": {
-  "tag": "takeshima-20261222",
-  "date": "2026-12-22",
+  "tag": "takeshima-20261224",
+  "date": "2026-12-24",
   "title": "竹島（三島村） 1/2",
   "scale_range": "1/2・10.0×7.0 km",
   "assets": [
    {
     "name": "takeshima.mcworld",
-    "size": 57840286,
-    "sha256": "989edf9ad5a98160f01e93a5fb68cc7f0017744f810739a5c03cec9d3d15c941"
+    "size": 58311432,
+    "sha256": "3088783307942b5b41134087cfe04701118caec9be5bd02c084e843e9f2b455b"
    },
    {
     "name": "takeshima_dry.mcworld",
-    "size": 52287488,
-    "sha256": "f2f023104c385c676ae39ecdd5872bb1090b23c573bb44eb7bf17090df19e7a6"
+    "size": 52633047,
+    "sha256": "59558ffb5fe767e084bbe230b539528e2652ae482d94a773caea7f089c41c150"
    }
   ]
  },
