@@ -100,6 +100,12 @@
 
 ### 近畿
 
+#### 三重県
+
+| ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
+|---|---|---|---|---|---|
+| 答志島・菅島・神島 1/2 | － | 鳥羽市 | 1/2・16.2×11.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/toba-20261224/toba.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/toba-20261224/toba_dry.mcworld) | [詳細](credits/toba.md) |
+
 #### 兵庫県
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |

@@ -2338,5 +2338,23 @@
     "sha256": "d97daab8acddff048b37bb1e8d0c433ddc93cb060d9a5cd5cde669c8fb23e12c"
    }
   ]
+ },
+ "toba": {
+  "tag": "toba-20261224",
+  "date": "2026-12-24",
+  "title": "答志島・菅島・神島 1/2",
+  "scale_range": "1/2・16.2×11.5 km",
+  "assets": [
+   {
+    "name": "toba.mcworld",
+    "size": 280631661,
+    "sha256": "ff73be07e3709cbc9307d56c279bad09386b2325aee0538eb4b7d8bc6934c9c5"
+   },
+   {
+    "name": "toba_dry.mcworld",
+    "size": 274232020,
+    "sha256": "e959b0c92eadfce843a65b4d8fe62a55af4c0fff3a8e6e58c86f6437088749a6"
+   }
+  ]
  }
 }
