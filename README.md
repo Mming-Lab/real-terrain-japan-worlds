@@ -62,7 +62,7 @@
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
 | 天売島・焼尻島 1/2 | － | 羽幌町 | 1/2・13.0×5.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/teuri_yagishiri-20261224/teuri_yagishiri.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/teuri_yagishiri-20261224/teuri_yagishiri_dry.mcworld) | [詳細](credits/teuri_yagishiri.md) |
-| 奥尻島 1/4 | － | 奥尻町 | 1/4・14.2×23.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/okushiri-20261224/okushiri.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/okushiri-20261224/okushiri_dry.mcworld) | [詳細](credits/okushiri.md) |
+| 奥尻島 1/4 | － | 奥尻町 | 1/4・14.2×23.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/okushiri-20261224b/okushiri.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/okushiri-20261224b/okushiri_dry.mcworld) | [詳細](credits/okushiri.md) |
 | 礼文島 1/2 | － | 礼文町 | 1/2・10.1×23.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/rebun-20261224/rebun.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/rebun-20261224/rebun_dry.mcworld) | [詳細](credits/rebun.md) |
 | 利尻島 1/6 | － | 利尻町・利尻富士町 | 1/6・18.0×20.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/rishiri-20261224/rishiri.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/rishiri-20261224/rishiri_dry.mcworld) | [詳細](credits/rishiri.md) |
 

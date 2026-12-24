@@ -2160,15 +2160,15 @@
   ]
  },
  "okushiri": {
-  "tag": "okushiri-20261224",
+  "tag": "okushiri-20261224b",
   "date": "2026-12-24",
   "title": "奥尻島 1/4",
   "scale_range": "1/4・14.2×23.7 km",
   "assets": [
    {
     "name": "okushiri.mcworld",
-    "size": 179112586,
-    "sha256": "62a79839b0d85873e4c65dcaf52f55abed839a0174e2bae89d90da623bd23d2d"
+    "size": 179249313,
+    "sha256": "813a1c8a5cfe75e931d77ddca6c652e9058ccb0cf42bd7fca8a553e8dae63eaf"
    },
    {
     "name": "okushiri_dry.mcworld",
