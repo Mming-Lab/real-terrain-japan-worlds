@@ -2574,20 +2574,20 @@
   ]
  },
  "ata": {
-  "tag": "ata-20261224",
+  "tag": "ata-20261224b",
   "date": "2026-12-24",
   "title": "阿多カルデラと開聞岳 1/4",
   "scale_range": "1/4・30.5×38.4 km",
   "assets": [
    {
     "name": "ata.mcworld",
-    "size": 421814141,
-    "sha256": "45e5e06c4dfd2f8a1aff2019fee77ddfc6ea35c9c19754523c6f5a6fbd792f40"
+    "size": 422240863,
+    "sha256": "447f7b18fbcff0a9e8e7b3a2588d09f73616379c982ab08031c36eb05b878859"
    },
    {
     "name": "ata_dry.mcworld",
-    "size": 414425327,
-    "sha256": "2bff3b2d72b8deaf0aa9ab909629fe60ce737a472e1403dd2bed8e8e00e8b724"
+    "size": 414851988,
+    "sha256": "6c4101b040a6f3869f735b722f3e5fa4166d8b11ac81dab6483740a4a22a03ff"
    }
   ]
  },
