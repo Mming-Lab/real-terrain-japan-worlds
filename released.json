@@ -2356,5 +2356,23 @@
     "sha256": "e959b0c92eadfce843a65b4d8fe62a55af4c0fff3a8e6e58c86f6437088749a6"
    }
   ]
+ },
+ "yagaji": {
+  "tag": "yagaji-20261224",
+  "date": "2026-12-24",
+  "title": "屋我地島・古宇利島 1/2",
+  "scale_range": "1/2・6.1×9.5 km",
+  "assets": [
+   {
+    "name": "yagaji.mcworld",
+    "size": 95117932,
+    "sha256": "170cab08c9f6dfc8f49b9ceac35c159f77bc4ba1b8088bf98c1e8b22defef9cc"
+   },
+   {
+    "name": "yagaji_dry.mcworld",
+    "size": 93984242,
+    "sha256": "08f6ce6df2956ef54aef58d064928833d763f52f99aad5f09ac1080d5df0c013"
+   }
+  ]
  }
 }
