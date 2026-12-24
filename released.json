@@ -180,20 +180,20 @@
   ]
  },
  "hahajima": {
-  "tag": "hahajima-20261223",
-  "date": "2026-12-23",
+  "tag": "hahajima-20261224",
+  "date": "2026-12-24",
   "title": "母島・向島・姉島・妹島・姪島 1/2",
   "scale_range": "1/2・13.8×21.6 km",
   "assets": [
    {
     "name": "hahajima.mcworld",
-    "size": 309014696,
-    "sha256": "0c73fcfa5f7893f7c0353fe14a28896845a461791c58cbfe1c26e9209be109c3"
+    "size": 320728908,
+    "sha256": "baa97974c96c4154ddd8c669e88adf9e18adb80289cd3a88e7de2e12b8566d53"
    },
    {
     "name": "hahajima_dry.mcworld",
-    "size": 288379032,
-    "sha256": "124d45c7ddf813ad2e74537ba921952e01d2b3dba3ddb05a8da159d7d06aaf24"
+    "size": 299892311,
+    "sha256": "542d08b348fffbbcec0a4cad1bf8ff9b2bab28789ec0f0edbe08066ac9ccdc40"
    }
   ]
  },
