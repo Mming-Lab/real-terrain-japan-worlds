@@ -270,20 +270,20 @@
   ]
  },
  "satsumaiojima": {
-  "tag": "satsumaiojima-20261222",
-  "date": "2026-12-22",
+  "tag": "satsumaiojima-20261224",
+  "date": "2026-12-24",
   "title": "硫黄島（三島村） 1/4",
   "scale_range": "1/4・11.3×8.8 km",
   "assets": [
    {
     "name": "satsumaiojima.mcworld",
-    "size": 33715163,
-    "sha256": "a07e07ed3ef8a8f4b87c107bf0e70b8793460e8ed2f0e07680ae3cfac26123f8"
+    "size": 33691650,
+    "sha256": "3e54f795fdfb270c6215d6e261504b58f820a6489d32f2d683bc06f1f700e1a4"
    },
    {
     "name": "satsumaiojima_dry.mcworld",
-    "size": 32560776,
-    "sha256": "ab187cb78f98fd521fd8efd0657161bfd4e67d4646d7fc29e2e5ea9f0e354c80"
+    "size": 32560406,
+    "sha256": "8ac730ea75c1984d9939ee4b5298f436936807f3af6f99697bdb06ce6f8e4443"
    }
   ]
  },
