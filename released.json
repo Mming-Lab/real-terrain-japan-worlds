@@ -342,20 +342,20 @@
   ]
  },
  "suwanosejima": {
-  "tag": "suwanosejima-20261222",
-  "date": "2026-12-22",
+  "tag": "suwanosejima-20261224",
+  "date": "2026-12-24",
   "title": "諏訪之瀬島 1/4",
   "scale_range": "1/4・11.0×13.4 km",
   "assets": [
    {
     "name": "suwanosejima.mcworld",
-    "size": 47098738,
-    "sha256": "7cc22247dd555d47fa54f506c5f2cc60b85767b642e5d8b5556a7d228bc1d2c9"
+    "size": 47216337,
+    "sha256": "9d20cd95a1b2a94c220cab0b386a1aff450fb5b4b111696f182734a8c12b04cd"
    },
    {
     "name": "suwanosejima_dry.mcworld",
-    "size": 45104327,
-    "sha256": "e8116d623efbe65480d6ac0907e6ab7678f54d9fb7ec1d2c532488d75d369e70"
+    "size": 45248225,
+    "sha256": "8d084c005b9b0806652dbfede2f4e715fae8ab1cfd67b85a4690f4153ff6ce9a"
    }
   ]
  },
