@@ -2050,5 +2050,23 @@
     "sha256": "3f0fd3d405e199d9aa6e8b6089178cc036dbc6044c3dd813d04e4885a7506e62"
    }
   ]
+ },
+ "miyajima": {
+  "tag": "miyajima-20261224",
+  "date": "2026-12-24",
+  "title": "厳島 1/2",
+  "scale_range": "1/2・10.0×10.9 km",
+  "assets": [
+   {
+    "name": "miyajima.mcworld",
+    "size": 167608915,
+    "sha256": "01efc3e98691fe9430a7d19ae371bbda02f79c08f790044ba4807b7cadc4cf1f"
+   },
+   {
+    "name": "miyajima_dry.mcworld",
+    "size": 166209409,
+    "sha256": "1604e84eab139cc4eab02f2ca841222630b130bde5bc30c56923d523be878d44"
+   }
+  ]
  }
 }
