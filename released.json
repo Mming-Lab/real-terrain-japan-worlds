@@ -2248,5 +2248,23 @@
     "sha256": "51a25b5037effae41755fe1e2a57bc8ab2d35399bfa9d8d59230fe7347894ea6"
    }
   ]
+ },
+ "notojima": {
+  "tag": "notojima-20261224",
+  "date": "2026-12-24",
+  "title": "能登島 1/2",
+  "scale_range": "1/2・15.7×10.5 km",
+  "assets": [
+   {
+    "name": "notojima.mcworld",
+    "size": 281639157,
+    "sha256": "885a81e6c04f6c08c2c92b8ceeaab98dcd900ca7624437ddc62f8dde1866c640"
+   },
+   {
+    "name": "notojima_dry.mcworld",
+    "size": 275146359,
+    "sha256": "f5be353ce6dc03561e66638451d9887fad88e25ab5d5db80404130a2fa0d52ce"
+   }
+  ]
  }
 }

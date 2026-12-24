@@ -83,6 +83,7 @@
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
 | 舳倉島 1/2 | － | 輪島市 | 1/2・3.1×3.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hegurajima-20261224/hegurajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hegurajima-20261224/hegurajima_dry.mcworld) | [詳細](credits/hegurajima.md) |
+| 能登島 1/2 | － | 七尾市 | 1/2・15.7×10.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/notojima-20261224/notojima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/notojima-20261224/notojima_dry.mcworld) | [詳細](credits/notojima.md) |
 
 #### 静岡県
 
