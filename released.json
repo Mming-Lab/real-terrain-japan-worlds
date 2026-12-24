@@ -2700,20 +2700,20 @@
   ]
  },
  "fujigoko": {
-  "tag": "fujigoko-20261224",
+  "tag": "fujigoko-20261224b",
   "date": "2026-12-24",
   "title": "富士五湖 1/5",
   "scale_range": "1/5・32.0×14.1 km",
   "assets": [
    {
     "name": "fujigoko.mcworld",
-    "size": 150068550,
-    "sha256": "15dc595d23306adcfe955624b76d9a2b761ad753d09d66b7cc08da1f80b52873"
+    "size": 150088699,
+    "sha256": "c90eee2b41031ff7d3946e128ab5c4414341de12323fbd59c795408b59b25a4e"
    },
    {
     "name": "fujigoko_dry.mcworld",
-    "size": 150012921,
-    "sha256": "403821a97bf75347eecf85134dbf5c7b575b5b9be08bf8cd6c9c237026713f08"
+    "size": 150032827,
+    "sha256": "d9b8eab6bfe736228f7cfa9251d81bebb958a52dc9d79b39ed42e44eee763a6c"
    }
   ]
  },
