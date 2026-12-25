@@ -3094,5 +3094,23 @@
     "sha256": "5c546e27c7982ecfe051caca8fe4026512224c51ddd0753fe8a890c8dc44addc"
    }
   ]
+ },
+ "ikedako": {
+  "tag": "ikedako-20261225",
+  "date": "2026-12-25",
+  "title": "池田湖と鰻池 1/2",
+  "scale_range": "1/2・9.9×7.7 km",
+  "assets": [
+   {
+    "name": "ikedako.mcworld",
+    "size": 195876813,
+    "sha256": "88d0f6508f5f757e1db04b81f37ee331cd5b40206fa2f8ff6628f3d014c7273f"
+   },
+   {
+    "name": "ikedako_dry.mcworld",
+    "size": 195184247,
+    "sha256": "c0d79818bdaafa4d82ea0707c6b2a9f3cf6a09838082853f47f2cbbb124cd24b"
+   }
+  ]
  }
 }
