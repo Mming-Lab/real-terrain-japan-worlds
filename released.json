@@ -54,20 +54,20 @@
   ]
  },
  "shikinejima": {
-  "tag": "shikinejima-20261222",
-  "date": "2026-12-22",
+  "tag": "shikinejima-20261230",
+  "date": "2026-12-30",
   "title": "式根島 1/2",
   "scale_range": "1/2・5.6×5.0 km",
   "assets": [
    {
     "name": "shikinejima.mcworld",
-    "size": 40430266,
-    "sha256": "e4598f6384fd0c6c5a111a3187885b0183179423880d58b294500dfe979eb493"
+    "size": 40447221,
+    "sha256": "c3651779aa76aac18e320f861e7786d8b3efc681045e78aa868304dbb9685bc4"
    },
    {
     "name": "shikinejima_dry.mcworld",
-    "size": 39480588,
-    "sha256": "3ad61b16c3668a8c913ec4925aca41521d21c1d8ca1a8651fc24367dba27f48d"
+    "size": 39755921,
+    "sha256": "174ce3b4684a1fbad520b33424ee1cf712dfec4033b01d5c93fd824da745c628"
    }
   ]
  },
