@@ -306,20 +306,20 @@
   ]
  },
  "kuchinoshima": {
-  "tag": "kuchinoshima-20261224",
-  "date": "2026-12-24",
+  "tag": "kuchinoshima-20261230",
+  "date": "2026-12-30",
   "title": "口之島 1/2",
   "scale_range": "1/2・9.5×11.2 km",
   "assets": [
    {
     "name": "kuchinoshima.mcworld",
-    "size": 53359621,
-    "sha256": "bb051fcf025f247d1cc6c13d73e40626dd7f2aaa703b79fdeb984a0931d1bfb2"
+    "size": 52662327,
+    "sha256": "fb36e931458bdebed68242356815d3b4ae605dd8b4ddcb1b1a8d5b83fa18be4f"
    },
    {
     "name": "kuchinoshima_dry.mcworld",
-    "size": 49862197,
-    "sha256": "ea0716585866c362dd0eeebb9595b63dcd035dce719b90682f0ae9c4b671a03e"
+    "size": 49349680,
+    "sha256": "c82490d7681f57735da30f2da9964f5cdc64fcaf74eff2deaef443610098a65c"
    }
   ]
  },
