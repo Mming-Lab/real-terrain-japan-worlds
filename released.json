@@ -1764,20 +1764,20 @@
   ]
  },
  "hagi": {
-  "tag": "hagi-20261224",
-  "date": "2026-12-24",
+  "tag": "hagi-20261230",
+  "date": "2026-12-30",
   "title": "相島・大島（萩市） 1/2",
   "scale_range": "1/2・19.5×8.6 km",
   "assets": [
    {
     "name": "hagi.mcworld",
-    "size": 244686333,
-    "sha256": "485444a592ac9d2baad97ee1a6002b1c224f28dcb613cfbf1d9c6fe38ba3d35c"
+    "size": 245753062,
+    "sha256": "f06880d5870a9b80346cf0936d74277b2b5c06195250c4a29c3075e924ac6d44"
    },
    {
     "name": "hagi_dry.mcworld",
-    "size": 238190419,
-    "sha256": "e2ef95e4dc88e291c4c514d07eaa1e14c11e927c9e0e401f861c2a98f49944c1"
+    "size": 239230812,
+    "sha256": "7d4199834124ce8c33bb7dee15c2456bf268cb4b183db07f4e81580ac213a196"
    }
   ]
  },
