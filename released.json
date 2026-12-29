@@ -828,20 +828,20 @@
   ]
  },
  "tobasejima": {
-  "tag": "tobasejima-20261222",
-  "date": "2026-12-22",
+  "tag": "tobasejima-20261230",
+  "date": "2026-12-30",
   "title": "戸馳島 1/2",
   "scale_range": "1/2・5.6×5.8 km",
   "assets": [
    {
     "name": "tobasejima.mcworld",
-    "size": 56296911,
-    "sha256": "b04a1a61b6e1f5478c7d36c56f2a705bc5cff985e38f987dfb1a40478886153b"
+    "size": 56610549,
+    "sha256": "0f2af8df172e8f1aa1cd477547ed91d97df19e4b0318cca90b57a1934d7e9e07"
    },
    {
     "name": "tobasejima_dry.mcworld",
-    "size": 56026440,
-    "sha256": "5088db42f6b221e9a58047c4811e4956d5c574a3629b7226c0a9849930f6613b"
+    "size": 56331180,
+    "sha256": "a431f45b672f6f04189181e7031f6adeda41953cfc70e9b6acd12c11b71531a0"
    }
   ]
  },
