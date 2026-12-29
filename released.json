@@ -1098,20 +1098,20 @@
   ]
  },
  "gogoshima": {
-  "tag": "gogoshima-20261223",
-  "date": "2026-12-23",
+  "tag": "gogoshima-20261230",
+  "date": "2026-12-30",
   "title": "興居島・釣島 1/2",
   "scale_range": "1/2・8.1×8.4 km",
   "assets": [
    {
     "name": "gogoshima.mcworld",
-    "size": 99779341,
-    "sha256": "3ebddcb588b4a118c07f433a32fd1deae61ce2e13da28211f641315d459d59d0"
+    "size": 100111706,
+    "sha256": "ffad9babf658c7db06e4cb76be308110cd89199a0473d8eac887c65063c9574a"
    },
    {
     "name": "gogoshima_dry.mcworld",
-    "size": 97471686,
-    "sha256": "51dc0b30b1453729862261558692430a89c493ec9982a2be8d0f8b2e946b1d0b"
+    "size": 97801050,
+    "sha256": "cebd0c3af8fb275b046ac05aa76d0855f726c43dd836027f1bf94f5692bcac54"
    }
   ]
  },
