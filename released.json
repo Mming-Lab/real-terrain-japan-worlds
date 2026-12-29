@@ -720,20 +720,20 @@
   ]
  },
  "ushima": {
-  "tag": "ushima-20261222",
-  "date": "2026-12-22",
+  "tag": "ushima-20261230",
+  "date": "2026-12-30",
   "title": "牛島 1/2",
   "scale_range": "1/2・4.5×4.2 km",
   "assets": [
    {
     "name": "ushima.mcworld",
-    "size": 27878970,
-    "sha256": "252c1276b4131397d6f6af351fbf3e44692d3bc54130c7acf9978c2b9968e2af"
+    "size": 28080696,
+    "sha256": "50845e67db3c318098bec7ca11d9154467c18de3932006bd4a197e91f039c476"
    },
    {
     "name": "ushima_dry.mcworld",
-    "size": 27379158,
-    "sha256": "ffa3f3d7f1175b3bc6fbcb390418243e664f6c733de29ac3a95d7b081f3e0a7d"
+    "size": 27581280,
+    "sha256": "b69d3bc0db1070eaf90989846befb9e221d70819f440c8d021c49c8c6d081487"
    }
   ]
  },
