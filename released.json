@@ -432,20 +432,20 @@
   ]
  },
  "nagashima": {
-  "tag": "nagashima-20261224",
-  "date": "2026-12-24",
+  "tag": "nagashima-20261230",
+  "date": "2026-12-30",
   "title": "長島周辺 1/4",
   "scale_range": "1/4・19.8×27.6 km",
   "assets": [
    {
     "name": "nagashima.mcworld",
-    "size": 246234208,
-    "sha256": "73e7d8a4d9b37ddc70b18f21f11fee2577fe27a7b2ea86a3c0059b4978e6b171"
+    "size": 247196087,
+    "sha256": "42a7efbd551e9e3d1c4d1cec2c27741b512053f7b78445054bf9bec8a1355ce3"
    },
    {
     "name": "nagashima_dry.mcworld",
-    "size": 243577180,
-    "sha256": "a965e13ef18a04bea176184b8d979a86a4255dd39bec94aca2ee648e417b9783"
+    "size": 244531050,
+    "sha256": "191374dde880ad7f679f3140662233213c5931d613d23568fff6568fb001cc00"
    }
   ]
  },
