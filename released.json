@@ -2610,20 +2610,20 @@
   ]
  },
  "ashinoko": {
-  "tag": "ashinoko-20261224b",
-  "date": "2026-12-24",
+  "tag": "ashinoko-20261229",
+  "date": "2026-12-29",
   "title": "芦ノ湖と箱根カルデラ 1/4",
   "scale_range": "1/4・13.6×15.4 km",
   "assets": [
    {
     "name": "ashinoko.mcworld",
-    "size": 133773768,
-    "sha256": "6eb09b1ab53e6ca9eb93714ce319f683feec3a0bff25a8246f778e2d1f2ca5c5"
+    "size": 135390054,
+    "sha256": "d6d41327f6e5496dba8f793c35649b0eb6abae7ff346b17618c60a7447ce459e"
    },
    {
     "name": "ashinoko_dry.mcworld",
-    "size": 133728993,
-    "sha256": "87928fc725cd0af71eb4b6b9c425b69db0a387eaa7423bfc9c13b26b316efca3"
+    "size": 135350266,
+    "sha256": "ccc725fb27269d35ecc15ab06512ed932b32fbb006fdcf34977c7892c6b81abe"
    }
   ]
  },
