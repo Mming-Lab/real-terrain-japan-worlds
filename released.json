@@ -990,20 +990,20 @@
   ]
  },
  "hiburijima": {
-  "tag": "hiburijima-20261223",
-  "date": "2026-12-23",
+  "tag": "hiburijima-20261230",
+  "date": "2026-12-30",
   "title": "日振島・戸島・嘉島・竹ケ島 1/2",
   "scale_range": "1/2・16.8×16.4 km",
   "assets": [
    {
     "name": "hiburijima.mcworld",
-    "size": 346081060,
-    "sha256": "aff4a606aae6835b889b8ffc3f2eed4c103978777f5cb273f6e6e61752bad721"
+    "size": 347231393,
+    "sha256": "f9df7f1c09a0e2b40e711673b19ac34f5fe9757e144f91e2056acef510d7eaaf"
    },
    {
     "name": "hiburijima_dry.mcworld",
-    "size": 332242009,
-    "sha256": "69be448bd014ecea072c1bb48986df56dc3f609d2751bf03d85b80764d4eef5f"
+    "size": 333408705,
+    "sha256": "f756abee00846e3b28d6602281c372f6d5db4b6066c9012bb4d0c44050e8229f"
    }
   ]
  },
