@@ -450,20 +450,20 @@
   ]
  },
  "koshiki": {
-  "tag": "koshiki-20261224",
-  "date": "2026-12-24",
+  "tag": "koshiki-20261230",
+  "date": "2026-12-30",
   "title": "甑島列島 1/4",
   "scale_range": "1/4・30.0×33.2 km",
   "assets": [
    {
     "name": "koshiki.mcworld",
-    "size": 278997839,
-    "sha256": "1ae1fb7410a0a392c29875480b077eba19571ceb1213b2d9085f41b8d0a3d27f"
+    "size": 279166193,
+    "sha256": "35e600d969eb86e23a9102c23cde4d2a2b62561c47ef1d10c098c846dd52bada"
    },
    {
     "name": "koshiki_dry.mcworld",
-    "size": 263299645,
-    "sha256": "b1a82623411705bbb36b1173edc4317ce1e44c5428e5e35a680889516d1040d4"
+    "size": 263479548,
+    "sha256": "d8528a44f97344bb440d6fd799678103bf32828c9ced4acc21e155c81b89815a"
    }
   ]
  },
