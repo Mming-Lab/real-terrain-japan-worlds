@@ -173,7 +173,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 笠岡諸島と佐柳島 1/2 | － | 笠岡市・多度津町（香川県） | 1/2・14.0×16.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kasaoka-20261224/kasaoka.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kasaoka-20261224/kasaoka_dry.mcworld) | [詳細](credits/kasaoka.md) |
+| 笠岡諸島と佐柳島 1/2 | － | 笠岡市・多度津町（香川県） | 1/2・14.0×16.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kasaoka-20261230/kasaoka.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kasaoka-20261230/kasaoka_dry.mcworld) | [詳細](credits/kasaoka.md) |
 
 #### 広島県
 
