@@ -2970,20 +2970,20 @@
   ]
  },
  "kumihama": {
-  "tag": "kumihama-20261224",
-  "date": "2026-12-24",
+  "tag": "kumihama-20261230",
+  "date": "2026-12-30",
   "title": "久美浜湾 1/2",
   "scale_range": "1/2・9.0×9.0 km",
   "assets": [
    {
     "name": "kumihama.mcworld",
-    "size": 158744957,
-    "sha256": "44a990d5db9c809353f50693fbe8ab60ca2e206ec755753954a3183b3e9bc6a1"
+    "size": 163537942,
+    "sha256": "e7185382743c9decda3a21ba21b318c8c6616a2708daf4fd90eaad7192b3bf0b"
    },
    {
     "name": "kumihama_dry.mcworld",
-    "size": 157585958,
-    "sha256": "bd923cd48b2edd0b6dad3e697dd49fab02376000534ef1818e91e2ed612a7ded"
+    "size": 162384411,
+    "sha256": "48c8be3b03fad204152e9201fb66ae6b17de66c621052dfb085fef0f29333741"
    }
   ]
  },
