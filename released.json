@@ -1152,20 +1152,20 @@
   ]
  },
  "ojika": {
-  "tag": "ojika-20261224",
-  "date": "2026-12-24",
+  "tag": "ojika-20261230",
+  "date": "2026-12-30",
   "title": "小値賀島・宇久島・大島・野崎島 1/2",
   "scale_range": "1/2・15.8×17.5 km",
   "assets": [
    {
     "name": "ojika.mcworld",
-    "size": 415320725,
-    "sha256": "57acc7f05c5fea36efe1a1a672ae9a38966494b2cc46bfb2a0aa9a9a26b67701"
+    "size": 418026304,
+    "sha256": "06e2d78abb69d65ff3008af660865e6e51b7977d5bf95e14dbd6ea925716ce27"
    },
    {
     "name": "ojika_dry.mcworld",
-    "size": 404584694,
-    "sha256": "f17b967709d523906b55e61fba41efd1ba39e9b28d8d8ecb2b3441888ba63c9d"
+    "size": 407267330,
+    "sha256": "83593a3c6c2fabc4d3e022d999f82c876ce250d50e93c648ac345a438eff9ac8"
    }
   ]
  },
