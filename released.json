@@ -1746,20 +1746,20 @@
   ]
  },
  "awajishima": {
-  "tag": "awajishima-20261224",
-  "date": "2026-12-24",
+  "tag": "awajishima-20261230",
+  "date": "2026-12-30",
   "title": "淡路島・沼島 1/4",
   "scale_range": "1/4・35.6×51.8 km",
   "assets": [
    {
     "name": "awajishima.mcworld",
-    "size": 801146990,
-    "sha256": "4a194667dadfb50e1889b6270251a6c54e0018207e61670b9d2220257ec808a4"
+    "size": 804020763,
+    "sha256": "4ce58fe779c658898f17ac12d701b47da9e8bf3f7a72ffb08b239e84eb9eb154"
    },
    {
     "name": "awajishima_dry.mcworld",
-    "size": 793842661,
-    "sha256": "d5d68e07c773e79c74bf43744884423305d5d109c3588fcf1ea603300b2e8c17"
+    "size": 796757491,
+    "sha256": "fa2be4973d234dc261b1143272e216dd4b8a3aeab1ac2367e08d4b6f4cc0c55e"
    }
   ]
  },
