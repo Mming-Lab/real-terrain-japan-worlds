@@ -234,20 +234,20 @@
   ]
  },
  "kikai": {
-  "tag": "kikai-20261224",
-  "date": "2026-12-24",
+  "tag": "kikai-20261230",
+  "date": "2026-12-30",
   "title": "鬼界カルデラ 1/4",
   "scale_range": "1/4・29.3×27.3 km",
   "assets": [
    {
     "name": "kikai.mcworld",
-    "size": 204038794,
-    "sha256": "5128116d2eb7fd3c7369059ee6b85d3eda622df7fdb8eb60dffe0af2aa2deeca"
+    "size": 204120440,
+    "sha256": "992be7b7755756b29b427b6e660741f3b3cc669d17f05d939fc6825d936412da"
    },
    {
     "name": "kikai_dry.mcworld",
-    "size": 191360530,
-    "sha256": "5bac0f6acc8706bb1fecf9531f09e0ec057c6d744239c9261aa0ea0d7ac29eed"
+    "size": 191447393,
+    "sha256": "cb43ca3bfb2588ff6b19a80c3f218f3a1adb90db7172f83a5c3761f515772d06"
    }
   ]
  },
