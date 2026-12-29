@@ -540,20 +540,20 @@
   ]
  },
  "kikaijima": {
-  "tag": "kikaijima-20261224",
-  "date": "2026-12-24",
+  "tag": "kikaijima-20261230",
+  "date": "2026-12-30",
   "title": "喜界島 1/2",
   "scale_range": "1/2・15.9×15.6 km",
   "assets": [
    {
     "name": "kikaijima.mcworld",
-    "size": 308773154,
-    "sha256": "1014a85716e5dec5b26fd4b7499f6a97718069dbe7b770bbfb7667777ebd47ea"
+    "size": 306691579,
+    "sha256": "7f6f4dcce16ddfb0d527daacbad9822f3c0484ae19826449b8890042c15d56ee"
    },
    {
     "name": "kikaijima_dry.mcworld",
-    "size": 311236186,
-    "sha256": "d60486c0626ad7a1b4bddb4102145b01ca0068011d6339c8afed12ef8a8c8918"
+    "size": 291496610,
+    "sha256": "122d24cf576616d78d4e445ec6e09f6ac3a8aa091b35a3ae54cbdb66ca48b5d4"
    }
   ]
  },
