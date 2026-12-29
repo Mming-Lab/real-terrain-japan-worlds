@@ -1818,20 +1818,20 @@
   ]
  },
  "shimanoura": {
-  "tag": "shimanoura-20261224",
-  "date": "2026-12-24",
+  "tag": "shimanoura-20261230",
+  "date": "2026-12-30",
   "title": "島野浦島 1/2",
   "scale_range": "1/2・4.9×4.2 km",
   "assets": [
    {
     "name": "shimanoura.mcworld",
-    "size": 31694733,
-    "sha256": "52b010e3ed8080f3da48779ec8276f8adf66a8ee42eb9dec563e10847cf5e266"
+    "size": 31790955,
+    "sha256": "28c6ecbacc2f5561ca61fbdac1bd659e2719764300e3a24d39333e01b67e240d"
    },
    {
     "name": "shimanoura_dry.mcworld",
-    "size": 31214954,
-    "sha256": "083f4efbca75986f40a60ef5d7437b1be6cf877b789c16841c49b80616322237"
+    "size": 31301862,
+    "sha256": "09927f8b043888230254e0136df8c28e9e461559c7f995514a1fed21d8225832"
    }
   ]
  },

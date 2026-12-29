@@ -298,7 +298,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 島野浦島 1/2 | － | 延岡市 | 1/2・4.9×4.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shimanoura-20261224/shimanoura.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shimanoura-20261224/shimanoura_dry.mcworld) | [詳細](credits/shimanoura.md) |
+| 島野浦島 1/2 | － | 延岡市 | 1/2・4.9×4.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shimanoura-20261230/shimanoura.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shimanoura-20261230/shimanoura_dry.mcworld) | [詳細](credits/shimanoura.md) |
 
 #### 鹿児島県
 
