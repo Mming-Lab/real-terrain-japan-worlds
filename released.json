@@ -1314,20 +1314,20 @@
   ]
  },
  "saikai": {
-  "tag": "saikai-20261224b",
-  "date": "2026-12-24",
+  "tag": "saikai-20261230",
+  "date": "2026-12-30",
   "title": "大島・松島・池島（西海市） 1/2",
   "scale_range": "1/2・7.6×23.6 km",
   "assets": [
    {
     "name": "saikai.mcworld",
-    "size": 287404136,
-    "sha256": "661f746092a9ebfd8a151bc8fbc9f99121bae9635f0a31d4c3f3faf455fb5bed"
+    "size": 288172996,
+    "sha256": "04052aba9e5a3414a656151ae9a2edaed7038733b332768fb855859fbd96693d"
    },
    {
     "name": "saikai_dry.mcworld",
-    "size": 282430226,
-    "sha256": "4a10d2dc0dcb1010a843618797dabeab84ced5069424ec09d02378adc107ca41"
+    "size": 283230294,
+    "sha256": "aa781950adf6235bc1d40dd02904653709982f48c8de20f80fc8af91f593466c"
    }
   ]
  },
