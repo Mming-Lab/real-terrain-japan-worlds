@@ -1404,20 +1404,20 @@
   ]
  },
  "ibukijima": {
-  "tag": "ibukijima-20261224",
-  "date": "2026-12-24",
+  "tag": "ibukijima-20261230",
+  "date": "2026-12-30",
   "title": "伊吹島 1/2",
   "scale_range": "1/2・3.5×3.4 km",
   "assets": [
    {
     "name": "ibukijima.mcworld",
-    "size": 17344916,
-    "sha256": "c9594a94418ddb1729ed8042b919c1fbf43b6e1a36e97ad25061ffd458d7b499"
+    "size": 17415037,
+    "sha256": "fe2239f697696c5fbca6231ceec81b4cd0e2ad62b2c7d9f6141de228eecfab5b"
    },
    {
     "name": "ibukijima_dry.mcworld",
-    "size": 17159452,
-    "sha256": "4cbfd1275531698e4cd2d95bb6963d892960fb790131b6f4c27d69c7712aaa8e"
+    "size": 17230943,
+    "sha256": "910c4ce7fb61eb86c6d14bafa6bf462a51adda3d54f0ae85cd134fd1a486c3f7"
    }
   ]
  },
