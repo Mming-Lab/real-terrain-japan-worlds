@@ -2844,20 +2844,20 @@
   ]
  },
  "abashiri": {
-  "tag": "abashiri-20261224",
-  "date": "2026-12-24",
+  "tag": "abashiri-20261230",
+  "date": "2026-12-30",
   "title": "網走湖と能取湖 1/4",
   "scale_range": "1/4・16.5×24.1 km",
   "assets": [
    {
     "name": "abashiri.mcworld",
-    "size": 180028053,
-    "sha256": "a7f53be94bbb1208452dd5e549620dc56b5f8f22db5acf8bafa9460e1c3420f0"
+    "size": 182411588,
+    "sha256": "dec8b23eee443312b29eb7dcb3aec39016517636f2a07d0dd9962fbeeec9c941"
    },
    {
     "name": "abashiri_dry.mcworld",
-    "size": 178851684,
-    "sha256": "77124fb27cbc715d2712c4a1a1a006f2d1a5a1b74099d665b7f52f6cfa98b5ec"
+    "size": 181270903,
+    "sha256": "ff2ca41756ee5ff8f107bdf190728c5201ae5ca54b1d184477ec29ac98562868"
    }
   ]
  },
