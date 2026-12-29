@@ -2916,20 +2916,20 @@
   ]
  },
  "kahokugata": {
-  "tag": "kahokugata-20261224",
-  "date": "2026-12-24",
+  "tag": "kahokugata-20261230",
+  "date": "2026-12-30",
   "title": "河北潟 1/2",
   "scale_range": "1/2・10.0×10.0 km",
   "assets": [
    {
     "name": "kahokugata.mcworld",
-    "size": 157367098,
-    "sha256": "01319c9a222953ea446b40849be288d8a8232bf2dfc5300750fc0f94758469f5"
+    "size": 158303038,
+    "sha256": "ad33de189df8a65d3c781bb53714a45d79c1189139e83720066b7bd0f60303af"
    },
    {
     "name": "kahokugata_dry.mcworld",
-    "size": 156663403,
-    "sha256": "6214d795ab8a0b230cca64ff0ed8f6a1b9dc8dad8ce42e87d3b666bae639e072"
+    "size": 157604993,
+    "sha256": "57abe9a31d9077f3456d57fb172dfa176b4757eb4e64eafc649d0da54294b9cf"
    }
   ]
  },
