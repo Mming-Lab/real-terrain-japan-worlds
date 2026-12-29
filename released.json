@@ -1440,20 +1440,20 @@
   ]
  },
  "iki": {
-  "tag": "iki-20261224",
-  "date": "2026-12-24",
+  "tag": "iki-20261230",
+  "date": "2026-12-30",
   "title": "壱岐島と三島（大島・長島・原島） 1/2",
   "scale_range": "1/2・17.4×18.8 km",
   "assets": [
    {
     "name": "iki.mcworld",
-    "size": 569957303,
-    "sha256": "d435d9285694c05496155d221f9dc798ed8aa4686c84d0f95be7144f547e3cf3"
+    "size": 572954513,
+    "sha256": "4b83ab94a97dfde25c50e09750d92280f9ac6ab969bf2730506e38aafb44172c"
    },
    {
     "name": "iki_dry.mcworld",
-    "size": 558915739,
-    "sha256": "173f829f4f7e66d9e627409bcb52e91691b84b234e711444210ebc5f2deab881"
+    "size": 561922055,
+    "sha256": "320180b1b393d5b519b8cfa99b29a9c13bb6211a9a6c8008e0b8db3fa615da13"
    }
   ]
  },
