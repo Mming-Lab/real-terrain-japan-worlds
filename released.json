@@ -2718,20 +2718,20 @@
   ]
  },
  "inawashiro": {
-  "tag": "inawashiro-20261224b",
-  "date": "2026-12-24",
+  "tag": "inawashiro-20261230",
+  "date": "2026-12-30",
   "title": "猪苗代湖と磐梯山 1/4",
   "scale_range": "1/4・17.2×28.7 km",
   "assets": [
    {
     "name": "inawashiro.mcworld",
-    "size": 164484772,
-    "sha256": "4b32009391c93b3247139f33749747f01ea23309c59d18c95a0920d9b281f020"
+    "size": 171453937,
+    "sha256": "2712d011ded86f6b23bef9bba5ed7ed21ada8ab6178a247aebb0f51a9d24657c"
    },
    {
     "name": "inawashiro_dry.mcworld",
-    "size": 164010242,
-    "sha256": "b2a58eb53c2ad6743aeda24065ef6e19cb70bf314df5107cc84cbfd5cbc45800"
+    "size": 170983184,
+    "sha256": "cb035e8eeed55d25566ab1550f0f589a8366be3f3f0f4b9466b4492db895fd60"
    }
   ]
  },
