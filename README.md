@@ -106,7 +106,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 江の島 1/2 | － | 藤沢市 | 1/2・3.2×2.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261222/enoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261222/enoshima_dry.mcworld) | [詳細](credits/enoshima.md) |
+| 江の島 1/2 | － | 藤沢市 | 1/2・3.2×2.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261230/enoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/enoshima-20261230/enoshima_dry.mcworld) | [詳細](credits/enoshima.md) |
 
 ### 中部
 
