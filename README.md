@@ -88,7 +88,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 大島 1/4 | 伊豆諸島 | 大島町 | 1/4・14.5×20.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oshima-20261222/oshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oshima-20261222/oshima_dry.mcworld) | [詳細](credits/oshima.md) |
+| 大島 1/4 | 伊豆諸島 | 大島町 | 1/4・14.5×20.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oshima-20261230/oshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oshima-20261230/oshima_dry.mcworld) | [詳細](credits/oshima.md) |
 | 利島 1/2 | 伊豆諸島 | 利島村 | 1/2・7.6×7.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/toshima-20261230/toshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/toshima-20261230/toshima_dry.mcworld) | [詳細](credits/toshima.md) |
 | 新島・式根島 1/2 | 伊豆諸島 | 新島村 | 1/2・11.8×16.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/niijima-20261223/niijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/niijima-20261223/niijima_dry.mcworld) | [詳細](credits/niijima.md) |
 | 神津島 1/2 | 伊豆諸島 | 神津島村 | 1/2・9.5×11.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kozushima-20261224/kozushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kozushima-20261224/kozushima_dry.mcworld) | [詳細](credits/kozushima.md) |
