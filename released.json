@@ -1188,20 +1188,20 @@
   ]
  },
  "iriomote": {
-  "tag": "iriomote-20261224b",
-  "date": "2026-12-24",
+  "tag": "iriomote-20261230",
+  "date": "2026-12-30",
   "title": "西表島・鳩間島・小浜島 1/4",
   "scale_range": "1/4・36.7×26.8 km",
   "assets": [
    {
     "name": "iriomote.mcworld",
-    "size": 543145788,
-    "sha256": "8b18d1456d9b91c841975bd7caf5b21af499fc9bfde67e189afb4d1dba386874"
+    "size": 543289293,
+    "sha256": "5a3f625af53a8ee22b4508f230d5e034cdfda22483d6c7b3fc27a0d9cfaa0948"
    },
    {
     "name": "iriomote_dry.mcworld",
-    "size": 541999398,
-    "sha256": "039807160bc8a2361cfd13b4f5e0f5720abb9177e8a45274fbe37765d81279d1"
+    "size": 531582476,
+    "sha256": "d6f64f0d3008d6f013cb3bf4968427cb5d635ced3078742ddccfe8adbc1b329f"
    }
   ]
  },
