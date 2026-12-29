@@ -1206,20 +1206,20 @@
   ]
  },
  "hofu": {
-  "tag": "hofu-20261224",
-  "date": "2026-12-24",
+  "tag": "hofu-20261230",
+  "date": "2026-12-30",
   "title": "野島・向島・大津島（山口） 1/2",
   "scale_range": "1/2・18.4×13.3 km",
   "assets": [
    {
     "name": "hofu.mcworld",
-    "size": 361840701,
-    "sha256": "9563af9227fb96d4084e4d362869a1c72e3569bc40cd9b16bb5f67fab9ffeb6c"
+    "size": 363900994,
+    "sha256": "96b6dca590eb85eeaa56817a63dabaceca601891769de8646633143e67e913e1"
    },
    {
     "name": "hofu_dry.mcworld",
-    "size": 356349291,
-    "sha256": "db38e6426f02a1cf7ec70fb6d72252d053ce4b8b78d48120815e2fab72b4abcf"
+    "size": 358425329,
+    "sha256": "468814738b2be5b125375518915e1791d1c2114c5f436685c824ed7140d6f408"
    }
   ]
  },
