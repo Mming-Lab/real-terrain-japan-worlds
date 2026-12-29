@@ -1512,20 +1512,20 @@
   ]
  },
  "awashima": {
-  "tag": "awashima-20261224",
-  "date": "2026-12-24",
+  "tag": "awashima-20261230",
+  "date": "2026-12-30",
   "title": "粟島（新潟） 1/2",
   "scale_range": "1/2・6.4×8.1 km",
   "assets": [
    {
     "name": "awashima.mcworld",
-    "size": 80823531,
-    "sha256": "505c3abc8d4c3a382faeb0d9598681ac86343eb6ed1dcbcee57814a6d654cbfd"
+    "size": 81518430,
+    "sha256": "9c450e81ab1c6d25ff1a2f8acdb3281d7b62de086c8d8e2e670e90aed2a8d144"
    },
    {
     "name": "awashima_dry.mcworld",
-    "size": 77757362,
-    "sha256": "681299109f41027dacf74185a29be0583e631d65d73b92f1f30a75518e276e57"
+    "size": 78450939,
+    "sha256": "1bbbfaaa0331e4ab99f92bb770b2f0691832170b8bb3743f57788d10fe59f8c6"
    }
   ]
  },
