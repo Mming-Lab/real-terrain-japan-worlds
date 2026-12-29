@@ -2988,20 +2988,20 @@
   ]
  },
  "kuccharo": {
-  "tag": "kuccharo-20261224",
-  "date": "2026-12-24",
+  "tag": "kuccharo-20261230",
+  "date": "2026-12-30",
   "title": "クッチャロ湖 1/2",
   "scale_range": "1/2・15.0×13.0 km",
   "assets": [
    {
     "name": "kuccharo.mcworld",
-    "size": 324745740,
-    "sha256": "1df462316082a7ec6aa943ff3c66574da987608cf1014205c6ac8bf05bf60a80"
+    "size": 333449965,
+    "sha256": "2f021334706d173e0ef43855ecbeb38c5fc627bbc11a7ae4f3f3dff2a571da38"
    },
    {
     "name": "kuccharo_dry.mcworld",
-    "size": 323082628,
-    "sha256": "f76c4e4b2102b1cd8137a181af0839d86b7c05bcbf63d871216dfc138c8efefd"
+    "size": 331716783,
+    "sha256": "78b06f94a7cc3ac75abdca98385ec2a0aa6c00b3da0b81b0834fc7bea9c7a03d"
    }
   ]
  },
