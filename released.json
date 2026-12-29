@@ -288,20 +288,20 @@
   ]
  },
  "kuroshima": {
-  "tag": "kuroshima-20261222",
-  "date": "2026-12-22",
+  "tag": "kuroshima-20261230",
+  "date": "2026-12-30",
   "title": "黒島 1/2",
   "scale_range": "1/2・11.2×9.8 km",
   "assets": [
    {
     "name": "kuroshima.mcworld",
-    "size": 61786603,
-    "sha256": "b690a29ca507d827e8edca81e0cbb48260193251c2fe338131b216a19032163f"
+    "size": 62458972,
+    "sha256": "dc5b17f2b78bf09c90448122028d4de09613344577b24d1e99b7a74466ca0c44"
    },
    {
     "name": "kuroshima_dry.mcworld",
-    "size": 58592946,
-    "sha256": "4c018798921329ac7893626ddd12c6b5af166f0b167677718033f4374de43368"
+    "size": 59432198,
+    "sha256": "9f6439195fb01084e68a80a9599b25491863dbab7e9a154957c70b24b6a4ab14"
    }
   ]
  },
