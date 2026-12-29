@@ -2880,20 +2880,20 @@
   ]
  },
  "inbanuma": {
-  "tag": "inbanuma-20261224",
-  "date": "2026-12-24",
+  "tag": "inbanuma-20261230",
+  "date": "2026-12-30",
   "title": "印旛沼 1/2",
   "scale_range": "1/2・12.8×11.0 km",
   "assets": [
    {
     "name": "inbanuma.mcworld",
-    "size": 262066589,
-    "sha256": "e138b3fe084eacca1dd54fb7d4ff58833164897d23f70fd22deb142e19bb756f"
+    "size": 266894665,
+    "sha256": "51cab23ea7c74b602e6ce5ef1556a2bb58c580a0afcb533bb237f51e8649ce66"
    },
    {
     "name": "inbanuma_dry.mcworld",
-    "size": 261954080,
-    "sha256": "7fc3fe223defa967c9685f9b893388cf9b05c48640db6ca5e2381a4d62b1cc0e"
+    "size": 266751089,
+    "sha256": "7a4095f9d2668f763d55ac76559a60ffad623d09d15b764cbb3e7957d9c97e30"
    }
   ]
  },
