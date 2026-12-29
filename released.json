@@ -1854,20 +1854,20 @@
   ]
  },
  "hario": {
-  "tag": "hario-20261224",
-  "date": "2026-12-24",
+  "tag": "hario-20261230",
+  "date": "2026-12-30",
   "title": "針尾島 1/2",
   "scale_range": "1/2・13.7×14.2 km",
   "assets": [
    {
     "name": "hario.mcworld",
-    "size": 380213350,
-    "sha256": "c99ee5871e1007f35d510855831592b62a11b46d19d6dca8596b303def1923d5"
+    "size": 386995117,
+    "sha256": "f37ab929aae90e7544560e648acd3e36f0e0c7263a6b3f40487fb1a933f4b5e3"
    },
    {
     "name": "hario_dry.mcworld",
-    "size": 377382997,
-    "sha256": "61fb3035f0849034cfc0514c90cf9b5cbb84bb005408419b5a5c973d0bf55e1e"
+    "size": 384144303,
+    "sha256": "073e5addd10daa41536409bc06f70ac73bbc63d6bf7026b64f7f09fb7de8c3a3"
    }
   ]
  },
