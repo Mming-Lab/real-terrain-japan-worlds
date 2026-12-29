@@ -3024,20 +3024,20 @@
   ]
  },
  "ogawarako": {
-  "tag": "ogawarako-20261224",
-  "date": "2026-12-24",
+  "tag": "ogawarako-20261230",
+  "date": "2026-12-30",
   "title": "小川原湖 1/4",
   "scale_range": "1/4・15.0×20.0 km",
   "assets": [
    {
     "name": "ogawarako.mcworld",
-    "size": 124417192,
-    "sha256": "f725f189b3e1eb133c869348f0ad9590f96be6aa63c15c67da668d5b6f47293e"
+    "size": 125941939,
+    "sha256": "cbda43534d441ed5ddbfa59dcc7db204eaccfcecdc65ae0e8515e7d1c2d117da"
    },
    {
     "name": "ogawarako_dry.mcworld",
-    "size": 123943032,
-    "sha256": "38e23d6486a6f666a6f8f3cd0b6563ec8177e8bc8f58ddfeda3acc5008e774fc"
+    "size": 125451287,
+    "sha256": "e3e665129b983e60adad500a4f27ac18935eccff8b3dc064d7c0bb612edb84de"
    }
   ]
  },
