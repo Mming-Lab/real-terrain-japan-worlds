@@ -90,20 +90,20 @@
   ]
  },
  "miyakejima": {
-  "tag": "miyakejima-20261230",
+  "tag": "miyakejima-20261230b",
   "date": "2026-12-30",
   "title": "三宅島 1/4",
   "scale_range": "1/4・13.4×13.4 km",
   "assets": [
    {
     "name": "miyakejima.mcworld",
-    "size": 69239848,
-    "sha256": "f02589c6f2b30b8e15047a37c1089f6493193f9e7fc45e0cbe783c6b35468991"
+    "size": 69823023,
+    "sha256": "8511175deb85d9f6c10f44a901b20998e9c737165c8a45970a536ded4364d3ea"
    },
    {
     "name": "miyakejima_dry.mcworld",
-    "size": 67629004,
-    "sha256": "979309b375002597f247a43d1cdf0fb8e879b17c133643da16f1f378ba0ff895"
+    "size": 68221707,
+    "sha256": "610f702a7213f322c22ee8e3d9aaa4fc276c8cb159bb6bb0739c991ce7423d32"
    }
   ]
  },
