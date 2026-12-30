@@ -648,20 +648,20 @@
   ]
  },
  "kiioshima": {
-  "tag": "kiioshima-20261230",
+  "tag": "kiioshima-20261230b",
   "date": "2026-12-30",
   "title": "紀伊大島 1/2",
   "scale_range": "1/2・7.8×5.8 km",
   "assets": [
    {
     "name": "kiioshima.mcworld",
-    "size": 70388745,
-    "sha256": "c44e9f1ee00f32dbadd11c6c981c93f65e381187ff501450073291ffdb52e71f"
+    "size": 70001127,
+    "sha256": "f549cf1911ec5713160be0a1c8c61d4084b89bf28fd8248f9c899700effd0724"
    },
    {
     "name": "kiioshima_dry.mcworld",
-    "size": 68972550,
-    "sha256": "e0aecd0ecbce1d4b61e18ec24b8d32966a1998e66a953c10111d535b449cbfa9"
+    "size": 68609730,
+    "sha256": "b33adad0d4f99140d25afd02e39e0799195e7d5a7bef10d9d01a72e2678f7011"
    }
   ]
  },

@@ -157,7 +157,7 @@
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
 | 中の島 1/2 | － | 那智勝浦町 | 1/2・2.8×2.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nachinakanoshima-20261230b/nachinakanoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nachinakanoshima-20261230b/nachinakanoshima_dry.mcworld) | [詳細](credits/nachinakanoshima.md) |
-| 紀伊大島 1/2 | － | 串本町 | 1/2・7.8×5.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kiioshima-20261230/kiioshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kiioshima-20261230/kiioshima_dry.mcworld) | [詳細](credits/kiioshima.md) |
+| 紀伊大島 1/2 | － | 串本町 | 1/2・7.8×5.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kiioshima-20261230b/kiioshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kiioshima-20261230b/kiioshima_dry.mcworld) | [詳細](credits/kiioshima.md) |
 
 ### 中国
 
