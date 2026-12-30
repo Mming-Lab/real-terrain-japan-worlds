@@ -918,20 +918,20 @@
   ]
  },
  "kurahashi": {
-  "tag": "kurahashi-20261230",
+  "tag": "kurahashi-20261230b",
   "date": "2026-12-30",
   "title": "倉橋島・情島・鹿島 1/2",
   "scale_range": "1/2・13.9×18.7 km",
   "assets": [
    {
     "name": "kurahashi.mcworld",
-    "size": 470233185,
-    "sha256": "97764502f4011f1bbb68533e633e4cfc670d944a0d11bb51f629381210521798"
+    "size": 460234877,
+    "sha256": "ae3a7ea13ae309feae165c00c1271dab690583e47b46d344e75fea9099a9208b"
    },
    {
     "name": "kurahashi_dry.mcworld",
-    "size": 464697638,
-    "sha256": "84802d93cb03c4f9ef51bc7b9f2863fdf541ec8e7c8a2e3d5581496999edac3c"
+    "size": 454892349,
+    "sha256": "2cbab56004613f79f4607b705417f99794a1ea5dff62b138d43b00dea1db46ec"
    }
   ]
  },
