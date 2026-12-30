@@ -2304,20 +2304,20 @@
   ]
  },
  "sadogashima": {
-  "tag": "sadogashima-20261224b",
-  "date": "2026-12-24",
+  "tag": "sadogashima-20261231",
+  "date": "2026-12-31",
   "title": "佐渡島 1/8",
   "scale_range": "1/8・34.6×61.4 km",
   "assets": [
    {
     "name": "sadogashima.mcworld",
-    "size": 239806495,
-    "sha256": "e343929e54bad99935ba7e0362877a3aeb5f542c79429b9407f26b39f085f751"
+    "size": 243789929,
+    "sha256": "e2e39dae186c1e640a5da94d27e8171a93068177c7ba5ee473c604bcdb3f0e32"
    },
    {
     "name": "sadogashima_dry.mcworld",
-    "size": 235701563,
-    "sha256": "0004b6f6ad8f7c5be9ac2d51e48588ab7f358add7b9c153fed2c3dfd9b54187c"
+    "size": 239993257,
+    "sha256": "537e055f1989cb00aeeb933f60887dfa195f09b2029db490d81cbef68081a00b"
    }
   ]
  },
