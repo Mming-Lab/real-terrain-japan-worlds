@@ -100,7 +100,7 @@
 | 父島・兄島・弟島 1/2 | 小笠原諸島 | 小笠原村 | 1/2・11.2×20.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chichijima-20261230b/chichijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/chichijima-20261230b/chichijima_dry.mcworld) | [詳細](credits/chichijima.md) |
 | 母島・向島・姉島・妹島・姪島 1/2 | 小笠原諸島 | 小笠原村 | 1/2・13.8×21.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261230b/hahajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hahajima-20261230b/hahajima_dry.mcworld) | [詳細](credits/hahajima.md) |
 | 硫黄島 1/2 | 小笠原諸島 | 小笠原村 | 1/2・13.5×12.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261230b/iwoto.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/iwoto-20261230b/iwoto_dry.mcworld) | [詳細](credits/iwoto.md) |
-| 南硫黄島 1/5 | 小笠原諸島 | 小笠原村 | 1/5・11.0×13.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/minamiiwo-20261224b/minamiiwo.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/minamiiwo-20261224b/minamiiwo_dry.mcworld) | [詳細](credits/minamiiwo.md) |
+| 南硫黄島 1/5 | 小笠原諸島 | 小笠原村 | 1/5・11.0×13.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/minamiiwo-20261231/minamiiwo.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/minamiiwo-20261231/minamiiwo_dry.mcworld) | [詳細](credits/minamiiwo.md) |
 
 #### 神奈川県
 

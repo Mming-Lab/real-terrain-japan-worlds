@@ -2538,20 +2538,20 @@
   ]
  },
  "minamiiwo": {
-  "tag": "minamiiwo-20261224b",
-  "date": "2026-12-24",
+  "tag": "minamiiwo-20261231",
+  "date": "2026-12-31",
   "title": "南硫黄島 1/5",
   "scale_range": "1/5・11.0×13.0 km",
   "assets": [
    {
     "name": "minamiiwo.mcworld",
-    "size": 26139140,
-    "sha256": "d97ed6f00ee9c0ca8ec725da53c3518b856a87c28a3d20c88bf95768271ababa"
+    "size": 26068482,
+    "sha256": "61187e3a853c71a08c93a5e8129247f3697210865e465bd9e65d6eeca30533f7"
    },
    {
     "name": "minamiiwo_dry.mcworld",
-    "size": 24544165,
-    "sha256": "1a5794a71622c601f9c0c4e1936f9fc5f99229722e857882446cd897fa204b45"
+    "size": 24463137,
+    "sha256": "c72cc48f89d08203ed5232fc8827400ff00522cb0f7731be329cbd26001eed1c"
    }
   ]
  },
