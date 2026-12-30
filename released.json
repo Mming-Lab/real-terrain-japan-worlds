@@ -2934,20 +2934,20 @@
   ]
  },
  "jusanko": {
-  "tag": "jusanko-20261230",
+  "tag": "jusanko-20261230b",
   "date": "2026-12-30",
   "title": "十三湖 1/2",
   "scale_range": "1/2・12.6×10.0 km",
   "assets": [
    {
     "name": "jusanko.mcworld",
-    "size": 224530156,
-    "sha256": "d6b75b838ac3c493a2128d1f89696478eaddb1cc19c2c1bbc70f2597ed8192e5"
+    "size": 220355008,
+    "sha256": "74c8fdf99258a24df9d78e73297337ebfc2c5aa90e2e8eeec858f3b5aca82f26"
    },
    {
     "name": "jusanko_dry.mcworld",
-    "size": 223589963,
-    "sha256": "f3da9f24602b887b13ad737d6991ab0ca6f60351116e9612a12104cfae093c1a"
+    "size": 219389500,
+    "sha256": "a1d6f5572317594cf65e4fec9668f9a32d3d241573ba1b91ff26596d7b2256af"
    }
   ]
  },
