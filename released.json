@@ -360,20 +360,20 @@
   ]
  },
  "tairajima": {
-  "tag": "tairajima-20261230",
+  "tag": "tairajima-20261230b",
   "date": "2026-12-30",
   "title": "平島 1/2",
   "scale_range": "1/2・7.4×7.8 km",
   "assets": [
    {
     "name": "tairajima.mcworld",
-    "size": 45393726,
-    "sha256": "4fe9efc782c7832cfa14afabcc5ecc955a7f8883ad795d8df041ea60bbd3dc53"
+    "size": 45496039,
+    "sha256": "9e39d2f1f1322747c4f2ba7f47c7d55702cbf84507a17cc8793f912fd0d1a77b"
    },
    {
     "name": "tairajima_dry.mcworld",
-    "size": 41042395,
-    "sha256": "d369f508774861b418d127e91c6e75195ecb45319360b1eeff5d25c5fa7adf1f"
+    "size": 41148410,
+    "sha256": "e79ffb56ca828b07c7d6386515c29af197be970b04df9712cbeb742aa7d823c7"
    }
   ]
  },
