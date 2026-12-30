@@ -2808,20 +2808,20 @@
   ]
  },
  "onuma": {
-  "tag": "onuma-20261230",
+  "tag": "onuma-20261230b",
   "date": "2026-12-30",
   "title": "大沼・小沼と駒ヶ岳 1/4",
   "scale_range": "1/4・19.5×21.0 km",
   "assets": [
    {
     "name": "onuma.mcworld",
-    "size": 229840587,
-    "sha256": "3920afe406d7c03e943573cdb2033d38410aae3bf8a8d89f42809541cb1a37b1"
+    "size": 227177142,
+    "sha256": "0db352a407c77035f3a64d79c5477cc9be0d463a066cbb132c71009b904f563f"
    },
    {
     "name": "onuma_dry.mcworld",
-    "size": 229789959,
-    "sha256": "9cf2964d8a81fd3bfeeee8abc79ec3abc38748e19aef2d18a587790b34dcc769"
+    "size": 227133156,
+    "sha256": "24ada872b8f12dbd30828733f3ba77a8420946f0a1e0d0d30a56b82440293633"
    }
   ]
  },
