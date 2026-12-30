@@ -2898,20 +2898,20 @@
   ]
  },
  "koyamaike": {
-  "tag": "koyamaike-20261230",
+  "tag": "koyamaike-20261230b",
   "date": "2026-12-30",
   "title": "湖山池 1/2",
   "scale_range": "1/2・9.0×7.0 km",
   "assets": [
    {
     "name": "koyamaike.mcworld",
-    "size": 115185316,
-    "sha256": "0f243a56acccdbc08ce7b8472ef827147278efbbddacfa4e70dedccc556ccef1"
+    "size": 113539544,
+    "sha256": "bd8fdd32903e6c1940dd04ec48b331e6106ce6717683d23c97eeba7834812ed7"
    },
    {
     "name": "koyamaike_dry.mcworld",
-    "size": 114902009,
-    "sha256": "c2fa1e14a0480d6ccec856a57c5304fbad02d423c1e63d8c283c178b4f4cc3bc"
+    "size": 113231855,
+    "sha256": "6a2eed5f760850864326b1dc1b4e465c5360a28e3b87c92fb424331f23ba7b3a"
    }
   ]
  },
