@@ -1,19 +1,19 @@
 {
  "oshima": {
-  "tag": "oshima-20261230",
+  "tag": "oshima-20261230b",
   "date": "2026-12-30",
   "title": "大島 1/4",
   "scale_range": "1/4・14.5×20.5 km",
   "assets": [
    {
     "name": "oshima.mcworld",
-    "size": 101525856,
-    "sha256": "946184f6aebc3e76e94eebba3056dbba877a38f988d9c76970966d010c935bf8"
+    "size": 101936031,
+    "sha256": "724d5d2864d9d964e06f7ea75be728cf5a38a6fe68428b42cecb192427ceef9b"
    },
    {
     "name": "oshima_dry.mcworld",
-    "size": 97774702,
-    "sha256": "2ca8e2abaa8c8c0d66179889d82403968217d0aeba4da97207eb36d506dab00f"
+    "size": 98225166,
+    "sha256": "8e76c8c33350f92c06a910c0f24daa35cff98fafa90deb24c30c5b0b13adec2f"
    }
   ]
  },
