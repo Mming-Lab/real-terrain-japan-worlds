@@ -1584,20 +1584,20 @@
   ]
  },
  "kudakajima": {
-  "tag": "kudakajima-20261230",
-  "date": "2026-12-30",
+  "tag": "kudakajima-20261231",
+  "date": "2026-12-31",
   "title": "久高島 1/2",
   "scale_range": "1/2・4.8×4.1 km",
   "assets": [
    {
     "name": "kudakajima.mcworld",
-    "size": 28306871,
-    "sha256": "7aee7a8e0b491178913395056357ae2ddc79065846a3c6cb67eba1a50bb4a71c"
+    "size": 28395422,
+    "sha256": "7398103eb5a8b13d15120f2d5bc7727c769744bd955f3c4f0fc02de2cfcb3fb8"
    },
    {
     "name": "kudakajima_dry.mcworld",
-    "size": 27870969,
-    "sha256": "17db30aae2ca78a97c5b2355969d75b8cacad2698b000eb71934b32ec885278a"
+    "size": 27955182,
+    "sha256": "82ac364dadde21e48f3ab4adc7f828b4ff41504191334774d54b902955e41405"
    }
   ]
  },
