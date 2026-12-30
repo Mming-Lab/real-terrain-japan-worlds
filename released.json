@@ -3060,20 +3060,20 @@
   ]
  },
  "shinjiko": {
-  "tag": "shinjiko-20261230",
+  "tag": "shinjiko-20261230b",
   "date": "2026-12-30",
   "title": "宍道湖と中海 1/4",
   "scale_range": "1/4・45.1×20.0 km",
   "assets": [
    {
     "name": "shinjiko.mcworld",
-    "size": 428981577,
-    "sha256": "54f5165947a53cbc93f6aa8cd55c50a6646b467eb36d58101ce94e6dcde3259d"
+    "size": 430088094,
+    "sha256": "5d8416561b97721cf9cf8dd849d5041cf7d05594b3607c12ed5072bb7e410d16"
    },
    {
     "name": "shinjiko_dry.mcworld",
-    "size": 426981220,
-    "sha256": "efe18db044e34d6dc4b90c730a97eb7c1140f1e212fd626b634d973885ce7a4f"
+    "size": 428084533,
+    "sha256": "b49d7a7d770209c0c07e56991458c75be26832ee603cfd6da454b0e52baaa82d"
    }
   ]
  },
