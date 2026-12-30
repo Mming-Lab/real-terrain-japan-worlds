@@ -198,20 +198,20 @@
   ]
  },
  "iwoto": {
-  "tag": "iwoto-20261230",
+  "tag": "iwoto-20261230b",
   "date": "2026-12-30",
   "title": "硫黄島（小笠原） 1/2",
   "scale_range": "1/2・13.5×12.0 km",
   "assets": [
    {
     "name": "iwoto.mcworld",
-    "size": 174203129,
-    "sha256": "dc580a5e790bd8692f0b81b3a8eb887a611fae60f10cd98e3e4e6388683616ad"
+    "size": 173934536,
+    "sha256": "386d9c2e8b942519a9e0ccaee1942daf838c56d494c8ac411ff781d96c38164c"
    },
    {
     "name": "iwoto_dry.mcworld",
-    "size": 163697183,
-    "sha256": "aee459d35a8dc2c852b8643cd5ce436b392f38efdce7d32a4f5a6452b52a0551"
+    "size": 163419400,
+    "sha256": "7277ca0236a64a74e31122580ee0525f0d81e4a84ee144eb5ca13e0cf8a320e9"
    }
   ]
  },
