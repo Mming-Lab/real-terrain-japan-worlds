@@ -2862,20 +2862,20 @@
   ]
  },
  "izunuma": {
-  "tag": "izunuma-20261230",
+  "tag": "izunuma-20261230b",
   "date": "2026-12-30",
   "title": "伊豆沼・内沼 1/1",
   "scale_range": "1/1・7.2×4.6 km",
   "assets": [
    {
     "name": "izunuma.mcworld",
-    "size": 246629557,
-    "sha256": "4ae724705bfce4c281548962ffbad3c341d20c2ca3fabea2cd2e805430942b72"
+    "size": 242941298,
+    "sha256": "d3f7764735139aa5f9a33e571955afd843d4f05947ff05636f6172d87f08e2f1"
    },
    {
     "name": "izunuma_dry.mcworld",
-    "size": 245120899,
-    "sha256": "bff8c416c5879e0c037187cdc595dc14b0fad9a4e083fa54da379bac547a878a"
+    "size": 241893261,
+    "sha256": "6e73756359361347e3b4d148cb7f761f6bac46d8a76be9413fd8746c60182881"
    }
   ]
  },
