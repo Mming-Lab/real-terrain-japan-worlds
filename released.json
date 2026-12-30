@@ -756,20 +756,20 @@
   ]
  },
  "ishima": {
-  "tag": "ishima-20261230",
+  "tag": "ishima-20261230b",
   "date": "2026-12-30",
   "title": "伊島 1/2",
   "scale_range": "1/2・4.7×4.0 km",
   "assets": [
    {
     "name": "ishima.mcworld",
-    "size": 26608028,
-    "sha256": "d855d88b67abc4034c8f60475e69d8a8015c30b290565f7b4e8c7aa24ce57adc"
+    "size": 26631654,
+    "sha256": "026e1a16e354a0e709da45b32e7dfcf7aed77120a0952fffe0be024279f5d54c"
    },
    {
     "name": "ishima_dry.mcworld",
-    "size": 25929355,
-    "sha256": "3753fd6730c8710aa53d55809fc3203f16e734e36ca475fc26ec6df667da070b"
+    "size": 25988162,
+    "sha256": "0938d312ca6371b1d7aafa1448c3feaaba845eb8b10a818ab984bed2268a4c75"
    }
   ]
  },
