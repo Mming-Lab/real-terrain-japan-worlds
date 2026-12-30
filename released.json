@@ -1116,20 +1116,20 @@
   ]
  },
  "kutsuna": {
-  "tag": "kutsuna-20261230",
+  "tag": "kutsuna-20261230b",
   "date": "2026-12-30",
   "title": "中島・津和地島・怒和島・二神島・睦月島・野忽那島 1/2",
   "scale_range": "1/2・21.2×12.4 km",
   "assets": [
    {
     "name": "kutsuna.mcworld",
-    "size": 372842060,
-    "sha256": "61a4af9f08727c9c1c7487212b4b3568b4aacf2bd432b9467ec0d52af2f7da40"
+    "size": 370995409,
+    "sha256": "de6fdb17f4251934e81a4cac4d19db1ab14f751ed4772c409b188b25abee31ed"
    },
    {
     "name": "kutsuna_dry.mcworld",
-    "size": 362269822,
-    "sha256": "04487858e6cafed20bc4f9661649039dd43d6f9fcbf9e3f78ff6e94505b7d559"
+    "size": 360547047,
+    "sha256": "613cc711d42dc71334a5e62de7e0ab8393c0c49778a856360958df37f165044c"
    }
   ]
  },
