@@ -2106,20 +2106,20 @@
   ]
  },
  "kuroshima_yaeyama": {
-  "tag": "kuroshima_yaeyama-20261230",
-  "date": "2026-12-30",
+  "tag": "kuroshima_yaeyama-20261231",
+  "date": "2026-12-31",
   "title": "黒島・新城島（竹富町） 1/2",
   "scale_range": "1/2・12.4×7.0 km",
   "assets": [
    {
     "name": "kuroshima_yaeyama.mcworld",
-    "size": 193691955,
-    "sha256": "21740ad2babac125642c60a3fa5d5db7b79b8a5be00b07535a7609c24474a13e"
+    "size": 194092258,
+    "sha256": "032f03dc7da8267e9b3733c6f67c3999446ebc95f3becb582e19d17a24f1ea22"
    },
    {
     "name": "kuroshima_yaeyama_dry.mcworld",
-    "size": 189941859,
-    "sha256": "c1b008fd1043bd6b56f3f6632625b8289ea659e357f28ee4aa8d739f3a5ac759"
+    "size": 190375165,
+    "sha256": "d66016c8fc06c09be79638d9121638e2c96194f71c09e0d0d549f4d9238bb2ec"
    }
   ]
  },
