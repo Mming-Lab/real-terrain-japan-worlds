@@ -1872,20 +1872,20 @@
   ]
  },
  "kesennuma_oshima": {
-  "tag": "kesennuma_oshima-20261230",
-  "date": "2026-12-30",
+  "tag": "kesennuma_oshima-20261231",
+  "date": "2026-12-31",
   "title": "大島（気仙沼市） 1/2",
   "scale_range": "1/2・5.2×8.1 km",
   "assets": [
    {
     "name": "kesennuma_oshima.mcworld",
-    "size": 72555053,
-    "sha256": "60183fbfe4767b7ac002e2764cad7069a17a6a744c728d36c77d4c48960a6929"
+    "size": 71301976,
+    "sha256": "c9064b8d986292905e7a12491263dad0d6e7893f0164938a51703cb30f69ee5e"
    },
    {
     "name": "kesennuma_oshima_dry.mcworld",
-    "size": 71639143,
-    "sha256": "c0c4912b9a2b11af052a46dafbdbdb1ef33da8dfb241c013d470b7efa6d2f8a1"
+    "size": 70535246,
+    "sha256": "53607e66b9de2e270051f53347e186a728aebd228d026b8fe2b328e53e46a8ed"
    }
   ]
  },
