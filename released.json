@@ -3042,20 +3042,20 @@
   ]
  },
  "togoike": {
-  "tag": "togoike-20261230",
+  "tag": "togoike-20261230b",
   "date": "2026-12-30",
   "title": "東郷池 1/2",
   "scale_range": "1/2・8.0×7.0 km",
   "assets": [
    {
     "name": "togoike.mcworld",
-    "size": 111457482,
-    "sha256": "31edad4701ce4a12cef1316b4fd142fb22109a65323b61db4cc1ffb6e7e20afd"
+    "size": 110703169,
+    "sha256": "817c9e73debd889466e5301be1b1b037b2fc70562a9d43a58de40a76cdec7006"
    },
    {
     "name": "togoike_dry.mcworld",
-    "size": 111290937,
-    "sha256": "8dc478002a66ee583dd0fef320a3b21d3a406c4c54fb4f265dfd2c8bba883f0c"
+    "size": 110512191,
+    "sha256": "b07adffb01d5693e144b125f77b5763c2e39a405e53e596dabba5403b35850e6"
    }
   ]
  },
