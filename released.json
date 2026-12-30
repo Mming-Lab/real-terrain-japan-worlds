@@ -702,20 +702,20 @@
   ]
  },
  "tsunoshima": {
-  "tag": "tsunoshima-20261230",
+  "tag": "tsunoshima-20261230b",
   "date": "2026-12-30",
   "title": "角島 1/2",
   "scale_range": "1/2・6.0×5.7 km",
   "assets": [
    {
     "name": "tsunoshima.mcworld",
-    "size": 51823089,
-    "sha256": "a7a018c734f845538b32320380f202f8faed0d0c6cfdd3d6b95b6f55e838d1b2"
+    "size": 51742241,
+    "sha256": "0da61589839c58cc31ee145398a2dca2480d5be5bdbc724639a5938aef4e00b0"
    },
    {
     "name": "tsunoshima_dry.mcworld",
-    "size": 50224594,
-    "sha256": "399ad4a279e6fd2446f19ef80f3017b41e0567ba283dd184fa53b086f54615bd"
+    "size": 50388235,
+    "sha256": "9443b7f20d0dcbaa00f0753fc7c317b0f462ee86e53a33f5fbfea02409fd7e33"
    }
   ]
  },
