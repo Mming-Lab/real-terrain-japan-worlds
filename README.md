@@ -167,7 +167,7 @@
 |---|---|---|---|---|---|
 | 隠岐の島後 1/4 | － | 隠岐の島町 | 1/4・21.0×23.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/dogo-20261230/dogo.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/dogo-20261230/dogo_dry.mcworld) | [詳細](credits/dogo.md) |
 | 隠岐の島前 1/2 | － | 海士町・西ノ島町・知夫村 | 1/2・19.6×17.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/dozen-20261230/dozen.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/dozen-20261230/dozen_dry.mcworld) | [詳細](credits/dozen.md) |
-| 大根島・江島 1/2 | － | 松江市 | 1/2・6.8×5.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/daikonjima-20261230/daikonjima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/daikonjima-20261230/daikonjima_dry.mcworld) | [詳細](credits/daikonjima.md) |
+| 大根島・江島 1/2 | － | 松江市 | 1/2・6.8×5.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/daikonjima-20261231/daikonjima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/daikonjima-20261231/daikonjima_dry.mcworld) | [詳細](credits/daikonjima.md) |
 
 #### 岡山県
 

@@ -1656,20 +1656,20 @@
   ]
  },
  "daikonjima": {
-  "tag": "daikonjima-20261230",
-  "date": "2026-12-30",
+  "tag": "daikonjima-20261231",
+  "date": "2026-12-31",
   "title": "大根島・江島 1/2",
   "scale_range": "1/2・6.8×5.7 km",
   "assets": [
    {
     "name": "daikonjima.mcworld",
-    "size": 60498218,
-    "sha256": "4aa63f4e3a20303be9f177f17408e726fbacfc08f84caa1c841da31f87fc0ea8"
+    "size": 60601069,
+    "sha256": "e79e2e16c1631c7d7016ee637d95f36585d05da4f993a4607f435b796b6ea18c"
    },
    {
     "name": "daikonjima_dry.mcworld",
-    "size": 60000700,
-    "sha256": "147174abea9da576bdb91d12afbe16e4d10bd9427a039a94b57f0edfa88db596"
+    "size": 60105465,
+    "sha256": "c57dbf8a785f5ba64f8074823d6aad42e750f109aa134f50eff67734fe8441e0"
    }
   ]
  },
