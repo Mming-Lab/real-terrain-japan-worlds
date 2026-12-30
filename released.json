@@ -2448,20 +2448,20 @@
   ]
  },
  "saiki": {
-  "tag": "saiki-20261224",
-  "date": "2026-12-24",
+  "tag": "saiki-20261231",
+  "date": "2026-12-31",
   "title": "大入島・大島（佐伯市） 1/2",
   "scale_range": "1/2・18.3×9.3 km",
   "assets": [
    {
     "name": "saiki.mcworld",
-    "size": 253189054,
-    "sha256": "c976b899f3652c3fce7252d8cce71afe7363ad1c26f7aa8419a4f79cd5edc3e3"
+    "size": 254178772,
+    "sha256": "6f301bcb59f622212da6be413f346ffda51e99482abdb6fed580661980e36ae1"
    },
    {
     "name": "saiki_dry.mcworld",
-    "size": 247689067,
-    "sha256": "aa4899d7f413d203f38a5c813f822b2bdc1452241c57155aa30cab14b2e04df7"
+    "size": 248727808,
+    "sha256": "6af5d8a0a666435e7d830bc2ed8a0a268cf9824e026954cbd1ca0aea2160ef42"
    }
   ]
  },
