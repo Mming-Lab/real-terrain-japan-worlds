@@ -211,7 +211,7 @@
 | 大毛島・島田島 1/2 | － | 鳴門市 | 1/2・7.3×9.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/naruto-20261230b/naruto.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/naruto-20261230b/naruto_dry.mcworld) | [詳細](credits/naruto.md) |
 | 伊島 1/2 | － | 阿南市 | 1/2・4.7×4.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ishima-20261230b/ishima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ishima-20261230b/ishima_dry.mcworld) | [詳細](credits/ishima.md) |
 | 出羽島 1/2 | － | 牟岐町 | 1/2・2.6×2.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tebajima-20261230b/tebajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tebajima-20261230b/tebajima_dry.mcworld) | [詳細](credits/tebajima.md) |
-| 竹ヶ島 1/2 | － | 海陽町 | 1/2・2.8×3.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takegashima-20261230/takegashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takegashima-20261230/takegashima_dry.mcworld) | [詳細](credits/takegashima.md) |
+| 竹ヶ島 1/2 | － | 海陽町 | 1/2・2.8×3.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takegashima-20261230b/takegashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/takegashima-20261230b/takegashima_dry.mcworld) | [詳細](credits/takegashima.md) |
 
 #### 香川県
 

@@ -792,20 +792,20 @@
   ]
  },
  "takegashima": {
-  "tag": "takegashima-20261230",
+  "tag": "takegashima-20261230b",
   "date": "2026-12-30",
   "title": "竹ヶ島 1/2",
   "scale_range": "1/2・2.8×3.0 km",
   "assets": [
    {
     "name": "takegashima.mcworld",
-    "size": 13349401,
-    "sha256": "402e8cbbef5a96c6cfb5ea17dc9b2e2d038becf8eb633a34d17d746a958030e5"
+    "size": 13240641,
+    "sha256": "18a9a105ed1fb41bf62cc24ef1d4c6c9c0df4e97656fcad1aae30dccdbd0eaac"
    },
    {
     "name": "takegashima_dry.mcworld",
-    "size": 13083701,
-    "sha256": "5dfd2eee6294b1507d0bc8d54d7cd9c803f14356e29d8cd4415a43d376a0c6c3"
+    "size": 13006046,
+    "sha256": "5a7b0380642b13acfed0e9d2e958a6b058613b41be4f8e5d0d560854acfa6893"
    }
   ]
  },
