@@ -2070,20 +2070,20 @@
   ]
  },
  "miyako": {
-  "tag": "miyako-20261230",
-  "date": "2026-12-30",
+  "tag": "miyako-20261231",
+  "date": "2026-12-31",
   "title": "宮古島・池間島・伊良部島 1/4",
   "scale_range": "1/4・35.8×29.4 km",
   "assets": [
    {
     "name": "miyako.mcworld",
-    "size": 395458782,
-    "sha256": "6886465be0c1ade2dfdd106a726937107d99d916d36a0936e78d88bb533adc1a"
+    "size": 396855885,
+    "sha256": "f06686ac9c3682b7da03f642c2aee14832aac52314ea151593c4a3e63b2ef221"
    },
    {
     "name": "miyako_dry.mcworld",
-    "size": 387739372,
-    "sha256": "4b984c4f465a18a2f007ff8dd7c99fbc0a59fccd7215cb1a31e8ac74bebe4a71"
+    "size": 389259676,
+    "sha256": "fe1da9800fd0b0fd8c66729d16629053daa596a5f75214e39a1c24e78986bdbe"
    }
   ]
  },
