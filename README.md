@@ -257,7 +257,7 @@
 |---|---|---|---|---|---|
 | 高島・神集島 1/2 | 玄海諸島 | 唐津市 | 1/2・4.8×9.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kashiwajima-20261230/kashiwajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kashiwajima-20261230/kashiwajima_dry.mcworld) | [詳細](credits/kashiwajima.md) |
 | 加唐島・松島・小川島・加部島 1/2 | 玄海諸島（加部島以外） | 唐津市 | 1/2・8.3×10.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261230b/kakarashima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kakarashima-20261230b/kakarashima_dry.mcworld) | [詳細](credits/kakarashima.md) |
-| 馬渡島・向島 1/2 | 玄海諸島 | 唐津市 | 1/2・5.7×12.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261230/madarajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261230/madarajima_dry.mcworld) | [詳細](credits/madarajima.md) |
+| 馬渡島・向島 1/2 | 玄海諸島 | 唐津市 | 1/2・5.7×12.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261230b/madarajima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/madarajima-20261230b/madarajima_dry.mcworld) | [詳細](credits/madarajima.md) |
 
 #### 長崎県
 

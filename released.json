@@ -864,20 +864,20 @@
   ]
  },
  "madarajima": {
-  "tag": "madarajima-20261230",
+  "tag": "madarajima-20261230b",
   "date": "2026-12-30",
   "title": "馬渡島・向島 1/2",
   "scale_range": "1/2・5.7×12.5 km",
   "assets": [
    {
     "name": "madarajima.mcworld",
-    "size": 99660517,
-    "sha256": "5cb6cccf215a2bc12b07b3dfd27921d51e2b6cbb149279bf457a7e4ded6e205c"
+    "size": 99665176,
+    "sha256": "02ac8e6715220a477624c81113de02bf2ba9703b174f2f9e34a92f5d6e941c44"
    },
    {
     "name": "madarajima_dry.mcworld",
-    "size": 96929214,
-    "sha256": "bc32a6a877d21df2faeb398047c57dae27f38dfe492d54ba4d49b1e5e05eb652"
+    "size": 97005844,
+    "sha256": "12795cd689fbdc04fd004d88d685d99ce84bcb0708e24be704a68149dc7c6af9"
    }
   ]
  },
