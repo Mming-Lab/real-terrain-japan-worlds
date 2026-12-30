@@ -576,20 +576,20 @@
   ]
  },
  "okinoerabu": {
-  "tag": "okinoerabu-20261230",
+  "tag": "okinoerabu-20261230b",
   "date": "2026-12-30",
   "title": "沖永良部島 1/4",
   "scale_range": "1/4・23.0×16.5 km",
   "assets": [
    {
     "name": "okinoerabu.mcworld",
-    "size": 109231156,
-    "sha256": "34b2b4db9b61672cf405cef2ba1709192257c5c3215fc227246f1721904cf53c"
+    "size": 110367118,
+    "sha256": "6c9f35a9e282189e3943680b16d91124fd94532786d1f57a9562faf1ce14a3b1"
    },
    {
     "name": "okinoerabu_dry.mcworld",
-    "size": 104518834,
-    "sha256": "dff3d1234609f1ddfe05ee5c5e4c9bd76204ced91eb65ae914db9ecc102568f2"
+    "size": 105649589,
+    "sha256": "61b829dac01c9494027fb6be37bb4608fb467da232e841c3a253a79a0b943c0d"
    }
   ]
  },
