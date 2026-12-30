@@ -1728,20 +1728,20 @@
   ]
  },
  "dogo": {
-  "tag": "dogo-20261230",
-  "date": "2026-12-30",
+  "tag": "dogo-20261231",
+  "date": "2026-12-31",
   "title": "隠岐の島後 1/4",
   "scale_range": "1/4・21.0×23.0 km",
   "assets": [
    {
     "name": "dogo.mcworld",
-    "size": 234866919,
-    "sha256": "b4b8fe43f34eeed9a3c24e10e34a17225989b6682a67e433c36f5b1d6a7239a4"
+    "size": 235950374,
+    "sha256": "21c04bc768ca7bc11d15c452fa89ad2b972476511da98c98c277e452c94cb999"
    },
    {
     "name": "dogo_dry.mcworld",
-    "size": 232361270,
-    "sha256": "d4117b674c5ba755bad0d423de5f070741a20e80bf6337918ffd040687093235"
+    "size": 233660147,
+    "sha256": "233ff8902d98939300e2a892a346ac7d1527d8c46340708fdd2f6b3bbd83550e"
    }
   ]
  },
