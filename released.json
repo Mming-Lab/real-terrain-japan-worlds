@@ -1998,20 +1998,20 @@
   ]
  },
  "kujukushima": {
-  "tag": "kujukushima-20261230",
-  "date": "2026-12-30",
+  "tag": "kujukushima-20261231",
+  "date": "2026-12-31",
   "title": "黒島・高島（佐世保市） 1/2",
   "scale_range": "1/2・11.1×10.6 km",
   "assets": [
    {
     "name": "kujukushima.mcworld",
-    "size": 175678541,
-    "sha256": "4264532f8cbacf2f8e5ae63d0859df976c56097bd4afe5276192880717a5cfd4"
+    "size": 175460133,
+    "sha256": "388d461e67039030ecc92a275f8c8eb549625d61bff5e5949a201f3cbfb6902d"
    },
    {
     "name": "kujukushima_dry.mcworld",
-    "size": 172119783,
-    "sha256": "8e9b582e08627e66dec055202360a061beebf3d9bae619e086f998f4bdc68a82"
+    "size": 171972682,
+    "sha256": "ad2d53be249ee2d39f3bfd6a7c4b2e60f4c06d8fc554df1a09032b5a05227a37"
    }
   ]
  },
