@@ -972,20 +972,20 @@
   ]
  },
  "shiwaku": {
-  "tag": "shiwaku-20261230",
+  "tag": "shiwaku-20261230b",
   "date": "2026-12-30",
   "title": "塩飽諸島（広島・本島・小手島・岩黒島） 1/2",
   "scale_range": "1/2・20.0×10.9 km",
   "assets": [
    {
     "name": "shiwaku.mcworld",
-    "size": 346067014,
-    "sha256": "a98c873524352631f7dbb26b71317c9d7d14c4b58f4f849df1a146cc7d5f0c78"
+    "size": 344069112,
+    "sha256": "d7d18963fc06c15bfa665e7241ce5deb06f8c7c1acff33d086e1513fae6186d3"
    },
    {
     "name": "shiwaku_dry.mcworld",
-    "size": 341916397,
-    "sha256": "a2fea29fb67ed9634f3d5f04d123572bb2558ce9db7d4051f30b17ecdd492c99"
+    "size": 339926779,
+    "sha256": "5eb5430514c47fd44bd4761b7f0983a8e26d4d3ecc4454f0add13e6abbb9a094"
    }
   ]
  },
