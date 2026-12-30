@@ -36,20 +36,20 @@
   ]
  },
  "niijima": {
-  "tag": "niijima-20261230",
+  "tag": "niijima-20261230b",
   "date": "2026-12-30",
   "title": "新島・式根島 1/2",
   "scale_range": "1/2・11.8×16.7 km",
   "assets": [
    {
     "name": "niijima.mcworld",
-    "size": 258248406,
-    "sha256": "cd898fe113258e417d295e07ca92a7ed30fd58fff66d66248d3fe1e579f3d65b"
+    "size": 258494157,
+    "sha256": "846f0edbec521f83e284b6c2bb79305f41cf8dc34b919654ad55ae7525f2d5db"
    },
    {
     "name": "niijima_dry.mcworld",
-    "size": 247371605,
-    "sha256": "c62e38b521db9c23aaf1a5812c9b0e4d20b8b3f788d22214ac8bbfe2a829ff65"
+    "size": 247626665,
+    "sha256": "085bd20cf6777856af6c644ac23e221c14ba163390468556a6c6ffe08112f21f"
    }
   ]
  },
