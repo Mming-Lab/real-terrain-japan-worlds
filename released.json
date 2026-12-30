@@ -2232,20 +2232,20 @@
   ]
  },
  "rebun": {
-  "tag": "rebun-20261224b",
-  "date": "2026-12-24",
+  "tag": "rebun-20261231",
+  "date": "2026-12-31",
   "title": "礼文島 1/2",
   "scale_range": "1/2・10.1×23.2 km",
   "assets": [
    {
     "name": "rebun.mcworld",
-    "size": 407674067,
-    "sha256": "ba21207ce873f04f38a1a98b68f72f360b0b78e246197575ca465de6692e4f62"
+    "size": 396721604,
+    "sha256": "87e2230f15310fe4de913658625530462df19ff6c03c82ce5a4b17c7a2868276"
    },
    {
     "name": "rebun_dry.mcworld",
-    "size": 387224056,
-    "sha256": "51a25b5037effae41755fe1e2a57bc8ab2d35399bfa9d8d59230fe7347894ea6"
+    "size": 390479611,
+    "sha256": "33c13aede4e118ee2927e89f25c4ccf8200724dc802e0fca6640e5ffda050820"
    }
   ]
  },
