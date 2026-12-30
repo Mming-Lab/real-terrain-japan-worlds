@@ -630,20 +630,20 @@
   ]
  },
  "nachinakanoshima": {
-  "tag": "nachinakanoshima-20261230",
+  "tag": "nachinakanoshima-20261230b",
   "date": "2026-12-30",
   "title": "中の島 1/2",
   "scale_range": "1/2・2.8×2.8 km",
   "assets": [
    {
     "name": "nachinakanoshima.mcworld",
-    "size": 12987098,
-    "sha256": "48b7fba7bf9102af5f3420c7578141859f911c51fac78db007380b53833bc6b0"
+    "size": 12841525,
+    "sha256": "28d6bd4000dd4dd167cc0e84bb0cfc73d26542426e6c14c56e88f26d5bf2570e"
    },
    {
     "name": "nachinakanoshima_dry.mcworld",
-    "size": 12820217,
-    "sha256": "f6bb675855228b68034e71857805bb7b6188d09c11e80554ac7e1d7aaa9bf45c"
+    "size": 12688410,
+    "sha256": "6c46c1a4fc51c45b386c2a1912eaa00b318922669d72c23d928b3d13c648ae74"
    }
   ]
  },
