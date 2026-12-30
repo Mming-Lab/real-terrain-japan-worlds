@@ -74,7 +74,7 @@
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
 | 大島 1/2 | － | 気仙沼市 | 1/2・5.2×8.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kesennuma_oshima-20261231/kesennuma_oshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kesennuma_oshima-20261231/kesennuma_oshima_dry.mcworld) | [詳細](credits/kesennuma_oshima.md) |
-| 浦戸諸島 1/2 | － | 塩竈市 | 1/2・7.7×6.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/urato-20261230/urato.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/urato-20261230/urato_dry.mcworld) | [詳細](credits/urato.md) |
+| 浦戸諸島 1/2 | － | 塩竈市 | 1/2・7.7×6.9 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/urato-20261231/urato.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/urato-20261231/urato_dry.mcworld) | [詳細](credits/urato.md) |
 
 #### 山形県
 
