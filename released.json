@@ -504,20 +504,20 @@
   ]
  },
  "kuchinoerabu": {
-  "tag": "kuchinoerabu-20261230",
+  "tag": "kuchinoerabu-20261230b",
   "date": "2026-12-30",
   "title": "口永良部島 1/4",
   "scale_range": "1/4・15.9×11.5 km",
   "assets": [
    {
     "name": "kuchinoerabu.mcworld",
-    "size": 49189338,
-    "sha256": "a222b5fcc74d5aca5ba77130b2e370f1310e345271ba15f790db43a5968413fa"
+    "size": 49909517,
+    "sha256": "36ae60f904da0bfdf276c8304a44b195f5b2ff23ecbd771926e68b5a7943551a"
    },
    {
     "name": "kuchinoerabu_dry.mcworld",
-    "size": 46294611,
-    "sha256": "cb6f840cc40f6c2c865aa3ff31d3baadf52ce3216825701cf0371df7ca8b2604"
+    "size": 47010002,
+    "sha256": "f005d80ed4f67049b50983be15a2eebed5ca92248d77a5e06186fa22bad402f6"
    }
   ]
  },
