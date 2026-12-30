@@ -594,20 +594,20 @@
   ]
  },
  "yoron": {
-  "tag": "yoron-20261230",
+  "tag": "yoron-20261230b",
   "date": "2026-12-30",
   "title": "与論島 1/2",
   "scale_range": "1/2・10.2×9.4 km",
   "assets": [
    {
     "name": "yoron.mcworld",
-    "size": 116203339,
-    "sha256": "977a343c4f3fc7243799c9738e27b98a6f0e60a148acc79967929ef930bb8d22"
+    "size": 116810504,
+    "sha256": "2818ed86c83eee2540b4e9e4c6f3bb3b8934542b04f0ce72170fd975ee65f3a4"
    },
    {
     "name": "yoron_dry.mcworld",
-    "size": 110855748,
-    "sha256": "2fa1dec15439561a50d1cb73bfe41570276cdc75fe16f025010dbc5bc788ec0e"
+    "size": 111464359,
+    "sha256": "88f80b449dc2a57280654f48418ebf247abc5164eb4385a0bd60483be9abbf41"
    }
   ]
  },

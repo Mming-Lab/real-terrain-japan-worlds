@@ -326,7 +326,7 @@
 | 喜界島 1/2 | 奄美群島 | 喜界町 | 1/2・15.9×15.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikaijima-20261230b/kikaijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/kikaijima-20261230b/kikaijima_dry.mcworld) | [詳細](credits/kikaijima.md) |
 | 徳之島 1/4 | 奄美群島 | 徳之島町・天城町・伊仙町 | 1/4・19.6×29.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tokunoshima-20261230/tokunoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tokunoshima-20261230/tokunoshima_dry.mcworld) | [詳細](credits/tokunoshima.md) |
 | 沖永良部島 1/4 | 奄美群島 | 和泊町・知名町 | 1/4・23.0×16.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/okinoerabu-20261230b/okinoerabu.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/okinoerabu-20261230b/okinoerabu_dry.mcworld) | [詳細](credits/okinoerabu.md) |
-| 与論島 1/2 | 奄美群島 | 与論町 | 1/2・10.2×9.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yoron-20261230/yoron.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yoron-20261230/yoron_dry.mcworld) | [詳細](credits/yoron.md) |
+| 与論島 1/2 | 奄美群島 | 与論町 | 1/2・10.2×9.4 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yoron-20261230b/yoron.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/yoron-20261230b/yoron_dry.mcworld) | [詳細](credits/yoron.md) |
 
 「アドオン入り」のワールドには、ワールドの高さを広げるアドオン（ビヘイビアーパック）が入っています。山の高い所が標準の高さの上限（y=320）を超えるためです。アドオンは外さないでください。
 
