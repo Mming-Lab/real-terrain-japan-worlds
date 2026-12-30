@@ -283,7 +283,7 @@
 |---|---|---|---|---|---|
 | 大矢野島・湯島・維和島・戸馳島 1/2 | － | 上天草市・宇城市 | 1/2・19.0×12.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oyano-20261230b/oyano.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/oyano-20261230b/oyano_dry.mcworld) | [詳細](credits/oyano.md) |
 | 天草上島・御所浦島・獅子島 1/4 | － | 上天草市・天草市・長島町（鹿児島県） | 1/4・27.1×36.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/goshoura-20261230b/goshoura.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/goshoura-20261230b/goshoura_dry.mcworld) | [詳細](credits/goshoura.md) |
-| 天草下島 1/4 | － | 天草市・苓北町 | 1/4・27.3×46.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shimoshima-20261230/shimoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shimoshima-20261230/shimoshima_dry.mcworld) | [詳細](credits/shimoshima.md) |
+| 天草下島 1/4 | － | 天草市・苓北町 | 1/4・27.3×46.3 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shimoshima-20261230b/shimoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/shimoshima-20261230b/shimoshima_dry.mcworld) | [詳細](credits/shimoshima.md) |
 
 #### 大分県
 
