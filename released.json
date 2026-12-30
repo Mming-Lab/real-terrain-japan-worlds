@@ -1368,20 +1368,20 @@
   ]
  },
  "oronoshima": {
-  "tag": "oronoshima-20261230",
-  "date": "2026-12-30",
+  "tag": "oronoshima-20261231",
+  "date": "2026-12-31",
   "title": "小呂島 1/2",
   "scale_range": "1/2・2.5×3.3 km",
   "assets": [
    {
     "name": "oronoshima.mcworld",
-    "size": 11925156,
-    "sha256": "41b31e5ad8152d206c17980fcdec9ac9d21db192ce01a465de60d06016441fd2"
+    "size": 11864056,
+    "sha256": "5c0456f0b3b86262b9e594af6c5219b7c91c7a6e0d8e13a1b4abb0a127756e62"
    },
    {
     "name": "oronoshima_dry.mcworld",
-    "size": 11453388,
-    "sha256": "aa56aa429788ad2cd3947c0786f798515a730496e33c7b75fa48fe34b3d2b104"
+    "size": 11455039,
+    "sha256": "3112028ee1b06e137b6ff4cc849b03715fe2b86667b5ab84db847e13a8861593"
    }
   ]
  },
