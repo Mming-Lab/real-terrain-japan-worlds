@@ -2034,20 +2034,20 @@
   ]
  },
  "omijima": {
-  "tag": "omijima-20261230",
-  "date": "2026-12-30",
+  "tag": "omijima-20261231",
+  "date": "2026-12-31",
   "title": "青海島 1/2",
   "scale_range": "1/2・10.8×6.5 km",
   "assets": [
    {
     "name": "omijima.mcworld",
-    "size": 114605086,
-    "sha256": "ae23c611cbde8672c446fef87715395c6725bd755ec07b5b2f074b80e6cb6a0e"
+    "size": 114163126,
+    "sha256": "7f31decdd9611cb396399e7e0b58d856a6d2be1b3ea6269eb1d706ad542a20f4"
    },
    {
     "name": "omijima_dry.mcworld",
-    "size": 112406281,
-    "sha256": "77754ddc27dd8ee8bf57365d99f68a473b5d0d1052ab4187dfa135466a73691c"
+    "size": 112201132,
+    "sha256": "f40f732278753a6211ff6080df9b9fd48f48895140c48342c3df719e3dc2ce2f"
    }
   ]
  },
