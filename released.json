@@ -378,20 +378,20 @@
   ]
  },
  "akusekijima": {
-  "tag": "akusekijima-20261230",
+  "tag": "akusekijima-20261230b",
   "date": "2026-12-30",
   "title": "悪石島 1/2",
   "scale_range": "1/2・8.4×8.8 km",
   "assets": [
    {
     "name": "akusekijima.mcworld",
-    "size": 45673127,
-    "sha256": "4000d5ed798af4b81504236b01b3f5d3688130b5d623118e7934624c8f6f46be"
+    "size": 45878141,
+    "sha256": "29b3a8ff4e720a1eb6ab5871952d03fb2b36d27da6fd5f443199e953843f1220"
    },
    {
     "name": "akusekijima_dry.mcworld",
-    "size": 42762002,
-    "sha256": "510ce4cbb99264c2b9c67ae81f4e88a51dbb70a61231a02e1e906b7ef11de1f0"
+    "size": 42975889,
+    "sha256": "9083eec9956aebeacc8723c04a3fabbbd99e8b7d58cd215e6178446de8239ac9"
    }
   ]
  },
