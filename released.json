@@ -2142,20 +2142,20 @@
   ]
  },
  "osakikamijima": {
-  "tag": "osakikamijima-20261230",
-  "date": "2026-12-30",
+  "tag": "osakikamijima-20261231",
+  "date": "2026-12-31",
   "title": "大崎上島 1/2",
   "scale_range": "1/2・13.0×10.8 km",
   "assets": [
    {
     "name": "osakikamijima.mcworld",
-    "size": 249841958,
-    "sha256": "08c15412b044b0a8a57b431cc1fd3c5cfa2f9cde708412f30f3d9d50c3844740"
+    "size": 245405137,
+    "sha256": "758ab52d7de2fe3b3bf928b15c96bf8875cff7b3f6e2d13d2c4998a326fb3014"
    },
    {
     "name": "osakikamijima_dry.mcworld",
-    "size": 246356519,
-    "sha256": "3b348e1ecb553b7bdc579da3730f6400659dd0942fde38fb860efb14241b1c24"
+    "size": 242098110,
+    "sha256": "07f5b21d3cfd9b4e667903c3ecd629206d883d59c584b9a99d82ca761841a875"
    }
   ]
  },
