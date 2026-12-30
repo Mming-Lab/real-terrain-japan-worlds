@@ -144,20 +144,20 @@
   ]
  },
  "aogashima": {
-  "tag": "aogashima-20261230",
+  "tag": "aogashima-20261230b",
   "date": "2026-12-30",
   "title": "青ヶ島 1/2",
   "scale_range": "1/2・6.0×6.0 km",
   "assets": [
    {
     "name": "aogashima.mcworld",
-    "size": 39519898,
-    "sha256": "885dec11455168d611d4f54d197b33913bdcf9ebcd3b86377ac9b9e217873213"
+    "size": 39455858,
+    "sha256": "e6b92334bdc8d717227777e26abb0ace0fd53cd380c31824889590520ebdb96b"
    },
    {
     "name": "aogashima_dry.mcworld",
-    "size": 37150431,
-    "sha256": "3a122b55afd38e3af68372c67379d9065e07a4a74291fab1282abba3477342fe"
+    "size": 37088599,
+    "sha256": "a6960bbfae422d131c353373cba9f55bb61cfae6734b376e6b7b517e79cf4758"
    }
   ]
  },
