@@ -2088,20 +2088,20 @@
   ]
  },
  "nakadori": {
-  "tag": "nakadori-20261224",
-  "date": "2026-12-24",
+  "tag": "nakadori-20261230",
+  "date": "2026-12-30",
   "title": "中通島・若松島 1/4",
   "scale_range": "1/4・24.4×41.0 km",
   "assets": [
    {
     "name": "nakadori.mcworld",
-    "size": 412501505,
-    "sha256": "f90a4be5cf39c2f0e012074b2fa6601d0f86192578acdc8857e7e889251cf2fa"
+    "size": 411700518,
+    "sha256": "6832a160f9282cb53d1f1b864ce980ec87e909f70720bca8a00f957a49b85af2"
    },
    {
     "name": "nakadori_dry.mcworld",
-    "size": 406410545,
-    "sha256": "b96be300bca14e259301c8ad7bbd226059f8de17a0b26e9ad20d99b433f7978a"
+    "size": 405559561,
+    "sha256": "8969222e4cccb66299c66119ab7048655d9359ddf1e446b7e4e914059f303cbe"
    }
   ]
  },
