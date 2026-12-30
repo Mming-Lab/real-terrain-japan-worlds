@@ -2124,20 +2124,20 @@
   ]
  },
  "okinoshima": {
-  "tag": "okinoshima-20261230",
-  "date": "2026-12-30",
+  "tag": "okinoshima-20261231",
+  "date": "2026-12-31",
   "title": "沖の島・鵜来島 1/2",
   "scale_range": "1/2・11.0×14.5 km",
   "assets": [
    {
     "name": "okinoshima.mcworld",
-    "size": 169098269,
-    "sha256": "6864014eb63b15debf48cbd199078f58606e8455c0ac8898733bc72c21130f8b"
+    "size": 169162522,
+    "sha256": "1f723e7e0fe99d62e16645cc3e269860b2370ecb50db8584af6e08ee450546de"
    },
    {
     "name": "okinoshima_dry.mcworld",
-    "size": 158176704,
-    "sha256": "526bfac2e6ec708054c251e1e0a90fc581016a001438f7bba121589490fa2638"
+    "size": 158235918,
+    "sha256": "ed2bc6f7de8693113b6b1edff71401bc18ce37eaff1c0021b9f083535803fa33"
    }
   ]
  },
