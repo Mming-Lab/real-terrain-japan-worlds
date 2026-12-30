@@ -134,7 +134,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 佐久島・日間賀島・篠島 1/2 | － | 西尾市・南知多町 | 1/2・7.4×10.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/mikawa-20261230/mikawa.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/mikawa-20261230/mikawa_dry.mcworld) | [詳細](credits/mikawa.md) |
+| 佐久島・日間賀島・篠島 1/2 | － | 西尾市・南知多町 | 1/2・7.4×10.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/mikawa-20261231/mikawa.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/mikawa-20261231/mikawa_dry.mcworld) | [詳細](credits/mikawa.md) |
 
 ### 近畿
 

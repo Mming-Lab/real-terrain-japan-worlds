@@ -1908,20 +1908,20 @@
   ]
  },
  "mikawa": {
-  "tag": "mikawa-20261230",
-  "date": "2026-12-30",
+  "tag": "mikawa-20261231",
+  "date": "2026-12-31",
   "title": "佐久島・日間賀島・篠島 1/2",
   "scale_range": "1/2・7.4×10.1 km",
   "assets": [
    {
     "name": "mikawa.mcworld",
-    "size": 112148526,
-    "sha256": "abacaa08c4d332147aebe0eccc77d8b1f4697dff1f6eda678067428d5ee61021"
+    "size": 112101962,
+    "sha256": "49694497f892d62cc9584359de7f90ba8e3adde84d05585fc35260b0d0b49cb2"
    },
    {
     "name": "mikawa_dry.mcworld",
-    "size": 110464621,
-    "sha256": "5684e84bd7b7f05958998c441a55c4ac14408c538dbf25abe07613c8aeb32d4a"
+    "size": 110501126,
+    "sha256": "a07fcdc9ccc5054cc39a5d0adfbbaeb641da99a69c21571bbe4f900e806c61aa"
    }
   ]
  },
