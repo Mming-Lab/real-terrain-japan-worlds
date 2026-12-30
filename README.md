@@ -200,7 +200,7 @@
 | 青海島 1/2 | － | 長門市 | 1/2・10.8×6.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/omijima-20261230/omijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/omijima-20261230/omijima_dry.mcworld) | [詳細](credits/omijima.md) |
 | 彦島・竹ノ子島・六連島・馬島・藍島 1/2 | 響灘諸島（六連島） | 下関市・北九州市（福岡県） | 1/2・14.1×13.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261230/hikoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hikoshima-20261230/hikoshima_dry.mcworld) | [詳細](credits/hikoshima.md) |
 | 角島 1/2 | － | 下関市 | 1/2・6.0×5.7 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsunoshima-20261230/tsunoshima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tsunoshima-20261230/tsunoshima_dry.mcworld) | [詳細](credits/tsunoshima.md) |
-| 蓋井島 1/2 | 響灘諸島 | 下関市 | 1/2・4.3×4.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261230/futaoijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261230/futaoijima_dry.mcworld) | [詳細](credits/futaoijima.md) |
+| 蓋井島 1/2 | 響灘諸島 | 下関市 | 1/2・4.3×4.6 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261230b/futaoijima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/futaoijima-20261230b/futaoijima_dry.mcworld) | [詳細](credits/futaoijima.md) |
 
 ### 四国
 

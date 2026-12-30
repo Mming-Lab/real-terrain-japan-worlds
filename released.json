@@ -684,20 +684,20 @@
   ]
  },
  "futaoijima": {
-  "tag": "futaoijima-20261230",
+  "tag": "futaoijima-20261230b",
   "date": "2026-12-30",
   "title": "蓋井島 1/2",
   "scale_range": "1/2・4.3×4.6 km",
   "assets": [
    {
     "name": "futaoijima.mcworld",
-    "size": 29465201,
-    "sha256": "5358591fa2f13496035245fcb8df3b28099b884d93879cb740e0a0fc201daa4f"
+    "size": 29475821,
+    "sha256": "704e34a16edd9d057d7767791d0160fcd919e3e65aa95af1f11b59688dd02aa2"
    },
    {
     "name": "futaoijima_dry.mcworld",
-    "size": 28686416,
-    "sha256": "ad40d289e3cbeefcebdce8eb46730b7015656ac5b43a9d84144fd8a70e117873"
+    "size": 28762426,
+    "sha256": "2c655abb0a30fb338e796ac2d2dbca9440db5a38e598b4796db60b3aae4e355f"
    }
   ]
  },
