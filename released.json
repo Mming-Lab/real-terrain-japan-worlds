@@ -1782,20 +1782,20 @@
   ]
  },
  "ieshima": {
-  "tag": "ieshima-20261230",
-  "date": "2026-12-30",
+  "tag": "ieshima-20261231",
+  "date": "2026-12-31",
   "title": "家島・坊勢島・西島 1/2",
   "scale_range": "1/2・11.6×7.6 km",
   "assets": [
    {
     "name": "ieshima.mcworld",
-    "size": 135203558,
-    "sha256": "cf4707f0e9980b9a3de004ac00de4286d6e6c9a5b6611e92e8200ecf17bd09aa"
+    "size": 135319026,
+    "sha256": "d625ed3e31879993aa8c3bea6071c707ead40a7480378c1a934a1b8a01487626"
    },
    {
     "name": "ieshima_dry.mcworld",
-    "size": 133678734,
-    "sha256": "69be04c40182efe861975a8bc684a351f2a9b32ebe5f57cb56587ea21b484a91"
+    "size": 133814500,
+    "sha256": "c371fe1533767de0cc9b7b07891eeb4159337429057d5c847c0b134b64d97ec8"
    }
   ]
  },
