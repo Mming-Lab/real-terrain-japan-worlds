@@ -1566,20 +1566,20 @@
   ]
  },
  "nushima": {
-  "tag": "nushima-20261230",
-  "date": "2026-12-30",
+  "tag": "nushima-20261231",
+  "date": "2026-12-31",
   "title": "沼島 1/2",
   "scale_range": "1/2・3.8×4.5 km",
   "assets": [
    {
     "name": "nushima.mcworld",
-    "size": 25339617,
-    "sha256": "7d981a3adbe455d8fdf6cb73608a0fd4a6f8e3a761ff809bc8f7f437a35b0a88"
+    "size": 25318158,
+    "sha256": "01c11e709d8a991f23d789421658d1d3d8828b4ff2a28299b540f707cbdc33a2"
    },
    {
     "name": "nushima_dry.mcworld",
-    "size": 24892171,
-    "sha256": "1e94166281673271b680ead46211f7db60fd35bcecfaf75796f4088054b826d5"
+    "size": 24868710,
+    "sha256": "d167526e506320006c4492b8e885e9bb663bab48061b90a1b640e348a2405bbb"
    }
   ]
  },
