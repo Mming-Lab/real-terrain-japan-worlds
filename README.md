@@ -275,7 +275,7 @@
 | 小値賀島・宇久島・大島・野崎島 1/2 | － | 小値賀町・佐世保市 | 1/2・15.8×17.5 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ojika-20261230b/ojika.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/ojika-20261230b/ojika_dry.mcworld) | [詳細](credits/ojika.md) |
 | 中通島・若松島 1/4 | － | 新上五島町 | 1/4・24.4×41.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nakadori-20261230/nakadori.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/nakadori-20261230/nakadori_dry.mcworld) | [詳細](credits/nakadori.md) |
 | 奈留島・椛島 1/2 | － | 五島市 | 1/2・14.6×18.0 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/narushima-20261231/narushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/narushima-20261231/narushima_dry.mcworld) | [詳細](credits/narushima.md) |
-| 福江島・久賀島・嵯峨島 1/4 | － | 五島市 | 1/4・32.1×32.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fukue-20261230/fukue.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fukue-20261230/fukue_dry.mcworld) | [詳細](credits/fukue.md) |
+| 福江島・久賀島・嵯峨島 1/4 | － | 五島市 | 1/4・32.1×32.1 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fukue-20261231/fukue.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/fukue-20261231/fukue_dry.mcworld) | [詳細](credits/fukue.md) |
 
 #### 熊本県
 
