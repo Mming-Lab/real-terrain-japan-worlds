@@ -2772,20 +2772,20 @@
   ]
  },
  "nojiriko": {
-  "tag": "nojiriko-20261230",
+  "tag": "nojiriko-20261230b",
   "date": "2026-12-30",
   "title": "野尻湖 1/3",
   "scale_range": "1/3・11.5×11.5 km",
   "assets": [
    {
     "name": "nojiriko.mcworld",
-    "size": 133045659,
-    "sha256": "01898a4c2ffc75260551df52350d613fe9209925324788af6643c1484cb74c27"
+    "size": 128795272,
+    "sha256": "57af076a3d5b92f9076f83c48b9bc54d642b403adca6fc09c26ff7d7e3e44ff3"
    },
    {
     "name": "nojiriko_dry.mcworld",
-    "size": 133056871,
-    "sha256": "40718698c1e0ae544159427931172180da260ac26271a4d786e906802b7102d1"
+    "size": 128813924,
+    "sha256": "d344dcbcea0f3a93563ad3fb03987ee21ebf92c0b8ef8e1e3671b669cd2a64dd"
    }
   ]
  },
