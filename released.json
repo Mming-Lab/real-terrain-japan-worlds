@@ -612,20 +612,20 @@
   ]
  },
  "enoshima": {
-  "tag": "enoshima-20261230",
+  "tag": "enoshima-20261230b",
   "date": "2026-12-30",
   "title": "江の島 1/2",
   "scale_range": "1/2・3.2×2.6 km",
   "assets": [
    {
     "name": "enoshima.mcworld",
-    "size": 12930950,
-    "sha256": "231c7aa014daefb2cafb0b3f288888ac1aa698b831a5c9e5f0cdde15c4231039"
+    "size": 12857247,
+    "sha256": "37e6d05cf44c9ab71aaf7027ac29041cb8030bf73a0bd4c5252dd2d3e1acf2d9"
    },
    {
     "name": "enoshima_dry.mcworld",
-    "size": 12537135,
-    "sha256": "d70c1a8aeda3a57204a2cf96c6f40c9b0db36768028ccaa5dd84053f854c8fb4"
+    "size": 12531773,
+    "sha256": "27fd2491ef8c7434de810bc0098e5420ea614351d00ecb0c2e29016e454c8dbe"
    }
   ]
  },
