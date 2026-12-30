@@ -1008,20 +1008,20 @@
   ]
  },
  "goshoura": {
-  "tag": "goshoura-20261230",
+  "tag": "goshoura-20261230b",
   "date": "2026-12-30",
   "title": "天草上島・御所浦島・獅子島 1/4",
   "scale_range": "1/4・27.1×36.5 km",
   "assets": [
    {
     "name": "goshoura.mcworld",
-    "size": 444737776,
-    "sha256": "d2a2a6de87499f7dc27a75516735fe8827ba18a7bcc8c3ad09b6a85791ecaf6a"
+    "size": 449361460,
+    "sha256": "e051877b461feb56ad814cccb50fef5fbfa408f1439fa32819b5042d43226602"
    },
    {
     "name": "goshoura_dry.mcworld",
-    "size": 440478153,
-    "sha256": "9764adcb058b8fc1cce8392b3f95f1e15c36b7087d7f576980462277242436fa"
+    "size": 444979352,
+    "sha256": "bed8ddccabe8716a19deb14140c18ba9e889264269dc4f642f181c7681fc3af5"
    }
   ]
  },
