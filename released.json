@@ -396,20 +396,20 @@
   ]
  },
  "kodakarajima": {
-  "tag": "kodakarajima-20261230",
+  "tag": "kodakarajima-20261230b",
   "date": "2026-12-30",
   "title": "小宝島 1/2",
   "scale_range": "1/2・6.6×6.6 km",
   "assets": [
    {
     "name": "kodakarajima.mcworld",
-    "size": 47315191,
-    "sha256": "d2ab0ced7b46174cdc62890593ef63a65659513c53773f772507e72c44c3072c"
+    "size": 47343992,
+    "sha256": "253c656e5d6ae0f859e80d6e91b1055712d41a1c4424488c6569df9aa9d07827"
    },
    {
     "name": "kodakarajima_dry.mcworld",
-    "size": 44884900,
-    "sha256": "a153dab71a606809a74d260bec5b41bb04d39dd6b7d579a9749354dfee61e594"
+    "size": 44918320,
+    "sha256": "502ed2ac21cc059f8b654ff9cf097fd9d1130caa60345bcdf098b6cc61953a01"
    }
   ]
  },
