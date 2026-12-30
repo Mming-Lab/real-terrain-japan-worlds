@@ -2646,20 +2646,20 @@
   ]
  },
  "akan": {
-  "tag": "akan-20261229",
-  "date": "2026-12-29",
+  "tag": "akan-20261230",
+  "date": "2026-12-30",
   "title": "阿寒湖と雄阿寒岳・雌阿寒岳 1/4",
   "scale_range": "1/4・20.5×17.9 km",
   "assets": [
    {
     "name": "akan.mcworld",
-    "size": 212108823,
-    "sha256": "81b193b65cb7fbbacde671a7ae49fa21a255742f546a540285ce6a1553a99a0b"
+    "size": 207930830,
+    "sha256": "3da5b74af84714459762d6233ffdfe4abfaf097531870b09a7ed2b35d13afd21"
    },
    {
     "name": "akan_dry.mcworld",
-    "size": 212078973,
-    "sha256": "7d010621fea44eb590a886d0cd7d8f5dee68baea32f00af1bf249a2619805b90"
+    "size": 207882051,
+    "sha256": "a5020245e86c8f9d1a0bde12d999e0ac62e8d6396bda75ebcb3fa4e4a39e2c03"
    }
   ]
  },
