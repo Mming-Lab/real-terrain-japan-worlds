@@ -2592,20 +2592,20 @@
   ]
  },
  "kussharo": {
-  "tag": "kussharo-20261229",
-  "date": "2026-12-29",
+  "tag": "kussharo-20261230",
+  "date": "2026-12-30",
   "title": "屈斜路湖と摩周湖 1/4",
   "scale_range": "1/4・33.0×27.8 km",
   "assets": [
    {
     "name": "kussharo.mcworld",
-    "size": 575708666,
-    "sha256": "96b6ed675ab3d1f906c5dd8753422e6443677ab38082ff663fbecf4c1ae40076"
+    "size": 573631195,
+    "sha256": "d5e7cb83aa67b3f1bd9d43718d75e9c4a41c016f914fa8b5e53bee0023fa4e2d"
    },
    {
     "name": "kussharo_dry.mcworld",
-    "size": 574926529,
-    "sha256": "7e6187599265467e3161a8cfe71035a5c9fb32a8c761d594bb36e02a89563353"
+    "size": 572819101,
+    "sha256": "39c6e1458b13db63dd717aba6934d48fda801fc8b8aaa2ac18b9b412c8dc0da2"
    }
   ]
  },
