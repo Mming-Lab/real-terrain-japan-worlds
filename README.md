@@ -128,7 +128,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 初島 1/2 | － | 熱海市 | 1/2・3.1×2.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hatsushima-20261230/hatsushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hatsushima-20261230/hatsushima_dry.mcworld) | [詳細](credits/hatsushima.md) |
+| 初島 1/2 | － | 熱海市 | 1/2・3.1×2.8 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hatsushima-20261231/hatsushima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/hatsushima-20261231/hatsushima_dry.mcworld) | [詳細](credits/hatsushima.md) |
 
 #### 愛知県
 

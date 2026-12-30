@@ -1350,20 +1350,20 @@
   ]
  },
  "hatsushima": {
-  "tag": "hatsushima-20261230",
-  "date": "2026-12-30",
+  "tag": "hatsushima-20261231",
+  "date": "2026-12-31",
   "title": "初島 1/2",
   "scale_range": "1/2・3.1×2.8 km",
   "assets": [
    {
     "name": "hatsushima.mcworld",
-    "size": 11341235,
-    "sha256": "3f468f7e0605961a1d55bfa9066875639ae472a2eccf49fb6a051fb1572f85db"
+    "size": 11334063,
+    "sha256": "1069ac5f47e065f3780841bbaa3cd4eaaef3576ca1a3d5f31484aa659fecc1f8"
    },
    {
     "name": "hatsushima_dry.mcworld",
-    "size": 11016654,
-    "sha256": "e9f12507fa6756736846b9f99537c6870e97eaf60d1ae5e8367dbfea6603d7ba"
+    "size": 11012027,
+    "sha256": "34e2a1f072e4cdb5e6e053d057a2c801890eb1abda850ee15e58f969a0ac035c"
    }
   ]
  },
