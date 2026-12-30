@@ -2178,20 +2178,20 @@
   ]
  },
  "uoshima": {
-  "tag": "uoshima-20261224",
-  "date": "2026-12-24",
+  "tag": "uoshima-20261230",
+  "date": "2026-12-30",
   "title": "魚島・高井神島 1/2",
   "scale_range": "1/2・10.2×7.6 km",
   "assets": [
    {
     "name": "uoshima.mcworld",
-    "size": 112285885,
-    "sha256": "e78b71f6e14b9f8c53971408341d4105ee9a2ba4286994f0bbdb36edc6f1365a"
+    "size": 112602154,
+    "sha256": "2a675641106cf8396adc9fc7e916fcc57d6d43fbe8c1bef45a953959dec5bab6"
    },
    {
     "name": "uoshima_dry.mcworld",
-    "size": 110781930,
-    "sha256": "766cbb0684a214bcb11d81aa3a4f88ff472f8546ab75642fa8d8155a546970eb"
+    "size": 111099749,
+    "sha256": "d87106fecbdba55fc10895d8a0852486339364bcc88cf472296d7fad66f40570"
    }
   ]
  },
