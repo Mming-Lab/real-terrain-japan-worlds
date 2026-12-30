@@ -1926,20 +1926,20 @@
   ]
  },
  "tonaki": {
-  "tag": "tonaki-20261230",
-  "date": "2026-12-30",
+  "tag": "tonaki-20261231",
+  "date": "2026-12-31",
   "title": "渡名喜島 1/2",
   "scale_range": "1/2・4.5×5.8 km",
   "assets": [
    {
     "name": "tonaki.mcworld",
-    "size": 41435369,
-    "sha256": "20c29489e0b598ed2c36e17ab889a5e558f05b26f1d5f5daea6c1b5c96f1cdba"
+    "size": 41517015,
+    "sha256": "e602d05b6928eefa7e9118c5fc69513fd7f86b35d32fac4ca70a08a613a4466d"
    },
    {
     "name": "tonaki_dry.mcworld",
-    "size": 40819660,
-    "sha256": "b6c7fceaeba57ab6a84f6230336d4acde425c79cb0f4e46c830ad67b14120c91"
+    "size": 40918539,
+    "sha256": "06d5b95fc58455909e356ae39e0d47befc4e696f82286da29ed53531b0bb9876"
    }
   ]
  },
