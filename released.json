@@ -3078,20 +3078,20 @@
   ]
  },
  "kasumigaura": {
-  "tag": "kasumigaura-20261230",
+  "tag": "kasumigaura-20261230b",
   "date": "2026-12-30",
   "title": "霞ヶ浦・北浦 1/4",
   "scale_range": "1/4・41.0×31.0 km",
   "assets": [
    {
     "name": "kasumigaura.mcworld",
-    "size": 536168712,
-    "sha256": "913bc8ed4120d02bfd9837c0bdceb813b478fd6251dfcf9306fb4b82357e2be7"
+    "size": 540430310,
+    "sha256": "1eeefbb7155372c11c2dad0a962aacaad8a22931858cad2f165ad7507ade0ce4"
    },
    {
     "name": "kasumigaura_dry.mcworld",
-    "size": 534547468,
-    "sha256": "4c1d83e62f2938204a3958f44dbb9675baa1270bbeacc0fb59be459ade75d5c0"
+    "size": 538762809,
+    "sha256": "9c73961e62a44620f026ff9bacb36b7c1b94980eb385c44bd20af8cec0f7fc16"
    }
   ]
  },
