@@ -2016,20 +2016,20 @@
   ]
  },
  "kumejima": {
-  "tag": "kumejima-20261224b",
-  "date": "2026-12-24",
+  "tag": "kumejima-20261230",
+  "date": "2026-12-30",
   "title": "久米島 1/2",
   "scale_range": "1/2・18.6×13.2 km",
   "assets": [
    {
     "name": "kumejima.mcworld",
-    "size": 390073531,
-    "sha256": "f8548f59bc4aa17b1650f38abf2eeff8a20ddbf97907ca44c2867b80846192e4"
+    "size": 384839795,
+    "sha256": "0a78bbb53b8bb5a0d95d014e93859d622ffbdbbf463c7e12fc520826823edf1b"
    },
    {
     "name": "kumejima_dry.mcworld",
-    "size": 372829171,
-    "sha256": "a8d05289e5f478e5ca13d9aab2f51868ae32e8684d4ff8561f53f26dfc29b533"
+    "size": 367700435,
+    "sha256": "3ae938663202e9b98725d1a3316fc4eeda3a2e498ab75b605fad7e6b59407dbc"
    }
   ]
  },
