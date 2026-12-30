@@ -72,20 +72,20 @@
   ]
  },
  "kozushima": {
-  "tag": "kozushima-20261230",
+  "tag": "kozushima-20261230b",
   "date": "2026-12-30",
   "title": "神津島 1/2",
   "scale_range": "1/2・9.5×11.5 km",
   "assets": [
    {
     "name": "kozushima.mcworld",
-    "size": 116294714,
-    "sha256": "d52dcfa0ab470da3154afd340ffd12b998d8f80093311ba6dd1ee91d0d4464d1"
+    "size": 116719979,
+    "sha256": "c5d25477ddfa585064249d2efa8443e89e19d3b278909e8e0bc880905aa397c6"
    },
    {
     "name": "kozushima_dry.mcworld",
-    "size": 113348587,
-    "sha256": "f7a5632fbc051f4f65664d28b542001d2c43d8b412b7a048a524229fda91b70c"
+    "size": 113778049,
+    "sha256": "bc8626eba828fc9dfa27fa2165e448c1f49f95e9532a6a80758d6e10761be0c8"
    }
   ]
  },
