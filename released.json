@@ -2394,20 +2394,20 @@
   ]
  },
  "yonaguni": {
-  "tag": "yonaguni-20261224",
-  "date": "2026-12-24",
+  "tag": "yonaguni-20261231",
+  "date": "2026-12-31",
   "title": "与那国島 1/2",
   "scale_range": "1/2・13.0×6.1 km",
   "assets": [
    {
     "name": "yonaguni.mcworld",
-    "size": 149920203,
-    "sha256": "7000ebb26b6a91addb582754e7e2e052e33e0059c8d1c7c5b2da89bc3435395e"
+    "size": 150912891,
+    "sha256": "2c458a4383e13f4b839fabeed1158f2bd56865c8f60f9846baf18eb779c607b2"
    },
    {
     "name": "yonaguni_dry.mcworld",
-    "size": 147406123,
-    "sha256": "39dde6bde91697ee01f2bda1bc2c469b8d9c9d50cd3aab656d4e4a513c7a0b5b"
+    "size": 148407635,
+    "sha256": "d2be7e2c246adfdc688e04f7369b36cfab59d5cfd59239d91740346228549a8c"
    }
   ]
  },
