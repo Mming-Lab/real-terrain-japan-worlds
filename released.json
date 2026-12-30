@@ -108,20 +108,20 @@
   ]
  },
  "mikurajima": {
-  "tag": "mikurajima-20261230",
+  "tag": "mikurajima-20261230b",
   "date": "2026-12-30",
   "title": "御蔵島 1/4",
   "scale_range": "1/4・10.2×10.6 km",
   "assets": [
    {
     "name": "mikurajima.mcworld",
-    "size": 32747334,
-    "sha256": "536f098a4d6ce01935b8b1bc4f129f017b0cc2e819e386a614e4957162c0a23b"
+    "size": 33091930,
+    "sha256": "61f09e1326fcb72b9453ac31adc463af8ebeb16ddc2c1056c87d09ec1cd2df12"
    },
    {
     "name": "mikurajima_dry.mcworld",
-    "size": 31180871,
-    "sha256": "96c2437599d48bc095534d7081ef181d3f2c897d75e44bdf8ce5ce6fa52c752e"
+    "size": 31524157,
+    "sha256": "55f403390023e07de9ca685a4c2f784b34847043b86f34b0fc52eda2286452fc"
    }
   ]
  },
