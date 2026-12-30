@@ -1944,20 +1944,20 @@
   ]
  },
  "tobishima": {
-  "tag": "tobishima-20261230",
-  "date": "2026-12-30",
+  "tag": "tobishima-20261231",
+  "date": "2026-12-31",
   "title": "飛島（山形） 1/2",
   "scale_range": "1/2・4.2×5.2 km",
   "assets": [
    {
     "name": "tobishima.mcworld",
-    "size": 28941592,
-    "sha256": "315764730a33b867b0c1de182aa19e5f988eca5baab17ea41772289e7b062944"
+    "size": 28598323,
+    "sha256": "b886dbdb7938f650b27a3d38d48a36d9bfa7d4e8270598a6110b2b6865f4e1d6"
    },
    {
     "name": "tobishima_dry.mcworld",
-    "size": 27306044,
-    "sha256": "097ee52052fcaf57148ad11e8778d231d86a0c2dee035d869581889988eaea9e"
+    "size": 27177118,
+    "sha256": "7d5be6c63cb17e3e116da839efedb23d69c84c3d22c69e4cfd3d4018736af4f7"
    }
   ]
  },

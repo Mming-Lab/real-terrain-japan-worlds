@@ -80,7 +80,7 @@
 
 | ワールド | 諸島 | 市町村 | 縮尺・範囲[km] | ダウンロード | 詳細 |
 |---|---|---|---|---|---|
-| 飛島 1/2 | － | 酒田市 | 1/2・4.2×5.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobishima-20261230/tobishima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobishima-20261230/tobishima_dry.mcworld) | [詳細](credits/tobishima.md) |
+| 飛島 1/2 | － | 酒田市 | 1/2・4.2×5.2 | [水あり](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobishima-20261231/tobishima.mcworld)・[水なし](https://github.com/Mming-Lab/real-terrain-japan-worlds/releases/download/tobishima-20261231/tobishima_dry.mcworld) | [詳細](credits/tobishima.md) |
 
 ### 関東
 
