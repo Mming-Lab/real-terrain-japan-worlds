@@ -810,20 +810,20 @@
   ]
  },
  "susaki": {
-  "tag": "susaki-20261230",
+  "tag": "susaki-20261230b",
   "date": "2026-12-30",
   "title": "中ノ島・戸島 1/2",
   "scale_range": "1/2・4.5×3.8 km",
   "assets": [
    {
     "name": "susaki.mcworld",
-    "size": 26477757,
-    "sha256": "2fb675eca554dfd5bc1334498e7c2b4fc8c214c5920dda19d2df56a57d3fd5c1"
+    "size": 26339558,
+    "sha256": "eb6d7f75ccd1ba10795d76525b8d9e0ba25a9268c68cfdbf1a61f58bb848356c"
    },
    {
     "name": "susaki_dry.mcworld",
-    "size": 26003650,
-    "sha256": "7a7ec775f2547a6c10cc01de94612a8c77ed2c6f59e0e39fbf1b0c9331574d8d"
+    "size": 25886795,
+    "sha256": "dd889a6b7c22a02f1f72d3e1a45e715de531b26a965e2ebb7468f55d63f67235"
    }
   ]
  },
