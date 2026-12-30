@@ -2250,20 +2250,20 @@
   ]
  },
  "notojima": {
-  "tag": "notojima-20261224",
-  "date": "2026-12-24",
+  "tag": "notojima-20261231",
+  "date": "2026-12-31",
   "title": "能登島 1/2",
   "scale_range": "1/2・15.7×10.5 km",
   "assets": [
    {
     "name": "notojima.mcworld",
-    "size": 281639157,
-    "sha256": "885a81e6c04f6c08c2c92b8ceeaab98dcd900ca7624437ddc62f8dde1866c640"
+    "size": 281962559,
+    "sha256": "557b6beac33fd5da1bd074df2fb5ac65ae1c45b7c77d54a3049fe8da6419ad5c"
    },
    {
     "name": "notojima_dry.mcworld",
-    "size": 275146359,
-    "sha256": "f5be353ce6dc03561e66638451d9887fad88e25ab5d5db80404130a2fa0d52ce"
+    "size": 277039845,
+    "sha256": "63d991aca878948b367132dd08d9f8b568a440d9d31441fb9d473db068bd3582"
    }
   ]
  },
