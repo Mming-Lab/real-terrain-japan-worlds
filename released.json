@@ -1836,20 +1836,20 @@
   ]
  },
  "hirado": {
-  "tag": "hirado-20261230",
-  "date": "2026-12-30",
+  "tag": "hirado-20261231",
+  "date": "2026-12-31",
   "title": "平戸島・生月島・度島・大島（平戸市） 1/4",
   "scale_range": "1/4・23.8×39.9 km",
   "assets": [
    {
     "name": "hirado.mcworld",
-    "size": 394135377,
-    "sha256": "8e4ce14b272d16b5e211787cb4be2c5e50018b693c08a703679e1b22bc8e714b"
+    "size": 398354652,
+    "sha256": "c30f84679f05533f06443b4e15d69fe476c27f4c6c625f2b62a27ad576c3f801"
    },
    {
     "name": "hirado_dry.mcworld",
-    "size": 388849157,
-    "sha256": "1f3ac49db36dd77501c5ca1e069336fc72d64341ff0d746a64be90c86ac5dc5f"
+    "size": 393109228,
+    "sha256": "98e2951db312cf7e7b9dbe0518ad9b9808c08a981c6988b37f289375b861ba3c"
    }
   ]
  },
