@@ -1548,20 +1548,20 @@
   ]
  },
  "mishima": {
-  "tag": "mishima-20261230",
-  "date": "2026-12-30",
+  "tag": "mishima-20261231",
+  "date": "2026-12-31",
   "title": "見島 1/2",
   "scale_range": "1/2・5.4×6.7 km",
   "assets": [
    {
     "name": "mishima.mcworld",
-    "size": 55605376,
-    "sha256": "c99809595fc1d6af3eabae1a5d63c7da533aafcd8216dc87c2d0c109fdf8dd87"
+    "size": 55697415,
+    "sha256": "d73b2da8e20c936819356e5edd898a1807921debbb1963d0c610629624a4b886"
    },
    {
     "name": "mishima_dry.mcworld",
-    "size": 54277441,
-    "sha256": "c34bafdaeadc7b9df3107e19f4085d92fe162c95c8030a1d2c7adad27b498022"
+    "size": 54512056,
+    "sha256": "623c0ea24788e0284cd9184953e8b349266027e1c963fe9461b9460887a0bdeb"
    }
   ]
  },
