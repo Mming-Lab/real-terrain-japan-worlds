@@ -1134,20 +1134,20 @@
   ]
  },
  "naoshima": {
-  "tag": "naoshima-20261230",
+  "tag": "naoshima-20261230b",
   "date": "2026-12-30",
   "title": "直島・豊島・男木島・女木島・大島（香川） 1/2",
   "scale_range": "1/2・15.5×15.4 km",
   "assets": [
    {
     "name": "naoshima.mcworld",
-    "size": 383710829,
-    "sha256": "c1cb1335158866211190fbdd82a2fe483f8136a3b06839ebe1abd4e8c383f784"
+    "size": 382526089,
+    "sha256": "c608d6124f64967880dbe52b150ff2764a100c7678cf4ef2ed326f52e14a52a6"
    },
    {
     "name": "naoshima_dry.mcworld",
-    "size": 377813342,
-    "sha256": "867711064524d16e522e0a998bb8aa8802d31cd7d879752edc43c94628a01fb5"
+    "size": 376822869,
+    "sha256": "030f850de1672a4844132401b1f65dc8ff2977f834c6464b78ea041275c7d5e4"
    }
   ]
  },
