@@ -2430,20 +2430,20 @@
   ]
  },
  "yokatsu": {
-  "tag": "yokatsu-20261224",
-  "date": "2026-12-24",
+  "tag": "yokatsu-20261231",
+  "date": "2026-12-31",
   "title": "平安座島・宮城島・伊計島・浜比嘉島・津堅島 1/2",
   "scale_range": "1/2・10.6×19.1 km",
   "assets": [
    {
     "name": "yokatsu.mcworld",
-    "size": 302843438,
-    "sha256": "c0bae725c5a211981586349755e22a95f22a5189435e36fab7a6ef54b0b49dfe"
+    "size": 303904114,
+    "sha256": "b083267237870d695fce48fe5aca9c87571bd10817bce51ef23c6ad497247641"
    },
    {
     "name": "yokatsu_dry.mcworld",
-    "size": 297211608,
-    "sha256": "01fba3d6b235108e45206d73bb3bd9e28d95130648983f4371986f65ca20ab84"
+    "size": 298368294,
+    "sha256": "41d221ece8b97fd1cd51d76dd030b3c2321964fea83a767b7aa3982c9ee16a3a"
    }
   ]
  },
