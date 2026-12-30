@@ -1638,20 +1638,20 @@
   ]
  },
  "aguni": {
-  "tag": "aguni-20261230",
-  "date": "2026-12-30",
+  "tag": "aguni-20261231",
+  "date": "2026-12-31",
   "title": "粟国島 1/2",
   "scale_range": "1/2・6.1×5.1 km",
   "assets": [
    {
     "name": "aguni.mcworld",
-    "size": 63428998,
-    "sha256": "c60e4982069acff17768fbfe003d3780b503ee5d9c79bc6ba73b3805602b6fd0"
+    "size": 63554217,
+    "sha256": "d796f86c4f977f32e959a784cb30c251ab2cf8f12b84e0f36238cecbc91ce960"
    },
    {
     "name": "aguni_dry.mcworld",
-    "size": 61903892,
-    "sha256": "de55d06ebd25d4a0e04dc6285e8d682f5f157304d719c94687bbd6a559ee9416"
+    "size": 62034194,
+    "sha256": "c7c7f0d267106a092c6f6a4a9a30b3f875f399907aed4318974719767715659a"
    }
   ]
  },
