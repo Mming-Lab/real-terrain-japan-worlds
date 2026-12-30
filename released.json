@@ -1692,20 +1692,20 @@
   ]
  },
  "heigunto": {
-  "tag": "heigunto-20261230",
-  "date": "2026-12-30",
+  "tag": "heigunto-20261231",
+  "date": "2026-12-31",
   "title": "平郡島 1/2",
   "scale_range": "1/2・11.4×7.7 km",
   "assets": [
    {
     "name": "heigunto.mcworld",
-    "size": 141503197,
-    "sha256": "c5996f47ddf1aa6b6db2558dc6216952c4ec5526e4425308cd5650a067afdabb"
+    "size": 140231736,
+    "sha256": "6010e8da24772cca11a88cd0bdc04432cf504d9d0b5e9cb3953900dcf5252194"
    },
    {
     "name": "heigunto_dry.mcworld",
-    "size": 138909377,
-    "sha256": "766eebe24da0aaa669bfe53f79519467134bf390621384b7d19928f53aa3df92"
+    "size": 137657922,
+    "sha256": "8c3a2e307f9bd3c5fc18991ec5f6258d97ed4a2a026723386da751167a3f81e4"
    }
   ]
  },
