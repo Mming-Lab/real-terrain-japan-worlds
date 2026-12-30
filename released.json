@@ -2952,20 +2952,20 @@
   ]
  },
  "mangokuura": {
-  "tag": "mangokuura-20261230",
+  "tag": "mangokuura-20261230b",
   "date": "2026-12-30",
   "title": "万石浦 1/2",
   "scale_range": "1/2・10.0×8.0 km",
   "assets": [
    {
     "name": "mangokuura.mcworld",
-    "size": 178528586,
-    "sha256": "7d47b9a16a012afea7f0630f37b882216433be27ddff127ace22e79710884d68"
+    "size": 171776347,
+    "sha256": "ef082997c387bcf130792423326e6aaec0acd1fcf8ffeddbe7e13de3a99065b5"
    },
    {
     "name": "mangokuura_dry.mcworld",
-    "size": 177840900,
-    "sha256": "a44cc49ea60380c08b99918ae4dae9ff61a2e9767efc98f69d2cb87e6f0d09ff"
+    "size": 171167702,
+    "sha256": "6e2e1f6f4cfd4ef4bee5faca77b073907017bb0241fcc0f7f7f1ae2d9577b0ab"
    }
   ]
  },
